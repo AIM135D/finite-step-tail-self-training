@@ -1,0 +1,107 @@
+{
+  "role": "Principal self-review of the revision with a second implementation of the numerical summaries. Not independent scientific review.",
+  "sources": {
+    "qa": {
+      "raw": "qa/qa_5dbe64b806.py.ndjson",
+      "hash": "dc8224590744b20a4c4adf28c8103881b5b7fd0b37b95d04ba37e480b7c5f313",
+      "script": "5dbe64b806a4903bebab491b74e100dc90ba077a9ee4d70e194efa17d57edead",
+      "manifest": "qa/formal-qa_5dbe64b806-g4e.json",
+      "gpu": "NVIDIA GeForce RTX 4090",
+      "launch": "2026-12-12T17:39:22.116777+00:00",
+      "terminal": "completed",
+      "updates": 256
+    },
+    "qb": {
+      "raw": "qb/qb_ac8ab121d4.py.ndjson",
+      "hash": "d5ee852afeeb9ffad0c2f42ac2d4230875ee104ac8ab05da5bd49ae9318281de",
+      "script": "ac8ab121d4f7df6f61623537441113d0ea6ab20496400945f77fc307b87fbae9",
+      "manifest": "qb/formal-qb_ac8ab121d4-g4a.json",
+      "gpu": "NVIDIA GeForce RTX 4090",
+      "launch": "2026-12-12T17:56:06.796152+00:00",
+      "terminal": "step",
+      "updates": 212
+    },
+    "plain": {
+      "raw": "plain/plain_620130d10b.py.run17.ndjson",
+      "hash": "332586cbaf9b48b59f6a270cf0c88da59c8d45b490769fc37c2c4d7d2fd3937d",
+      "script": "620130d10b9269ff8d5fac2302ee49afee752751f2725d732a1ae0abde428922",
+      "manifest": "plain/formal17-plain_620130d10b-g4r17.json",
+      "gpu": "NVIDIA GeForce RTX 4090",
+      "launch": "2026-12-17T08:06:14.694224+00:00",
+      "terminal": "completed",
+      "updates": 128
+    },
+    "qfix": {
+      "raw": "qfix/qfix_f3b28a2e27.py.ndjson",
+      "hash": "e2cbec283b0db663078b5631e9eb0b1651ff8e262bb4234be6a4c7a722c92211",
+      "script": "f3b28a2e272bd0ba894c297eb0187ee97a1e77c21ad3566848c264bb90141237",
+      "manifest": "qfix/formal17-qfix_f3b28a2e27-g4r17.json",
+      "gpu": "NVIDIA GeForce RTX 4090",
+      "launch": "2026-12-17T08:12:42.872254+00:00",
+      "terminal": "completed",
+      "updates": 64
+    },
+    "ms16": {
+      "raw": "ms16/ms16_06299117d4.py.ndjson",
+      "hash": "5b8ccce8dc186ebfc4aac338b27cc495679d5739198ba679a199871f1ec4ec2b",
+      "script": "06299117d46b5c3c3c5f9914b91a2fffa4438fb02cb7479056de6e330ab6d206",
+      "manifest": "ms16/formal17-ms16_06299117d4-g4r17.json",
+      "gpu": "NVIDIA GeForce RTX 4090",
+      "launch": "2026-12-17T08:17:36.657517+00:00",
+      "terminal": "completed",
+      "updates": 43
+    }
+  },
+  "checks": {
+    "assignment": "54 disjoint IDs",
+    "raw_replay": "21 timepoints x 30 responses match bit for bit",
+    "timing": "two plain 64-step arms, separate 2-step warmup and full reset",
+    "scope": "Mistral has a 16-step horizon and separate prompts"
+  },
+  "paper": {
+    "pdf_sha": "08cb25eb3f7b8c82fe0d2253456c2af3925859d7296305a9b450d207f522cf29",
+    "pages": 35,
+    "cited_references": 35,
+    "abstract_words": 185,
+    "figures": 5,
+    "renders": [
+      "0cbeca2e6ab6a5dd2be53b6abc6101aca57d9c012960d6b88c86bcee12f55fa4",
+      "46681ca5f5eb251acc49f016c8721b36a7c21adc525efe19ad1ba64b53ca4590",
+      "b49a7621437a3935695cac61e9362ab2d8fdb88a19db5d47db0847312aa4c062",
+      "666f0674f003290614b46e36cd30b58f59d650257fb056a650586d93c796bc73",
+      "d608312c069d407a79052bf9682245faf701ebaff802d5efad28bcf2f753d5a7",
+      "2d21fcf3b7d21e32cf202c625fb2f0f852deac99ab00d0427eea6def1c1d11ee",
+      "e38019a14beba1a098c360d743ce16a0e38f6a6068dfa29ece9d5d4edb80b5dd",
+      "e75c82dd5a7393673c3ff6b354b6470f14334222e3b82a2c3247e631d54593b5",
+      "bd5b24802a91fe13ffa4908bfba3ba686b95585521eb6244ee57ac31b5f25123",
+      "cbeec9f120e771598cb0ba301ef527fcea87cbf151025cf9820710dc8c6b5eaa",
+      "0bc5eb5a652777e5d91e5ad4162fe8b56932aa2030a6f3f276f014690b6a0fc9",
+      "7d033d630593ad4565f2327b9ea0d3c5d55c267afca07d708e9392155782f711",
+      "01713c0ee95f10eb2101714dc399f1b6e04650562d6ad7b7357799560fbe8f62",
+      "2e7a09c959b6c9c17fc42bd8efd435c12df9bdb591f59543d5ccc19ff0a20529",
+      "806343736cc678e17c93e5c1cf198b945e5bf4ef89a34f6988ef7f8fa0e8c698",
+      "0ed3389a9d691f2307f64007a055c6a429d88a0b6c3067850fbfec896a48ea32",
+      "d2dbd39e8dbed420ba188652f43772820390cd5938de19fc4022dc87fde08f65",
+      "863a5193c62df1a935609c01451b3cd42663b08d0b7b8526f76053dffa19b642",
+      "2c1474f05e8d76f07ff26894f16098bc9485bd58c56291df4fa589f29a5269bd",
+      "830653995cbf5e28b55679a81eb00fc2bf48281c4959229902d1ddcbf08b3be9",
+      "5dc8320f8ac353a778c788d94d4295c3f6ea29f41c994179e0484f97d32961dc",
+      "c27c91dbdcc027f4de15ea41dfa6433c9c842b9b6569be018d3d4abb431feef3",
+      "651465ec11e649f051d7125662f32321d2b6aff2f2963f72dba26e17d343fa79",
+      "abd7dcc52174c8dc25d800bba34b043b59f370c976c6916e4b80a9d1e50c6153",
+      "e3f33e89e7f70dc82263a96ab0dd64ced5d69d1a583922ced26ca22dcb317c21",
+      "e3752f8b76b9d65b655b50abea9a8e113a5a06db33884de9f18747548f8e3aa0",
+      "639fea2dfe0b7f7f0e850a1ad321e5c7c6d965948600b557d70a63d88a748d61",
+      "aeaa8833a066215312f166b07f28d967ab3ddb658e95b1fed23f113107fb929d",
+      "647d443f8b4df33a296e219e872d58ef81c149a0237c1a682d4dc3847aa0f778",
+      "8c89ae28963a10f0570082d69b3c03930e87a98d9b812bc8588855ecd660f5cf",
+      "e5fce4a6a5f775fbb9fbbcb3ca90923adf3e2a2beea624ea146abaa84d7e016c",
+      "b15a5aa60adc5a8c3913c66f22188b241ee8b421ba824590e20d3238d8d22f32",
+      "e63f3e1140d7785e559f6c4d390a1749123f3868a583705c56405705feebba1a",
+      "0baaafd37243b8f617def6e71e7e5db337d8d232ff297375047dc018e27ca7da",
+      "fde72d18b509104247c9dd51399d724a9a10485284c5e63b51a460ab07f54e0f"
+    ],
+    "source_rebuild": "same text and every page pixel at 1x"
+  },
+  "status": "passed"
+}

@@ -1,0 +1,536 @@
+{
+  "method_vs_base": {
+    "scope": "Paired evaluation on fixed training-domain development prompts, conditional on one seed.",
+    "method": "rest",
+    "reference_method": "base",
+    "seed": 30017,
+    "assigned": 64,
+    "base_graded_sha256": "5369836b23aeed8e3712fafdd5979f1c2985a76c73679925e90453f51510845d",
+    "fitted_graded_sha256": "93d38cd78b74f32d0174aa93485b50ef11f45cb5ff7af8dd9ad2ab1088c85c0e",
+    "total": {
+      "questions": 64,
+      "pass_at_k": {
+        "1": {
+          "base": 0.900390625,
+          "fitted": 0.92578125,
+          "difference": {
+            "estimate": 0.025390625,
+            "lower": 0.0078125,
+            "upper": 0.048828125,
+            "questions": 64,
+            "paired_training_seeds": 1,
+            "resamples": 5000,
+            "rng_seed": 20261206,
+            "bootstrap": "paired_question_given_seeds"
+          },
+          "possible_difference_with_unresolved_labels": [
+            0.025390625,
+            0.025390625
+          ]
+        },
+        "8": {
+          "base": 0.96875,
+          "fitted": 0.96875,
+          "difference": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "questions": 64,
+            "paired_training_seeds": 1,
+            "resamples": 5000,
+            "rng_seed": 20261206,
+            "bootstrap": "paired_question_given_seeds"
+          },
+          "possible_difference_with_unresolved_labels": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "completion_tokens": {
+        "base": 205077,
+        "fitted": 207976
+      },
+      "capped": {
+        "base": 4,
+        "fitted": 4
+      }
+    },
+    "by_domain": {
+      "train_gsm8k": {
+        "questions": 32,
+        "pass_at_k": {
+          "1": {
+            "base": 0.953125,
+            "fitted": 0.96484375,
+            "difference": {
+              "estimate": 0.01171875,
+              "lower": 0.0,
+              "upper": 0.03125,
+              "questions": 32,
+              "paired_training_seeds": 1,
+              "resamples": 5000,
+              "rng_seed": 20261206,
+              "bootstrap": "paired_question_given_seeds"
+            },
+            "possible_difference_with_unresolved_labels": [
+              0.01171875,
+              0.01171875
+            ]
+          },
+          "8": {
+            "base": 0.96875,
+            "fitted": 0.96875,
+            "difference": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "upper": 0.0,
+              "questions": 32,
+              "paired_training_seeds": 1,
+              "resamples": 5000,
+              "rng_seed": 20261206,
+              "bootstrap": "paired_question_given_seeds"
+            },
+            "possible_difference_with_unresolved_labels": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "completion_tokens": {
+          "base": 78786,
+          "fitted": 78532
+        },
+        "capped": {
+          "base": 2,
+          "fitted": 1
+        }
+      },
+      "train_math": {
+        "questions": 32,
+        "pass_at_k": {
+          "1": {
+            "base": 0.84765625,
+            "fitted": 0.88671875,
+            "difference": {
+              "estimate": 0.0390625,
+              "lower": 0.00390625,
+              "upper": 0.08203125,
+              "questions": 32,
+              "paired_training_seeds": 1,
+              "resamples": 5000,
+              "rng_seed": 20261206,
+              "bootstrap": "paired_question_given_seeds"
+            },
+            "possible_difference_with_unresolved_labels": [
+              0.0390625,
+              0.0390625
+            ]
+          },
+          "8": {
+            "base": 0.96875,
+            "fitted": 0.96875,
+            "difference": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "upper": 0.0,
+              "questions": 32,
+              "paired_training_seeds": 1,
+              "resamples": 5000,
+              "rng_seed": 20261206,
+              "bootstrap": "paired_question_given_seeds"
+            },
+            "possible_difference_with_unresolved_labels": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "completion_tokens": {
+          "base": 126291,
+          "fitted": 129444
+        },
+        "capped": {
+          "base": 2,
+          "fitted": 3
+        }
+      }
+    },
+    "excluding_calibration": {
+      "alignment_sha256": "ce5e37572ebdfdfd69aefb8a0b6413bed0c39867024c8ea98e5a2c8503fc5416",
+      "excluded_qids": [
+        "train_gsm8k:4857",
+        "train_gsm8k:6845",
+        "train_math:3469",
+        "train_math:6297"
+      ],
+      "by_domain": {
+        "train_gsm8k": {
+          "questions": 30,
+          "pass_at_k": {
+            "1": {
+              "base": 0.95,
+              "fitted": 0.9625,
+              "difference": {
+                "estimate": 0.0125,
+                "lower": 0.0,
+                "upper": 0.03333333333333333,
+                "questions": 30,
+                "paired_training_seeds": 1,
+                "resamples": 5000,
+                "rng_seed": 20261206,
+                "bootstrap": "paired_question_given_seeds"
+              },
+              "possible_difference_with_unresolved_labels": [
+                0.0125,
+                0.0125
+              ]
+            },
+            "8": {
+              "base": 0.9666666666666667,
+              "fitted": 0.9666666666666667,
+              "difference": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0,
+                "questions": 30,
+                "paired_training_seeds": 1,
+                "resamples": 5000,
+                "rng_seed": 20261206,
+                "bootstrap": "paired_question_given_seeds"
+              },
+              "possible_difference_with_unresolved_labels": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "completion_tokens": {
+            "base": 71519,
+            "fitted": 71797
+          },
+          "capped": {
+            "base": 2,
+            "fitted": 1
+          }
+        },
+        "train_math": {
+          "questions": 30,
+          "pass_at_k": {
+            "1": {
+              "base": 0.85,
+              "fitted": 0.8916666666666667,
+              "difference": {
+                "estimate": 0.041666666666666664,
+                "lower": 0.004166666666666667,
+                "upper": 0.0875,
+                "questions": 30,
+                "paired_training_seeds": 1,
+                "resamples": 5000,
+                "rng_seed": 20261206,
+                "bootstrap": "paired_question_given_seeds"
+              },
+              "possible_difference_with_unresolved_labels": [
+                0.041666666666666664,
+                0.041666666666666664
+              ]
+            },
+            "8": {
+              "base": 0.9666666666666667,
+              "fitted": 0.9666666666666667,
+              "difference": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0,
+                "questions": 30,
+                "paired_training_seeds": 1,
+                "resamples": 5000,
+                "rng_seed": 20261206,
+                "bootstrap": "paired_question_given_seeds"
+              },
+              "possible_difference_with_unresolved_labels": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "completion_tokens": {
+            "base": 118573,
+            "fitted": 117929
+          },
+          "capped": {
+            "base": 2,
+            "fitted": 1
+          }
+        }
+      }
+    }
+  },
+  "bcdf_vs_method": {
+    "scope": "Paired evaluation on fixed training-domain development prompts, conditional on one seed.",
+    "method": "bcdf",
+    "reference_method": "rest",
+    "seed": 30017,
+    "assigned": 64,
+    "base_graded_sha256": "93d38cd78b74f32d0174aa93485b50ef11f45cb5ff7af8dd9ad2ab1088c85c0e",
+    "fitted_graded_sha256": "3689f6572c71b2c85518f9c67d7ab28557d2030720325a913937ce61b18353f5",
+    "total": {
+      "questions": 64,
+      "pass_at_k": {
+        "1": {
+          "base": 0.92578125,
+          "fitted": 0.927734375,
+          "difference": {
+            "estimate": 0.001953125,
+            "lower": 0.0,
+            "upper": 0.005859375,
+            "questions": 64,
+            "paired_training_seeds": 1,
+            "resamples": 5000,
+            "rng_seed": 20261206,
+            "bootstrap": "paired_question_given_seeds"
+          },
+          "possible_difference_with_unresolved_labels": [
+            0.001953125,
+            0.001953125
+          ]
+        },
+        "8": {
+          "base": 0.96875,
+          "fitted": 0.96875,
+          "difference": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "questions": 64,
+            "paired_training_seeds": 1,
+            "resamples": 5000,
+            "rng_seed": 20261206,
+            "bootstrap": "paired_question_given_seeds"
+          },
+          "possible_difference_with_unresolved_labels": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "completion_tokens": {
+        "base": 207976,
+        "fitted": 207850
+      },
+      "capped": {
+        "base": 4,
+        "fitted": 5
+      }
+    },
+    "by_domain": {
+      "train_gsm8k": {
+        "questions": 32,
+        "pass_at_k": {
+          "1": {
+            "base": 0.96484375,
+            "fitted": 0.96484375,
+            "difference": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "upper": 0.0,
+              "questions": 32,
+              "paired_training_seeds": 1,
+              "resamples": 5000,
+              "rng_seed": 20261206,
+              "bootstrap": "paired_question_given_seeds"
+            },
+            "possible_difference_with_unresolved_labels": [
+              0.0,
+              0.0
+            ]
+          },
+          "8": {
+            "base": 0.96875,
+            "fitted": 0.96875,
+            "difference": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "upper": 0.0,
+              "questions": 32,
+              "paired_training_seeds": 1,
+              "resamples": 5000,
+              "rng_seed": 20261206,
+              "bootstrap": "paired_question_given_seeds"
+            },
+            "possible_difference_with_unresolved_labels": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "completion_tokens": {
+          "base": 78532,
+          "fitted": 79101
+        },
+        "capped": {
+          "base": 1,
+          "fitted": 2
+        }
+      },
+      "train_math": {
+        "questions": 32,
+        "pass_at_k": {
+          "1": {
+            "base": 0.88671875,
+            "fitted": 0.890625,
+            "difference": {
+              "estimate": 0.00390625,
+              "lower": 0.0,
+              "upper": 0.01171875,
+              "questions": 32,
+              "paired_training_seeds": 1,
+              "resamples": 5000,
+              "rng_seed": 20261206,
+              "bootstrap": "paired_question_given_seeds"
+            },
+            "possible_difference_with_unresolved_labels": [
+              0.00390625,
+              0.00390625
+            ]
+          },
+          "8": {
+            "base": 0.96875,
+            "fitted": 0.96875,
+            "difference": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "upper": 0.0,
+              "questions": 32,
+              "paired_training_seeds": 1,
+              "resamples": 5000,
+              "rng_seed": 20261206,
+              "bootstrap": "paired_question_given_seeds"
+            },
+            "possible_difference_with_unresolved_labels": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "completion_tokens": {
+          "base": 129444,
+          "fitted": 128749
+        },
+        "capped": {
+          "base": 3,
+          "fitted": 3
+        }
+      }
+    },
+    "excluding_calibration": {
+      "alignment_sha256": "ce5e37572ebdfdfd69aefb8a0b6413bed0c39867024c8ea98e5a2c8503fc5416",
+      "excluded_qids": [
+        "train_gsm8k:4857",
+        "train_gsm8k:6845",
+        "train_math:3469",
+        "train_math:6297"
+      ],
+      "by_domain": {
+        "train_gsm8k": {
+          "questions": 30,
+          "pass_at_k": {
+            "1": {
+              "base": 0.9625,
+              "fitted": 0.9625,
+              "difference": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0,
+                "questions": 30,
+                "paired_training_seeds": 1,
+                "resamples": 5000,
+                "rng_seed": 20261206,
+                "bootstrap": "paired_question_given_seeds"
+              },
+              "possible_difference_with_unresolved_labels": [
+                0.0,
+                0.0
+              ]
+            },
+            "8": {
+              "base": 0.9666666666666667,
+              "fitted": 0.9666666666666667,
+              "difference": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0,
+                "questions": 30,
+                "paired_training_seeds": 1,
+                "resamples": 5000,
+                "rng_seed": 20261206,
+                "bootstrap": "paired_question_given_seeds"
+              },
+              "possible_difference_with_unresolved_labels": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "completion_tokens": {
+            "base": 71797,
+            "fitted": 72384
+          },
+          "capped": {
+            "base": 1,
+            "fitted": 2
+          }
+        },
+        "train_math": {
+          "questions": 30,
+          "pass_at_k": {
+            "1": {
+              "base": 0.8916666666666667,
+              "fitted": 0.8916666666666667,
+              "difference": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0,
+                "questions": 30,
+                "paired_training_seeds": 1,
+                "resamples": 5000,
+                "rng_seed": 20261206,
+                "bootstrap": "paired_question_given_seeds"
+              },
+              "possible_difference_with_unresolved_labels": [
+                0.0,
+                0.0
+              ]
+            },
+            "8": {
+              "base": 0.9666666666666667,
+              "fitted": 0.9666666666666667,
+              "difference": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0,
+                "questions": 30,
+                "paired_training_seeds": 1,
+                "resamples": 5000,
+                "rng_seed": 20261206,
+                "bootstrap": "paired_question_given_seeds"
+              },
+              "possible_difference_with_unresolved_labels": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "completion_tokens": {
+            "base": 117929,
+            "fitted": 118732
+          },
+          "capped": {
+            "base": 1,
+            "fitted": 2
+          }
+        }
+      }
+    }
+  }
+}

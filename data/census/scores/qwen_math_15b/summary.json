@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "model_id": "Qwen/Qwen2.5-Math-1.5B-Instruct",
+  "kind": "likelihood",
+  "questions_assigned": 1239,
+  "scored": {
+    "math500": 1608,
+    "gsm8k_dev": 60,
+    "gsm8k": 4515
+  },
+  "unscored_inputs": 12,
+  "peak_reserved_gib": 12.115234375,
+  "real_elapsed_seconds": 151.31199999991804,
+  "scores_sha256": "5af38355e6490ff597b75b960fdbda28f813f5320f5db2ea9f5491948fe20cfa"
+}

@@ -1,0 +1,22 @@
+{
+  "scope": "independent 64-question smoke before any fit",
+  "graded_sha256": "5369836b23aeed8e3712fafdd5979f1c2985a76c73679925e90453f51510845d",
+  "estimates": {
+    "train_gsm8k": {
+      "assigned_questions": 32,
+      "cap": 2,
+      "verified_correct": 244,
+      "any_correct": 31,
+      "pass1": 0.953125,
+      "pass8": 0.96875
+    },
+    "train_math": {
+      "assigned_questions": 32,
+      "cap": 2,
+      "verified_correct": 217,
+      "any_correct": 31,
+      "pass1": 0.84765625,
+      "pass8": 0.96875
+    }
+  }
+}

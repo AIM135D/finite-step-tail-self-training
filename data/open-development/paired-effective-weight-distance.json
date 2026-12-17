@@ -1,0 +1,45 @@
+{
+  "adapter_files": [
+    "6a29a96867c3cad93e186f06b8005facbb874c913d7b29012767aef39a721760",
+    "8590f55168e770aa61450783cfd13deab2c561404528dfa7a212e8a75562bd22"
+  ],
+  "same_adapter_initialization_sha256": "edf37a051371beead646b79ef8fb62e10e3eb3a3cf5f7c69801976fe7550a890",
+  "adapted_projections": 196,
+  "norms": {
+    "bcdf": 0.11041501786840519,
+    "equal_tail": 0.11042523751918869,
+    "difference": 0.003554842644311008
+  },
+  "difference_as_fraction_of_bcdf": 0.0321952820634213,
+  "max_absolute_factor_entry_difference": 4.791811079485342e-05,
+  "by_projection": {
+    "down_proj": {
+      "count": 28,
+      "difference_as_fraction_of_bcdf": 0.030983837897887313
+    },
+    "gate_proj": {
+      "count": 28,
+      "difference_as_fraction_of_bcdf": 0.03272673022216423
+    },
+    "up_proj": {
+      "count": 28,
+      "difference_as_fraction_of_bcdf": 0.032104909011880074
+    },
+    "k_proj": {
+      "count": 28,
+      "difference_as_fraction_of_bcdf": 0.031888410474209865
+    },
+    "o_proj": {
+      "count": 28,
+      "difference_as_fraction_of_bcdf": 0.030974297974802008
+    },
+    "q_proj": {
+      "count": 28,
+      "difference_as_fraction_of_bcdf": 0.03244268279058412
+    },
+    "v_proj": {
+      "count": 28,
+      "difference_as_fraction_of_bcdf": 0.03026431745245739
+    }
+  }
+}

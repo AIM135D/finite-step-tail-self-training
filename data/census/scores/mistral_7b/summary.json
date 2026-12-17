@@ -1,0 +1,16 @@
+{
+  "status": "complete",
+  "model_id": "mistralai/Mistral-7B-Instruct-v0.3",
+  "kind": "likelihood",
+  "questions_assigned": 1239,
+  "scored": {
+    "math500": 1600,
+    "gsm8k_dev": 60,
+    "gsm8k": 4514
+  },
+  "unscored_inputs": 21,
+  "allocator_cache_releases": 8,
+  "peak_reserved_gib": 21.4296875,
+  "real_elapsed_seconds": 463.21899999980815,
+  "scores_sha256": "3aabde30290075988b49d983d9e3be685fd4dcf7c18b2bdfa45107584f0e5099"
+}

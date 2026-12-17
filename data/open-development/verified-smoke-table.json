@@ -1,0 +1,283 @@
+{
+  "scope": "Qwen single-seed first round on 64 fixed development questions, 32 per training domain.",
+  "seed": 30017,
+  "samples_per_question": 8,
+  "base_graded_sha256": "5369836b23aeed8e3712fafdd5979f1c2985a76c73679925e90453f51510845d",
+  "initial_pass_at_k": {
+    "train_gsm8k": {
+      "1": 0.953125,
+      "8": 0.96875
+    },
+    "train_math": {
+      "1": 0.84765625,
+      "8": 0.96875
+    }
+  },
+  "fitted_methods": {
+    "bcdf": {
+      "pass_at_k": {
+        "train_gsm8k": {
+          "1": 0.96484375,
+          "8": 0.96875
+        },
+        "train_math": {
+          "1": 0.890625,
+          "8": 0.96875
+        }
+      },
+      "common_pool_prompts": 502,
+      "optimizer_updates": 126,
+      "fit_elapsed_seconds": 1615.2969999999987,
+      "fitted_graded_sha256": "3689f6572c71b2c85518f9c67d7ab28557d2030720325a913937ce61b18353f5",
+      "bcdf_minus_method": null
+    },
+    "tpo_equal_tail": {
+      "pass_at_k": {
+        "train_gsm8k": {
+          "1": 0.96484375,
+          "8": 0.96875
+        },
+        "train_math": {
+          "1": 0.890625,
+          "8": 0.96875
+        }
+      },
+      "common_pool_prompts": 502,
+      "optimizer_updates": 126,
+      "fit_elapsed_seconds": 1609.3590000000004,
+      "fitted_graded_sha256": "f5aa262ed6b629b507d2dbb766d43a8990a0c653382727bbfcfea33020ff2765",
+      "bcdf_minus_method": {
+        "train_gsm8k": {
+          "1": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "questions": 32,
+            "paired_training_seeds": 1,
+            "resamples": 5000,
+            "rng_seed": 20261206,
+            "bootstrap": "paired_question_given_seeds"
+          },
+          "8": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "questions": 32,
+            "paired_training_seeds": 1,
+            "resamples": 5000,
+            "rng_seed": 20261206,
+            "bootstrap": "paired_question_given_seeds"
+          }
+        },
+        "train_math": {
+          "1": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "questions": 32,
+            "paired_training_seeds": 1,
+            "resamples": 5000,
+            "rng_seed": 20261206,
+            "bootstrap": "paired_question_given_seeds"
+          },
+          "8": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "questions": 32,
+            "paired_training_seeds": 1,
+            "resamples": 5000,
+            "rng_seed": 20261206,
+            "bootstrap": "paired_question_given_seeds"
+          }
+        }
+      }
+    },
+    "bond_forward_kl": {
+      "pass_at_k": {
+        "train_gsm8k": {
+          "1": 0.96484375,
+          "8": 0.96875
+        },
+        "train_math": {
+          "1": 0.88671875,
+          "8": 0.96875
+        }
+      },
+      "common_pool_prompts": 502,
+      "optimizer_updates": 126,
+      "fit_elapsed_seconds": 280.95300000000134,
+      "fitted_graded_sha256": "bfb785881deeb33d727097a0ca7bc30acede79b0b86d76cda904b3adbdad8cd7",
+      "bcdf_minus_method": {
+        "train_gsm8k": {
+          "1": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "questions": 32,
+            "paired_training_seeds": 1,
+            "resamples": 5000,
+            "rng_seed": 20261206,
+            "bootstrap": "paired_question_given_seeds"
+          },
+          "8": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "questions": 32,
+            "paired_training_seeds": 1,
+            "resamples": 5000,
+            "rng_seed": 20261206,
+            "bootstrap": "paired_question_given_seeds"
+          }
+        },
+        "train_math": {
+          "1": {
+            "estimate": 0.00390625,
+            "lower": -0.0078125,
+            "upper": 0.015625,
+            "questions": 32,
+            "paired_training_seeds": 1,
+            "resamples": 5000,
+            "rng_seed": 20261206,
+            "bootstrap": "paired_question_given_seeds"
+          },
+          "8": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "questions": 32,
+            "paired_training_seeds": 1,
+            "resamples": 5000,
+            "rng_seed": 20261206,
+            "bootstrap": "paired_question_given_seeds"
+          }
+        }
+      }
+    },
+    "rest": {
+      "pass_at_k": {
+        "train_gsm8k": {
+          "1": 0.96484375,
+          "8": 0.96875
+        },
+        "train_math": {
+          "1": 0.88671875,
+          "8": 0.96875
+        }
+      },
+      "common_pool_prompts": 502,
+      "optimizer_updates": 126,
+      "fit_elapsed_seconds": 546.1719999999987,
+      "fitted_graded_sha256": "93d38cd78b74f32d0174aa93485b50ef11f45cb5ff7af8dd9ad2ab1088c85c0e",
+      "bcdf_minus_method": {
+        "train_gsm8k": {
+          "1": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "questions": 32,
+            "paired_training_seeds": 1,
+            "resamples": 5000,
+            "rng_seed": 20261206,
+            "bootstrap": "paired_question_given_seeds"
+          },
+          "8": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "questions": 32,
+            "paired_training_seeds": 1,
+            "resamples": 5000,
+            "rng_seed": 20261206,
+            "bootstrap": "paired_question_given_seeds"
+          }
+        },
+        "train_math": {
+          "1": {
+            "estimate": 0.00390625,
+            "lower": 0.0,
+            "upper": 0.01171875,
+            "questions": 32,
+            "paired_training_seeds": 1,
+            "resamples": 5000,
+            "rng_seed": 20261206,
+            "bootstrap": "paired_question_given_seeds"
+          },
+          "8": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "questions": 32,
+            "paired_training_seeds": 1,
+            "resamples": 5000,
+            "rng_seed": 20261206,
+            "bootstrap": "paired_question_given_seeds"
+          }
+        }
+      }
+    },
+    "fgrpo": {
+      "pass_at_k": {
+        "train_gsm8k": {
+          "1": 0.96484375,
+          "8": 0.96875
+        },
+        "train_math": {
+          "1": 0.87890625,
+          "8": 0.96875
+        }
+      },
+      "common_pool_prompts": 502,
+      "optimizer_updates": 70,
+      "fit_elapsed_seconds": 366.7350000000006,
+      "fitted_graded_sha256": "3d7a27f47f7869810c83b44f66d05d5a8715753195a12bb6c72ac352ef75884f",
+      "bcdf_minus_method": {
+        "train_gsm8k": {
+          "1": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "questions": 32,
+            "paired_training_seeds": 1,
+            "resamples": 5000,
+            "rng_seed": 20261206,
+            "bootstrap": "paired_question_given_seeds"
+          },
+          "8": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "questions": 32,
+            "paired_training_seeds": 1,
+            "resamples": 5000,
+            "rng_seed": 20261206,
+            "bootstrap": "paired_question_given_seeds"
+          }
+        },
+        "train_math": {
+          "1": {
+            "estimate": 0.01171875,
+            "lower": -0.00390625,
+            "upper": 0.02734375,
+            "questions": 32,
+            "paired_training_seeds": 1,
+            "resamples": 5000,
+            "rng_seed": 20261206,
+            "bootstrap": "paired_question_given_seeds"
+          },
+          "8": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0,
+            "questions": 32,
+            "paired_training_seeds": 1,
+            "resamples": 5000,
+            "rng_seed": 20261206,
+            "bootstrap": "paired_question_given_seeds"
+          }
+        }
+      }
+    }
+  }
+}

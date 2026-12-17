@@ -1,0 +1,3444 @@
+{
+  "source": "qa_5dbe64b806.py.ndjson",
+  "hash": "dc8224590744b20a4c4adf28c8103881b5b7fd0b37b95d04ba37e480b7c5f313",
+  "settings": "c3db65e82559f6ead70ead130a92007e9d596c7ce08e11d4a0826c3f4c32b404",
+  "q": 0.00022518753906249932,
+  "radius": 5.663386278391913,
+  "gradient_checks": [
+    {
+      "kind": "gradient_check",
+      "utc": "2026-12-12T17:39:26.636807+00:00",
+      "elapsed": 11.032,
+      "relative_error": 1.630062615731731e-05,
+      "sum_error": 1.4204155718289257e-07,
+      "score_error": 8.338605205437943e-05
+    },
+    {
+      "kind": "gradient_check",
+      "utc": "2026-12-12T17:39:32.180418+00:00",
+      "elapsed": 16.579,
+      "relative_error": 1.5733861800981686e-05,
+      "sum_error": 1.4470506926045346e-07,
+      "score_error": 9.893114409464943e-06
+    }
+  ],
+  "runs": {
+    "adam": {
+      "arms": {
+        "Wshape_low": {
+          "steps": 64,
+          "first": [
+            10,
+            8,
+            7,
+            9,
+            5,
+            8
+          ],
+          "paths": [
+            {
+              "hit": 10,
+              "kind": "passed",
+              "D": 6.392342270387866,
+              "minimum_centered_length": 5.5944184821965734,
+              "length": 11.985097627185313,
+              "length_ratio": 2.142331265586611,
+              "peak_linear_reduction": 12.566614378252979,
+              "final_projected": 12.566614378252979,
+              "final_kl": 3.2236722040097847,
+              "final_reduction": 9.342942174243195,
+              "final_mass": 4.715697910047592e-05,
+              "max_abs_identity_error": 3.552713678800501e-15
+            },
+            {
+              "hit": 8,
+              "kind": "passed",
+              "D": 6.392342270387868,
+              "minimum_centered_length": 5.594418482196576,
+              "length": 11.347115509611314,
+              "length_ratio": 2.0282922247811563,
+              "peak_linear_reduction": 12.149945362435517,
+              "final_projected": 11.761750399139853,
+              "final_kl": 0.5297993174210082,
+              "final_reduction": 11.231951081718844,
+              "final_mass": 7.131439706223161e-06,
+              "max_abs_identity_error": 3.552713678800501e-15
+            },
+            {
+              "hit": 7,
+              "kind": "passed",
+              "D": 6.392342270387871,
+              "minimum_centered_length": 5.59441848219658,
+              "length": 11.739676289295852,
+              "length_ratio": 2.098462302499475,
+              "peak_linear_reduction": 12.179424660906315,
+              "final_projected": 11.63137619273132,
+              "final_kl": 0.256900637102089,
+              "final_reduction": 11.374475555629232,
+              "final_mass": 6.18415026359076e-06,
+              "max_abs_identity_error": 3.552713678800501e-15
+            },
+            {
+              "hit": 9,
+              "kind": "passed",
+              "D": 6.392342270387866,
+              "minimum_centered_length": 5.5944184821965734,
+              "length": 10.808744689096697,
+              "length_ratio": 1.932058662306719,
+              "peak_linear_reduction": 11.690137118020157,
+              "final_projected": 11.583670535282131,
+              "final_kl": 1.31748543999552,
+              "final_reduction": 10.266185095286612,
+              "final_mass": 1.873264120983454e-05,
+              "max_abs_identity_error": 3.552713678800501e-15
+            },
+            {
+              "hit": 5,
+              "kind": "passed",
+              "D": 6.392342270387871,
+              "minimum_centered_length": 5.59441848219658,
+              "length": 11.589501501685476,
+              "length_ratio": 2.0716186210537115,
+              "peak_linear_reduction": 11.918961816795631,
+              "final_projected": 11.552936998758552,
+              "final_kl": 0.12292055304578897,
+              "final_reduction": 11.430016445712765,
+              "final_mass": 5.850043246525688e-06,
+              "max_abs_identity_error": 3.552713678800501e-15
+            },
+            {
+              "hit": 8,
+              "kind": "passed",
+              "D": 6.392342270387871,
+              "minimum_centered_length": 5.59441848219658,
+              "length": 10.844458227707714,
+              "length_ratio": 1.9384424426271682,
+              "peak_linear_reduction": 11.653975314341414,
+              "final_projected": 11.529002493961054,
+              "final_kl": 0.8268603871132227,
+              "final_reduction": 10.70214210684783,
+              "final_mass": 1.2113458766073725e-05,
+              "max_abs_identity_error": 3.552713678800501e-15
+            }
+          ],
+          "median_S": 9.622449236148442e-06,
+          "total_length": 1.8517861953005195,
+          "max_guard_mean": -0.0011678019765827459,
+          "max_guard_KL": 0.0008893190999754768,
+          "shadow": {
+            "1": {
+              "mean_ce_delta": -0.00014406625505096007,
+              "ppl_relative": -0.00014405587800637117,
+              "max_ce_delta": 0.0005358291745611865,
+              "kl0": 5.479723769349461e-06,
+              "ok": true
+            },
+            "4": {
+              "mean_ce_delta": -0.0007952301092871334,
+              "ppl_relative": -0.0007949139976231653,
+              "max_ce_delta": 0.001433850870723563,
+              "kl0": 8.452190284356468e-05,
+              "ok": true
+            },
+            "8": {
+              "mean_ce_delta": -0.0015796584941773308,
+              "ppl_relative": -0.0015784114903980146,
+              "max_ce_delta": 0.0021339728417733017,
+              "kl0": 0.0002712398353231346,
+              "ok": true
+            },
+            "16": {
+              "mean_ce_delta": -0.00267072214055671,
+              "ppl_relative": -0.0026671589349971997,
+              "max_ce_delta": 0.0028170924501991212,
+              "kl0": 0.0006477434376261693,
+              "ok": true
+            },
+            "32": {
+              "mean_ce_delta": -0.003610867154209274,
+              "ppl_relative": -0.0036043558129603705,
+              "max_ce_delta": 0.003121539178560062,
+              "kl0": 0.001003980185485716,
+              "ok": true
+            },
+            "48": {
+              "mean_ce_delta": -0.003937269927940634,
+              "ppl_relative": -0.003929529043347732,
+              "max_ce_delta": 0.0029715787973408903,
+              "kl0": 0.0010453676934988995,
+              "ok": true
+            },
+            "64": {
+              "mean_ce_delta": -0.0041176035654882,
+              "ppl_relative": -0.004109137859386752,
+              "max_ce_delta": 0.0027054094185835487,
+              "kl0": 0.0009973730801462822,
+              "ok": true
+            }
+          },
+          "shadow_violations": [],
+          "backtracks": 0,
+          "status": "complete",
+          "elapsed": 242.25,
+          "median_linearization_relative": 0.004883569264844472
+        },
+        "hard_low": {
+          "steps": 64,
+          "first": [
+            10,
+            8,
+            7,
+            9,
+            5,
+            8
+          ],
+          "paths": [
+            {
+              "hit": 10,
+              "kind": "passed",
+              "D": 6.392342270387866,
+              "minimum_centered_length": 5.5944184821965734,
+              "length": 11.450048683809927,
+              "length_ratio": 2.046691487282914,
+              "peak_linear_reduction": 12.212596639186145,
+              "final_projected": 12.122184581397033,
+              "final_kl": 2.5990033025626245,
+              "final_reduction": 9.523181278834409,
+              "final_mass": 3.937970925963602e-05,
+              "max_abs_identity_error": 1.7763568394002505e-15
+            },
+            {
+              "hit": 8,
+              "kind": "passed",
+              "D": 6.392342270387868,
+              "minimum_centered_length": 5.594418482196576,
+              "length": 11.161758901709105,
+              "length_ratio": 1.9951598074455423,
+              "peak_linear_reduction": 12.170558947240576,
+              "final_projected": 11.799514401263062,
+              "final_kl": 0.344156426903128,
+              "final_reduction": 11.455357974359933,
+              "final_mass": 5.703657704173894e-06,
+              "max_abs_identity_error": 1.7763568394002505e-15
+            },
+            {
+              "hit": 7,
+              "kind": "passed",
+              "D": 6.392342270387871,
+              "minimum_centered_length": 5.59441848219658,
+              "length": 11.530450024819135,
+              "length_ratio": 2.061063193880313,
+              "peak_linear_reduction": 12.235448765333162,
+              "final_projected": 11.746768148292729,
+              "final_kl": 0.1671527825272324,
+              "final_reduction": 11.579615365765495,
+              "final_mass": 5.037202893506671e-06,
+              "max_abs_identity_error": 3.552713678800501e-15
+            },
+            {
+              "hit": 9,
+              "kind": "passed",
+              "D": 6.392342270387866,
+              "minimum_centered_length": 5.5944184821965734,
+              "length": 10.741909589010362,
+              "length_ratio": 1.920111915687919,
+              "peak_linear_reduction": 11.627891402818733,
+              "final_projected": 11.477844509779803,
+              "final_kl": 1.0839651854230599,
+              "final_reduction": 10.393879324356742,
+              "final_mass": 1.6487055172703198e-05,
+              "max_abs_identity_error": 1.7763568394002505e-15
+            },
+            {
+              "hit": 5,
+              "kind": "passed",
+              "D": 6.392342270387871,
+              "minimum_centered_length": 5.59441848219658,
+              "length": 11.419236624779256,
+              "length_ratio": 2.0411838444190953,
+              "peak_linear_reduction": 11.89247099975361,
+              "final_projected": 11.478747456646284,
+              "final_kl": 0.04760113331278343,
+              "final_reduction": 11.431146323333499,
+              "final_mass": 5.843437184928626e-06,
+              "max_abs_identity_error": 3.552713678800501e-15
+            },
+            {
+              "hit": 8,
+              "kind": "passed",
+              "D": 6.392342270387871,
+              "minimum_centered_length": 5.59441848219658,
+              "length": 10.702651542461446,
+              "length_ratio": 1.9130945560331378,
+              "peak_linear_reduction": 11.611818476191816,
+              "final_projected": 11.455183428943924,
+              "final_kl": 0.6378744170236232,
+              "final_reduction": 10.8173090119203,
+              "final_mass": 1.079573924395473e-05,
+              "max_abs_identity_error": 3.552713678800501e-15
+            }
+          ],
+          "median_S": 8.319588214441679e-06,
+          "total_length": 1.7553080692887306,
+          "max_guard_mean": -0.0011677649642979533,
+          "max_guard_KL": 0.000902344849554604,
+          "shadow": {
+            "1": {
+              "mean_ce_delta": -0.00014456217975132116,
+              "ppl_relative": -0.0001445517311429112,
+              "max_ce_delta": 0.000535773044619603,
+              "kl0": 5.479717043059827e-06,
+              "ok": true
+            },
+            "4": {
+              "mean_ce_delta": -0.0007949407334925847,
+              "ppl_relative": -0.0007946248518156503,
+              "max_ce_delta": 0.0014330836011851034,
+              "kl0": 8.45322551049734e-05,
+              "ok": true
+            },
+            "8": {
+              "mean_ce_delta": -0.0015799466024190207,
+              "ppl_relative": -0.0015786991438449076,
+              "max_ce_delta": 0.0021310230227424842,
+              "kl0": 0.0002714339951731583,
+              "ok": true
+            },
+            "16": {
+              "mean_ce_delta": -0.002675245531302735,
+              "ppl_relative": -0.00267167025093795,
+              "max_ce_delta": 0.002803041512445259,
+              "kl0": 0.0006491094169422945,
+              "ok": true
+            },
+            "32": {
+              "mean_ce_delta": -0.0036428980538253386,
+              "ppl_relative": -0.003636270750682398,
+              "max_ce_delta": 0.0030419666206269458,
+              "kl0": 0.0010108463995765512,
+              "ok": true
+            },
+            "48": {
+              "mean_ce_delta": -0.004020379482170489,
+              "ppl_relative": -0.004012308576237774,
+              "max_ce_delta": 0.0027917486726761753,
+              "kl0": 0.0010598623456634943,
+              "ok": true
+            },
+            "64": {
+              "mean_ce_delta": -0.004264754237869335,
+              "ppl_relative": -0.004255673087725869,
+              "max_ce_delta": 0.0024005194275049657,
+              "kl0": 0.0010195310138462533,
+              "ok": true
+            }
+          },
+          "shadow_violations": [],
+          "backtracks": 0,
+          "status": "complete",
+          "elapsed": 238.81300000000192,
+          "median_linearization_relative": 0.0051165147298404285
+        }
+      },
+      "paired": {
+        "1": {
+          "step": 1,
+          "both_ever": 0,
+          "both_now": 0,
+          "equivalent": 6,
+          "both_near_Q": 0,
+          "medians": [
+            0.15070585608783119,
+            0.15069960082485823
+          ],
+          "full": {
+            "n": 6,
+            "projection": 8.081321004907205e-05,
+            "median_projection": 8.116974297077837e-05,
+            "relative_residual_median": 0.787773580435297,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "conditional_bootstrap95": [
+            5.956041152167459e-05,
+            0.00010051550023425756
+          ],
+          "eq_subset": {
+            "n": 6,
+            "projection": 8.081321004907205e-05,
+            "median_projection": 8.116974297077837e-05,
+            "relative_residual_median": 0.787773580435297,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "euclidean": {
+            "n": 6,
+            "projection": 0.00010542156037181414,
+            "median_projection": 0.00011779098065922418,
+            "relative_residual_median": 0.665540150004221,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "eq_mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "per_question_fisher": [
+            7.667308709998376e-05,
+            7.588174454251513e-05,
+            8.566639884157298e-05,
+            3.645219478230595e-05,
+            0.00012136014278800163,
+            8.884569224005287e-05
+          ],
+          "residuals": [
+            0.07521044961705269,
+            1.5088691244363572,
+            0.7593687867542863,
+            1.4876613891407244,
+            0.34374200413410205,
+            0.8161783741163078
+          ],
+          "shadow_pass": true,
+          "screen": false,
+          "weight_geometry": {
+            "kind": "effective_update",
+            "utc": "2026-12-12T17:43:33.957117+00:00",
+            "elapsed": 258.344,
+            "method": "adam",
+            "arm": "hard_low",
+            "step": 1,
+            "cosine": 0.999866859832022,
+            "relative_gap": 0.016318096151797218
+          },
+          "fit_time": [
+            1.0940000000009604,
+            1.4840000000003783
+          ],
+          "path": [
+            0.1135784313082695,
+            0.1135784313082695
+          ]
+        },
+        "4": {
+          "step": 4,
+          "both_ever": 0,
+          "both_now": 0,
+          "equivalent": 6,
+          "both_near_Q": 0,
+          "medians": [
+            0.009394771808292634,
+            0.00939269209805408
+          ],
+          "full": {
+            "n": 6,
+            "projection": 0.0010006173333419017,
+            "median_projection": 0.0009464320738106346,
+            "relative_residual_median": 0.32781755260403733,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "conditional_bootstrap95": [
+            0.0008256852887774264,
+            0.00124090924358626
+          ],
+          "eq_subset": {
+            "n": 6,
+            "projection": 0.0010006173333419017,
+            "median_projection": 0.0009464320738106346,
+            "relative_residual_median": 0.32781755260403733,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "euclidean": {
+            "n": 6,
+            "projection": 0.00109507882003646,
+            "median_projection": 0.001101147459444026,
+            "relative_residual_median": 0.32586018343028855,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "eq_mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "per_question_fisher": [
+            0.0015694167760000688,
+            0.0007988012518533948,
+            0.0009762525226587889,
+            0.0007480385156360026,
+            0.0009166116249624801,
+            0.0009945833089406752
+          ],
+          "residuals": [
+            0.22019486494674034,
+            0.5381327588513688,
+            0.3487070626667315,
+            0.30692804254134315,
+            0.47295927175395225,
+            0.2171119669856799
+          ],
+          "shadow_pass": true,
+          "screen": false,
+          "weight_geometry": null,
+          "fit_time": [
+            13.15599999999904,
+            13.078000000001339
+          ],
+          "path": [
+            0.46014946699142456,
+            0.46013905853033066
+          ]
+        },
+        "8": {
+          "step": 8,
+          "both_ever": 4,
+          "both_now": 4,
+          "equivalent": 6,
+          "both_near_Q": 0,
+          "medians": [
+            0.0007138807003047251,
+            0.0007129222659166287
+          ],
+          "full": {
+            "n": 6,
+            "projection": 0.004068983931553393,
+            "median_projection": 0.003805472496538736,
+            "relative_residual_median": 0.28980083560466363,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "conditional_bootstrap95": [
+            0.0034258133825529444,
+            0.0048242403953238245
+          ],
+          "eq_subset": {
+            "n": 6,
+            "projection": 0.004068983931553393,
+            "median_projection": 0.003805472496538736,
+            "relative_residual_median": 0.28980083560466363,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "euclidean": {
+            "n": 6,
+            "projection": 0.004345952078526574,
+            "median_projection": 0.004483201375797049,
+            "relative_residual_median": 0.3304976170796511,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "eq_mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "per_question_fisher": [
+            0.005785384994862916,
+            0.00295012693257294,
+            0.003937031995254179,
+            0.0036739129978232933,
+            0.0035218407185471584,
+            0.00454560595025988
+          ],
+          "residuals": [
+            0.27113117269116627,
+            0.6126575737820141,
+            0.308470498518161,
+            0.09108678288569928,
+            0.6679182034628871,
+            0.04957180856122604
+          ],
+          "shadow_pass": true,
+          "screen": false,
+          "weight_geometry": null,
+          "fit_time": [
+            28.39099999999962,
+            28.34400000000096
+          ],
+          "path": [
+            0.7994735240936279,
+            0.7993767783045769
+          ]
+        },
+        "16": {
+          "step": 16,
+          "both_ever": 6,
+          "both_now": 6,
+          "equivalent": 6,
+          "both_near_Q": 0,
+          "medians": [
+            4.424982858918063e-05,
+            4.3896049276682135e-05
+          ],
+          "full": {
+            "n": 6,
+            "projection": 0.01439578924206045,
+            "median_projection": 0.01418953268331016,
+            "relative_residual_median": 0.2937296683065166,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "conditional_bootstrap95": [
+            0.012572244912137452,
+            0.016590850039283848
+          ],
+          "eq_subset": {
+            "n": 6,
+            "projection": 0.01439578924206045,
+            "median_projection": 0.01418953268331016,
+            "relative_residual_median": 0.2937296683065166,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "euclidean": {
+            "n": 6,
+            "projection": 0.01531644328523974,
+            "median_projection": 0.01565412912724327,
+            "relative_residual_median": 0.3407424196119061,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "eq_mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "per_question_fisher": [
+            0.012710446687135663,
+            0.011140341037413447,
+            0.014732174237380047,
+            0.015021447336590818,
+            0.013646891129240274,
+            0.01912343502460244
+          ],
+          "residuals": [
+            0.2919794962019482,
+            0.6311269696816179,
+            0.295479840411085,
+            0.07030027204428153,
+            0.824124167437992,
+            0.1299409963545657
+          ],
+          "shadow_pass": true,
+          "screen": false,
+          "weight_geometry": {
+            "kind": "effective_update",
+            "utc": "2026-12-12T17:44:31.496044+00:00",
+            "elapsed": 315.891,
+            "method": "adam",
+            "arm": "hard_low",
+            "step": 16,
+            "cosine": 0.9999733126663005,
+            "relative_gap": 0.007307245163250464
+          },
+          "fit_time": [
+            58.64099999999962,
+            59.01499999999942
+          ],
+          "path": [
+            1.1686169914901257,
+            1.167712552472949
+          ]
+        },
+        "32": {
+          "step": 32,
+          "both_ever": 6,
+          "both_now": 6,
+          "equivalent": 6,
+          "both_near_Q": 0,
+          "medians": [
+            7.84561343695984e-06,
+            7.557536933919015e-06
+          ],
+          "full": {
+            "n": 6,
+            "projection": 0.048322151467853576,
+            "median_projection": 0.04999734875086358,
+            "relative_residual_median": 0.26722190980027116,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "conditional_bootstrap95": [
+            0.035916986027316126,
+            0.06085629025780702
+          ],
+          "eq_subset": {
+            "n": 6,
+            "projection": 0.048322151467853576,
+            "median_projection": 0.04999734875086358,
+            "relative_residual_median": 0.26722190980027116,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "euclidean": {
+            "n": 6,
+            "projection": 0.050972677826320215,
+            "median_projection": 0.05243094168178137,
+            "relative_residual_median": 0.3385062629357501,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "eq_mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "per_question_fisher": [
+            0.02305269632117009,
+            0.038846120899905676,
+            0.05510808930216662,
+            0.045617868949109935,
+            0.054376828552617225,
+            0.07293130478215189
+          ],
+          "residuals": [
+            0.29567954323325035,
+            0.6055809348874786,
+            0.19956395267127386,
+            0.11961981504557603,
+            0.8113771981522161,
+            0.23876427636729194
+          ],
+          "shadow_pass": true,
+          "screen": false,
+          "weight_geometry": null,
+          "fit_time": [
+            120.14099999999962,
+            119.7029999999977
+          ],
+          "path": [
+            1.4339844109490514,
+            1.4159316709265113
+          ]
+        },
+        "48": {
+          "step": 48,
+          "both_ever": 6,
+          "both_now": 6,
+          "equivalent": 3,
+          "both_near_Q": 0,
+          "medians": [
+            7.0283964538375115e-06,
+            6.5342591035760254e-06
+          ],
+          "full": {
+            "n": 6,
+            "projection": 0.09956703097636713,
+            "median_projection": 0.10384110442858172,
+            "relative_residual_median": 0.284081995442114,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "conditional_bootstrap95": [
+            0.06566799021948345,
+            0.12961273869814466
+          ],
+          "eq_subset": {
+            "n": 3,
+            "projection": 0.11896453622867917,
+            "median_projection": 0.12676386118566185,
+            "relative_residual_median": 0.2751755581191257,
+            "defined_relative_residual": 3,
+            "positive": 3
+          },
+          "euclidean": {
+            "n": 6,
+            "projection": 0.10254467060852665,
+            "median_projection": 0.10939971500280285,
+            "relative_residual_median": 0.36090949482940393,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "eq_mask": [
+            false,
+            false,
+            false,
+            true,
+            true,
+            true
+          ],
+          "per_question_fisher": [
+            0.03453739186479207,
+            0.08010492871864099,
+            0.12586625658873213,
+            0.08181595226843132,
+            0.12676386118566185,
+            0.14831379523194435
+          ],
+          "residuals": [
+            0.2929884327651022,
+            0.5068647478847824,
+            0.0697728297481127,
+            0.12047788301926067,
+            0.6165038787583711,
+            0.2751755581191257
+          ],
+          "shadow_pass": true,
+          "screen": false,
+          "weight_geometry": null,
+          "fit_time": [
+            180.73400000000038,
+            178.79599999999846
+          ],
+          "path": [
+            1.6242985604330897,
+            1.5678129745647311
+          ]
+        },
+        "64": {
+          "step": 64,
+          "both_ever": 6,
+          "both_now": 6,
+          "equivalent": 1,
+          "both_near_Q": 0,
+          "medians": [
+            9.622449236148442e-06,
+            8.319588214441679e-06
+          ],
+          "full": {
+            "n": 6,
+            "projection": 0.16751023601075327,
+            "median_projection": 0.18349489571843913,
+            "relative_residual_median": 0.29044696318345065,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "conditional_bootstrap95": [
+            0.10429101163425487,
+            0.21897458358303695
+          ],
+          "eq_subset": {
+            "n": 1,
+            "projection": 0.23943416970023915,
+            "median_projection": 0.23943416970023915,
+            "relative_residual_median": 0.3984076239394719,
+            "defined_relative_residual": 1,
+            "positive": 1
+          },
+          "euclidean": {
+            "n": 6,
+            "projection": 0.16746581146310183,
+            "median_projection": 0.17565427333379835,
+            "relative_residual_median": 0.3694390401069169,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "eq_mask": [
+            false,
+            false,
+            false,
+            false,
+            true,
+            false
+          ],
+          "per_question_fisher": [
+            0.04511089882571776,
+            0.13390021293781112,
+            0.2330895784990671,
+            0.11953187077125199,
+            0.23943416970023915,
+            0.23399468533043255
+          ],
+          "residuals": [
+            0.28843340458295613,
+            0.39110693787767337,
+            0.07477009843131377,
+            0.11252569883021821,
+            0.3984076239394719,
+            0.2924605217839452
+          ],
+          "shadow_pass": true,
+          "screen": false,
+          "weight_geometry": {
+            "kind": "effective_update",
+            "utc": "2026-12-12T17:47:30.379997+00:00",
+            "elapsed": 494.766,
+            "method": "adam",
+            "arm": "hard_low",
+            "step": 64,
+            "cosine": 0.9984701673986183,
+            "relative_gap": 0.05536790072858055
+          },
+          "fit_time": [
+            241.35900000000038,
+            237.73400000000038
+          ],
+          "path": [
+            1.8517861953005195,
+            1.7553080692887306
+          ]
+        }
+      }
+    },
+    "joint": {
+      "arms": {
+        "Wshape_low": {
+          "steps": 64,
+          "first": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "paths": [
+            {
+              "hit": 10,
+              "kind": "passed",
+              "D": 6.392342270387866,
+              "minimum_centered_length": 5.5944184821965734,
+              "length": 13.47734690950445,
+              "length_ratio": 2.4090702103166137,
+              "peak_linear_reduction": 12.399421749255973,
+              "final_projected": 12.399421749255973,
+              "final_kl": 4.620059442152708,
+              "final_reduction": 7.7793623071032645,
+              "final_mass": 0.0002251763427419472,
+              "max_abs_identity_error": 2.6645352591003757e-15
+            },
+            {
+              "hit": 10,
+              "kind": "passed",
+              "D": 6.392342270387868,
+              "minimum_centered_length": 5.594418482196576,
+              "length": 13.468017709649684,
+              "length_ratio": 2.4074026196841896,
+              "peak_linear_reduction": 12.394182903525408,
+              "final_projected": 12.394182903525408,
+              "final_kl": 4.614824511415501,
+              "final_reduction": 7.779358392109906,
+              "final_mass": 0.00022517722410905132,
+              "max_abs_identity_error": 2.6645352591003757e-15
+            },
+            {
+              "hit": 10,
+              "kind": "passed",
+              "D": 6.392342270387871,
+              "minimum_centered_length": 5.59441848219658,
+              "length": 13.460842128165,
+              "length_ratio": 2.4061199874485912,
+              "peak_linear_reduction": 12.390053914115496,
+              "final_projected": 12.390053914115496,
+              "final_kl": 4.610784145275253,
+              "final_reduction": 7.779269768840242,
+              "final_mass": 0.00022519717644099209,
+              "max_abs_identity_error": 3.552713678800501e-15
+            },
+            {
+              "hit": 10,
+              "kind": "passed",
+              "D": 6.392342270387866,
+              "minimum_centered_length": 5.5944184821965734,
+              "length": 13.470470746891168,
+              "length_ratio": 2.407841099080984,
+              "peak_linear_reduction": 12.396135183249104,
+              "final_projected": 12.396135183249104,
+              "final_kl": 4.6169939177195545,
+              "final_reduction": 7.779141265529548,
+              "final_mass": 0.00022522611036501064,
+              "max_abs_identity_error": 1.7763568394002505e-15
+            },
+            {
+              "hit": 10,
+              "kind": "passed",
+              "D": 6.392342270387871,
+              "minimum_centered_length": 5.59441848219658,
+              "length": 13.45802995107006,
+              "length_ratio": 2.40561731195088,
+              "peak_linear_reduction": 12.392620260199248,
+              "final_projected": 12.392620260199248,
+              "final_kl": 4.613248414539646,
+              "final_reduction": 7.779371845659604,
+              "final_mass": 0.00022517419537860053,
+              "max_abs_identity_error": 2.6645352591003757e-15
+            },
+            {
+              "hit": 10,
+              "kind": "passed",
+              "D": 6.392342270387871,
+              "minimum_centered_length": 5.59441848219658,
+              "length": 13.466006846759184,
+              "length_ratio": 2.4070431787705524,
+              "peak_linear_reduction": 12.393572110783786,
+              "final_projected": 12.393572110783786,
+              "final_kl": 4.614126895128596,
+              "final_reduction": 7.7794452156551905,
+              "final_mass": 0.00022515767867463843,
+              "max_abs_identity_error": 3.552713678800501e-15
+            }
+          ],
+          "median_S": 0.00022517678342549947,
+          "total_length": 1.8904250622726977,
+          "max_guard_mean": -0.000638950677771292,
+          "max_guard_KL": 0.0008837846550921434,
+          "shadow": {
+            "1": {
+              "mean_ce_delta": -0.00014625815167521963,
+              "ppl_relative": -0.00014624745647318042,
+              "max_ce_delta": 0.00034021933218331135,
+              "kl0": 3.1614426675367794e-06,
+              "ok": true
+            },
+            "4": {
+              "mean_ce_delta": -0.0009215638647676975,
+              "ppl_relative": -0.0009211393552035136,
+              "max_ce_delta": 0.0004862761769386381,
+              "kl0": 4.970974196224751e-05,
+              "ok": true
+            },
+            "8": {
+              "mean_ce_delta": -0.002263623644298607,
+              "ppl_relative": -0.002261063580335193,
+              "max_ce_delta": 0.0009621030308416545,
+              "kl0": 0.00022804496821645097,
+              "ok": true
+            },
+            "16": {
+              "mean_ce_delta": -0.004237017160345635,
+              "ppl_relative": -0.004228053667097284,
+              "max_ce_delta": 0.0012839672390877466,
+              "kl0": 0.0006393280862047326,
+              "ok": true
+            },
+            "32": {
+              "mean_ce_delta": -0.005107639492031671,
+              "ppl_relative": -0.005094617681113209,
+              "max_ce_delta": 0.0018148930063903723,
+              "kl0": 0.001003134670937534,
+              "ok": true
+            },
+            "48": {
+              "mean_ce_delta": -0.0041282325193682055,
+              "ppl_relative": -0.0041197230811749475,
+              "max_ce_delta": 0.004178030535828214,
+              "kl0": 0.0013361914468523776,
+              "ok": true
+            },
+            "64": {
+              "mean_ce_delta": -0.002425498156186108,
+              "ppl_relative": -0.0024225590123095257,
+              "max_ce_delta": 0.007175614033954836,
+              "kl0": 0.0016179096235321097,
+              "ok": true
+            }
+          },
+          "shadow_violations": [],
+          "backtracks": 0,
+          "status": "complete",
+          "elapsed": 244.84299999999712,
+          "median_linearization_relative": 0.0034269532468889224
+        },
+        "hard_low": {
+          "steps": 64,
+          "first": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "paths": [
+            {
+              "hit": 10,
+              "kind": "passed",
+              "D": 6.392342270387866,
+              "minimum_centered_length": 5.5944184821965734,
+              "length": 13.055975057565899,
+              "length_ratio": 2.3337501652968307,
+              "peak_linear_reduction": 10.214904026864776,
+              "final_projected": 10.214904026864776,
+              "final_kl": 2.435528611806406,
+              "final_reduction": 7.77937541505837,
+              "final_mass": 0.00022517339182451818,
+              "max_abs_identity_error": 2.6645352591003757e-15
+            },
+            {
+              "hit": 10,
+              "kind": "passed",
+              "D": 6.392342270387868,
+              "minimum_centered_length": 5.594418482196576,
+              "length": 13.047863583172102,
+              "length_ratio": 2.332300242589115,
+              "peak_linear_reduction": 10.211433962228634,
+              "final_projected": 10.211433962228634,
+              "final_kl": 2.4320225666911197,
+              "final_reduction": 7.7794113955375135,
+              "final_mass": 0.00022516529194796452,
+              "max_abs_identity_error": 3.552713678800501e-15
+            },
+            {
+              "hit": 10,
+              "kind": "passed",
+              "D": 6.392342270387871,
+              "minimum_centered_length": 5.59441848219658,
+              "length": 13.04067859382313,
+              "length_ratio": 2.331015928701649,
+              "peak_linear_reduction": 10.208240641929605,
+              "final_projected": 10.208240641929605,
+              "final_kl": 2.4289169388751315,
+              "final_reduction": 7.779323703054475,
+              "final_mass": 0.0002251850336707512,
+              "max_abs_identity_error": 2.6645352591003757e-15
+            },
+            {
+              "hit": 10,
+              "kind": "passed",
+              "D": 6.392342270387866,
+              "minimum_centered_length": 5.5944184821965734,
+              "length": 13.047880312206432,
+              "length_ratio": 2.3323032328971136,
+              "peak_linear_reduction": 10.211535831064063,
+              "final_projected": 10.211535831064063,
+              "final_kl": 2.4322280467192514,
+              "final_reduction": 7.779307784344812,
+              "final_mass": 0.00022518861754722326,
+              "max_abs_identity_error": 3.552713678800501e-15
+            },
+            {
+              "hit": 10,
+              "kind": "passed",
+              "D": 6.392342270387871,
+              "minimum_centered_length": 5.59441848219658,
+              "length": 13.039415605212547,
+              "length_ratio": 2.3307901700075857,
+              "peak_linear_reduction": 10.210609881074578,
+              "final_projected": 10.210609881074578,
+              "final_kl": 2.431145690159825,
+              "final_reduction": 7.779464190914755,
+              "final_mass": 0.00022515340725171962,
+              "max_abs_identity_error": 1.7763568394002505e-15
+            },
+            {
+              "hit": 10,
+              "kind": "passed",
+              "D": 6.392342270387871,
+              "minimum_centered_length": 5.59441848219658,
+              "length": 13.044673962554933,
+              "length_ratio": 2.3317300992172294,
+              "peak_linear_reduction": 10.210443436591259,
+              "final_projected": 10.210443436591259,
+              "final_kl": 2.4311252899844678,
+              "final_reduction": 7.779318146606791,
+              "final_mass": 0.00022518628462132596,
+              "max_abs_identity_error": 2.6645352591003757e-15
+            }
+          ],
+          "median_S": 0.0002251792127476351,
+          "total_length": 1.9061637441627681,
+          "max_guard_mean": -0.0005559433982298596,
+          "max_guard_KL": 0.0010241591459020922,
+          "shadow": {
+            "1": {
+              "mean_ce_delta": -0.0001763411664495266,
+              "ppl_relative": -0.0001763256192599175,
+              "max_ce_delta": 0.00014755713407965665,
+              "kl0": 2.737358945690247e-06,
+              "ok": true
+            },
+            "4": {
+              "mean_ce_delta": -0.0008953326415960989,
+              "ppl_relative": -0.000894931950919281,
+              "max_ce_delta": 0.0004420370022598652,
+              "kl0": 4.870420348347364e-05,
+              "ok": true
+            },
+            "8": {
+              "mean_ce_delta": -0.002053119589982573,
+              "ppl_relative": -0.0020510133816363124,
+              "max_ce_delta": 0.0009859195012256183,
+              "kl0": 0.00023017589998535406,
+              "ok": true
+            },
+            "16": {
+              "mean_ce_delta": -0.0035740191235944145,
+              "ppl_relative": -0.0035676399193088214,
+              "max_ce_delta": 0.0014810678350869466,
+              "kl0": 0.0006469173509143215,
+              "ok": true
+            },
+            "32": {
+              "mean_ce_delta": -0.0035809512528551983,
+              "ppl_relative": -0.0035745472932870964,
+              "max_ce_delta": 0.0022669506535843986,
+              "kl0": 0.0010123872119376283,
+              "ok": true
+            },
+            "48": {
+              "mean_ce_delta": -0.0021446950448686013,
+              "ppl_relative": -0.0021423968297346633,
+              "max_ce_delta": 0.004536959767553195,
+              "kl0": 0.001347823549298952,
+              "ok": true
+            },
+            "64": {
+              "mean_ce_delta": -0.00027382835945292483,
+              "ppl_relative": -0.0002737908718895019,
+              "max_ce_delta": 0.007320541367643929,
+              "kl0": 0.0016087925720143768,
+              "ok": true
+            }
+          },
+          "shadow_violations": [],
+          "backtracks": 0,
+          "status": "complete",
+          "elapsed": 239.625,
+          "median_linearization_relative": 0.0036729566011038826
+        }
+      },
+      "paired": {
+        "1": {
+          "step": 1,
+          "both_ever": 0,
+          "both_now": 0,
+          "equivalent": 6,
+          "both_near_Q": 0,
+          "medians": [
+            0.2194681349555977,
+            0.21961290179319404
+          ],
+          "full": {
+            "n": 6,
+            "projection": 0.09989034146534627,
+            "median_projection": 0.09990325338013278,
+            "relative_residual_median": 0.0011839632111917977,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "conditional_bootstrap95": [
+            0.0997165244421912,
+            0.10008038903777029
+          ],
+          "eq_subset": {
+            "n": 6,
+            "projection": 0.09989034146534627,
+            "median_projection": 0.09990325338013278,
+            "relative_residual_median": 0.0011839632111917977,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "euclidean": {
+            "n": 6,
+            "projection": 0.09985459744205998,
+            "median_projection": 0.09986581690134798,
+            "relative_residual_median": 0.0013743644826874194,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "eq_mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "per_question_fisher": [
+            0.10027779078615043,
+            0.09996073438719115,
+            0.09974106128384551,
+            0.0998525564681031,
+            0.09995395029216245,
+            0.09955595557462497
+          ],
+          "residuals": [
+            0.0025405524612232442,
+            0.0003768034587474162,
+            0.0011501998401167524,
+            0.0012177265822668432,
+            0.0005118105336129433,
+            0.002466003712704574
+          ],
+          "shadow_pass": true,
+          "screen": false,
+          "weight_geometry": {
+            "kind": "effective_update",
+            "utc": "2026-12-12T17:51:37.649971+00:00",
+            "elapsed": 742.047,
+            "method": "joint",
+            "arm": "hard_low",
+            "step": 1,
+            "cosine": 0.9907718074283407,
+            "relative_gap": 0.13814003057857638
+          },
+          "fit_time": [
+            1.125,
+            1.514999999999418
+          ],
+          "path": [
+            0.10651545971632004,
+            0.10269977152347565
+          ]
+        },
+        "4": {
+          "step": 4,
+          "both_ever": 0,
+          "both_now": 0,
+          "equivalent": 6,
+          "both_near_Q": 0,
+          "medians": [
+            0.037081855019638996,
+            0.03710263177667721
+          ],
+          "full": {
+            "n": 6,
+            "projection": 0.3450756101411887,
+            "median_projection": 0.34485055221436844,
+            "relative_residual_median": 0.0010270212280752403,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "conditional_bootstrap95": [
+            0.34431667480497546,
+            0.34598192195450633
+          ],
+          "eq_subset": {
+            "n": 6,
+            "projection": 0.3450756101411887,
+            "median_projection": 0.34485055221436844,
+            "relative_residual_median": 0.0010270212280752403,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "euclidean": {
+            "n": 6,
+            "projection": 0.34499875285848697,
+            "median_projection": 0.34489506874704656,
+            "relative_residual_median": 0.0011775565519548331,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "eq_mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "per_question_fisher": [
+            0.3468408367928799,
+            0.34534855224902694,
+            0.34420822167441395,
+            0.3458122474249575,
+            0.34389125052614394,
+            0.3443525521797099
+          ],
+          "residuals": [
+            0.0018948090307459974,
+            0.0005662895087504466,
+            0.0009087590868229858,
+            0.0016989683332448683,
+            0.00033083811362342547,
+            0.0011452833693274946
+          ],
+          "shadow_pass": true,
+          "screen": false,
+          "weight_geometry": null,
+          "fit_time": [
+            12.906999999999243,
+            13.592999999997119
+          ],
+          "path": [
+            0.4738045483827591,
+            0.4701581075787544
+          ]
+        },
+        "8": {
+          "step": 8,
+          "both_ever": 0,
+          "both_now": 0,
+          "equivalent": 6,
+          "both_near_Q": 0,
+          "medians": [
+            0.0027457345927142654,
+            0.0027459254364090137
+          ],
+          "full": {
+            "n": 6,
+            "projection": 0.5713728627702467,
+            "median_projection": 0.5714595102659092,
+            "relative_residual_median": 0.0009326932165499657,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "conditional_bootstrap95": [
+            0.5704274703621868,
+            0.5723213235362218
+          ],
+          "eq_subset": {
+            "n": 6,
+            "projection": 0.5713728627702467,
+            "median_projection": 0.5714595102659092,
+            "relative_residual_median": 0.0009326932165499657,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "euclidean": {
+            "n": 6,
+            "projection": 0.5713818290176844,
+            "median_projection": 0.5713730897826974,
+            "relative_residual_median": 0.0010633085278211013,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "eq_mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "per_question_fisher": [
+            0.5730214005675678,
+            0.5721920410456842,
+            0.5701886843646683,
+            0.5723375275749796,
+            0.5697705435824459,
+            0.5707269794861344
+          ],
+          "residuals": [
+            0.0011316640554289684,
+            0.0007358178717771652,
+            0.0011929381595054535,
+            0.0011295685613227663,
+            0.0006172695015129393,
+            7.66212951803042e-05
+          ],
+          "shadow_pass": true,
+          "screen": false,
+          "weight_geometry": null,
+          "fit_time": [
+            28.5779999999977,
+            28.51499999999578
+          ],
+          "path": [
+            0.8934579566121101,
+            0.891565129160881
+          ]
+        },
+        "16": {
+          "step": 16,
+          "both_ever": 6,
+          "both_now": 6,
+          "equivalent": 6,
+          "both_near_Q": 6,
+          "medians": [
+            0.00022525794713598442,
+            0.00022525044082020496
+          ],
+          "full": {
+            "n": 6,
+            "projection": 0.8163942835509057,
+            "median_projection": 0.8163442704341854,
+            "relative_residual_median": 0.00034735836297186825,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "conditional_bootstrap95": [
+            0.8158387398343846,
+            0.8169795708479756
+          ],
+          "eq_subset": {
+            "n": 6,
+            "projection": 0.8163942835509057,
+            "median_projection": 0.8163442704341854,
+            "relative_residual_median": 0.00034735836297186825,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "euclidean": {
+            "n": 6,
+            "projection": 0.8164334195928971,
+            "median_projection": 0.8163280417214998,
+            "relative_residual_median": 0.0003957173228138853,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "eq_mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "per_question_fisher": [
+            0.817389974718477,
+            0.8170843153682427,
+            0.8157225641764143,
+            0.8168372200400156,
+            0.8154803061739294,
+            0.8158513208283552
+          ],
+          "residuals": [
+            0.0004232839625146449,
+            0.00036159700808093193,
+            0.0005920313861760744,
+            0.0003331197178628045,
+            0.00028433253992628764,
+            0.00015354326838092
+          ],
+          "shadow_pass": true,
+          "screen": true,
+          "weight_geometry": {
+            "kind": "effective_update",
+            "utc": "2026-12-12T17:52:35.028347+00:00",
+            "elapsed": 799.422,
+            "method": "joint",
+            "arm": "hard_low",
+            "step": 16,
+            "cosine": 0.9849171325686844,
+            "relative_gap": 0.17321236682396046
+          },
+          "fit_time": [
+            58.96900000000096,
+            58.87399999999616
+          ],
+          "path": [
+            1.3767085745930672,
+            1.3762689493596554
+          ]
+        },
+        "32": {
+          "step": 32,
+          "both_ever": 6,
+          "both_now": 6,
+          "equivalent": 6,
+          "both_near_Q": 6,
+          "medians": [
+            0.0002252115236073575,
+            0.00022520239788592037
+          ],
+          "full": {
+            "n": 6,
+            "projection": 0.9662083534847337,
+            "median_projection": 0.9661444039575207,
+            "relative_residual_median": 4.740877148327217e-05,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "conditional_bootstrap95": [
+            0.9659795693055645,
+            0.9664785807972003
+          ],
+          "eq_subset": {
+            "n": 6,
+            "projection": 0.9662083534847337,
+            "median_projection": 0.9661444039575207,
+            "relative_residual_median": 4.740877148327217e-05,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "euclidean": {
+            "n": 6,
+            "projection": 0.9662142475267801,
+            "median_projection": 0.9661646388350642,
+            "relative_residual_median": 5.4354084948910375e-05,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "eq_mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "per_question_fisher": [
+            0.9667552141933625,
+            0.9662687333574126,
+            0.965954572174597,
+            0.9664117948408256,
+            0.9660200745576288,
+            0.9658397317845758
+          ],
+          "residuals": [
+            8.739962729243304e-05,
+            5.373351035499042e-05,
+            9.623784682597186e-05,
+            3.855578230156345e-05,
+            4.108403261155391e-05,
+            1.8909506997810344e-05
+          ],
+          "shadow_pass": true,
+          "screen": true,
+          "weight_geometry": null,
+          "fit_time": [
+            120.53299999999945,
+            119.1559999999954
+          ],
+          "path": [
+            1.693944152444601,
+            1.6974045550450683
+          ]
+        },
+        "48": {
+          "step": 48,
+          "both_ever": 6,
+          "both_now": 6,
+          "equivalent": 6,
+          "both_near_Q": 6,
+          "medians": [
+            0.00022517995363987951,
+            0.00022520765847623009
+          ],
+          "full": {
+            "n": 6,
+            "projection": 0.9937404358831862,
+            "median_projection": 0.9936829801093431,
+            "relative_residual_median": 8.164382645190198e-06,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "conditional_bootstrap95": [
+            0.9936546025150841,
+            0.9938686590365194
+          ],
+          "eq_subset": {
+            "n": 6,
+            "projection": 0.9937404358831862,
+            "median_projection": 0.9936829801093431,
+            "relative_residual_median": 8.164382645190198e-06,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "euclidean": {
+            "n": 6,
+            "projection": 0.993740996512431,
+            "median_projection": 0.9936864379365448,
+            "relative_residual_median": 9.349248087273094e-06,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "eq_mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "per_question_fisher": [
+            0.9940276808939864,
+            0.9936655934876953,
+            0.9936555513692843,
+            0.9937729934368831,
+            0.9937003667309908,
+            0.9936204293802761
+          ],
+          "residuals": [
+            1.901738504747309e-05,
+            8.252373446920137e-06,
+            1.429147505645679e-05,
+            6.322513361815153e-06,
+            8.07639184346026e-06,
+            2.7959402747411995e-06
+          ],
+          "shadow_pass": true,
+          "screen": true,
+          "weight_geometry": null,
+          "fit_time": [
+            183.34500000000116,
+            178.9069999999956
+          ],
+          "path": [
+            1.8072569048963487,
+            1.8161081308498979
+          ]
+        },
+        "64": {
+          "step": 64,
+          "both_ever": 6,
+          "both_now": 6,
+          "equivalent": 6,
+          "both_near_Q": 6,
+          "medians": [
+            0.00022517678342549947,
+            0.0002251792127476351
+          ],
+          "full": {
+            "n": 6,
+            "projection": 0.9987844768578431,
+            "median_projection": 0.9987518216240916,
+            "relative_residual_median": 1.134414608209823e-06,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "conditional_bootstrap95": [
+            0.998720758034916,
+            0.9988703405787859
+          ],
+          "eq_subset": {
+            "n": 6,
+            "projection": 0.9987844768578431,
+            "median_projection": 0.9987518216240916,
+            "relative_residual_median": 1.134414608209823e-06,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "euclidean": {
+            "n": 6,
+            "projection": 0.9987843767440633,
+            "median_projection": 0.998752060215339,
+            "relative_residual_median": 1.2298438888143555e-06,
+            "defined_relative_residual": 6,
+            "positive": 6
+          },
+          "eq_mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "per_question_fisher": [
+            0.9989841716316292,
+            0.9988071978280448,
+            0.9987686772467319,
+            0.9987349660014513,
+            0.9987181949361503,
+            0.99869365350305
+          ],
+          "residuals": [
+            5.4705454579879305e-06,
+            1.1771475293134592e-06,
+            1.8055398897549396e-06,
+            1.0916816871061868e-06,
+            8.754557814178622e-07,
+            7.725654614337013e-07
+          ],
+          "shadow_pass": true,
+          "screen": true,
+          "weight_geometry": {
+            "kind": "effective_update",
+            "utc": "2026-12-12T17:55:34.857085+00:00",
+            "elapsed": 979.25,
+            "method": "joint",
+            "arm": "hard_low",
+            "step": 64,
+            "cosine": 0.9674748818579078,
+            "relative_gap": 0.253647577183195
+          },
+          "fit_time": [
+            243.7819999999956,
+            238.6419999999962
+          ],
+          "path": [
+            1.8904250622726977,
+            1.9061637441627681
+          ]
+        }
+      }
+    }
+  },
+  "observations": [
+    {
+      "method": "adam",
+      "step": 1,
+      "hits": 0,
+      "equivalence": 6,
+      "near": 0,
+      "a": 8.081321004907205e-05,
+      "residual": 0.787773580435297,
+      "masses": [
+        0.15070585608783119,
+        0.15069960082485823
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 2,
+      "hits": 0,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.000264409699607692,
+      "residual": 0.405194124270141,
+      "masses": [
+        0.05632238300906245,
+        0.05632459890905317
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 3,
+      "hits": 0,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.0005625913215528649,
+      "residual": 0.3573464624673957,
+      "masses": [
+        0.021976972124089063,
+        0.02197484700213692
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 4,
+      "hits": 0,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.0010006173333419017,
+      "residual": 0.32781755260403733,
+      "masses": [
+        0.009394771808292634,
+        0.00939269209805408
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 5,
+      "hits": 1,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.0015816829560486854,
+      "residual": 0.27120521985997187,
+      "masses": [
+        0.004403586203488833,
+        0.004402432245628269
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 6,
+      "hits": 1,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.0023132207057662262,
+      "residual": 0.2906606085446588,
+      "masses": [
+        0.002241007908493712,
+        0.002239603820723027
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 7,
+      "hits": 2,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.003132127041001156,
+      "residual": 0.29747200194964707,
+      "masses": [
+        0.0012256833857407629,
+        0.0012245218246647728
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 8,
+      "hits": 4,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.004068983931553393,
+      "residual": 0.28980083560466363,
+      "masses": [
+        0.0007138807003047251,
+        0.0007129222659166287
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 9,
+      "hits": 5,
+      "equivalence": 6,
+      "near": 1,
+      "a": 0.005054456887877287,
+      "residual": 0.29522572551980014,
+      "masses": [
+        0.000439337426791942,
+        0.00043851779782695443
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 10,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 1,
+      "a": 0.006192686979313203,
+      "residual": 0.2935549619388208,
+      "masses": [
+        0.0002838326766718952,
+        0.0002831440472218766
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 11,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 1,
+      "a": 0.007372252372070794,
+      "residual": 0.29589304818844575,
+      "masses": [
+        0.00019145434303847276,
+        0.00019084783474225536
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 12,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.008647773918498209,
+      "residual": 0.2938831835901924,
+      "masses": [
+        0.00013420040810184099,
+        0.00013367378976212273
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 13,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.010001999087342022,
+      "residual": 0.2895898570869288,
+      "masses": [
+        9.738335129256883e-05,
+        9.690711848639859e-05
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 14,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 1,
+      "a": 0.011377991680264286,
+      "residual": 0.296874271463895,
+      "masses": [
+        7.287441066249885e-05,
+        7.244839963278385e-05
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 15,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.012836078298339456,
+      "residual": 0.29413821154983805,
+      "masses": [
+        5.607429757805121e-05,
+        5.569541497017685e-05
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 16,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.01439578924206045,
+      "residual": 0.2937296683065166,
+      "masses": [
+        4.424982858918063e-05,
+        4.3896049276682135e-05
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 17,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.016039056284892605,
+      "residual": 0.29244954759029895,
+      "masses": [
+        3.572089868181907e-05,
+        3.5394347978300926e-05
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 18,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.017686160447133347,
+      "residual": 0.2909721829533781,
+      "masses": [
+        2.9443228062661417e-05,
+        2.91341521354578e-05
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 19,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.019405365849130336,
+      "residual": 0.28965190919370226,
+      "masses": [
+        2.472635245214295e-05,
+        2.4433332981570537e-05
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 20,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.021236091239002785,
+      "residual": 0.2862800567450809,
+      "masses": [
+        2.1123345550227125e-05,
+        2.0839159992280605e-05
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 21,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.023120390406177294,
+      "residual": 0.2822886538928259,
+      "masses": [
+        1.8327003542270365e-05,
+        1.805501585449142e-05
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 22,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.02507081058307971,
+      "residual": 0.2816900077127966,
+      "masses": [
+        1.61295538515317e-05,
+        1.5860972514714505e-05
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 23,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.02711913676099064,
+      "residual": 0.28000869025244185,
+      "masses": [
+        1.437908615734785e-05,
+        1.4116368573995815e-05
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 24,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.029161318725840806,
+      "residual": 0.27651678053131856,
+      "masses": [
+        1.2973341142643988e-05,
+        1.2712965954549044e-05
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 25,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.031325069870494465,
+      "residual": 0.2737720835641414,
+      "masses": [
+        1.1829608200800959e-05,
+        1.157118359918606e-05
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 26,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.033543184490752144,
+      "residual": 0.2705750098537705,
+      "masses": [
+        1.089435364928889e-05,
+        1.0636741209473645e-05
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 27,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.03584825525974722,
+      "residual": 0.26676768977618,
+      "masses": [
+        1.0125269596541139e-05,
+        9.86501330457196e-06
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 28,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.03819970037829117,
+      "residual": 0.2630912040242472,
+      "masses": [
+        9.489207915816186e-06,
+        9.224284658172598e-06
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 29,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.04065499796170215,
+      "residual": 0.2614069661654903,
+      "masses": [
+        8.958934695111645e-06,
+        8.692025283007185e-06
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 30,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.04311848430619934,
+      "residual": 0.2632225967018313,
+      "masses": [
+        8.518248001801602e-06,
+        8.245443108016198e-06
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 31,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.045674618960531876,
+      "residual": 0.2656434161167026,
+      "masses": [
+        8.151279131969094e-06,
+        7.870280434123152e-06
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 32,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.048322151467853576,
+      "residual": 0.26722190980027116,
+      "masses": [
+        7.84561343695984e-06,
+        7.557536933919015e-06
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 33,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.051011304743543755,
+      "residual": 0.2687483207914373,
+      "masses": [
+        7.591997270667272e-06,
+        7.295033207099661e-06
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 34,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.05377475114977023,
+      "residual": 0.26986233152771216,
+      "masses": [
+        7.382928866991724e-06,
+        7.07591354832535e-06
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 35,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.05663365384043262,
+      "residual": 0.2715877313981471,
+      "masses": [
+        7.211984063604136e-06,
+        6.89370723080236e-06
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 36,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.05953346753014084,
+      "residual": 0.273189794287129,
+      "masses": [
+        7.07301521489991e-06,
+        6.743183043267082e-06
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 37,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.06248836681429064,
+      "residual": 0.2745039579345479,
+      "masses": [
+        6.965538346848267e-06,
+        6.621616230906775e-06
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 38,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.06552969660256704,
+      "residual": 0.27563514687059737,
+      "masses": [
+        6.882006638611085e-06,
+        6.524761578543883e-06
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 39,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.06862930083388306,
+      "residual": 0.2767446953587374,
+      "masses": [
+        6.822770867996789e-06,
+        6.448351518543366e-06
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 40,
+      "hits": 6,
+      "equivalence": 5,
+      "near": 0,
+      "a": 0.07180466838465052,
+      "residual": 0.2777535438719132,
+      "masses": [
+        6.782792217244625e-06,
+        6.3969797430695116e-06
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 41,
+      "hits": 6,
+      "equivalence": 5,
+      "near": 0,
+      "a": 0.0750486063732201,
+      "residual": 0.27862553733697504,
+      "masses": [
+        6.761593795717463e-06,
+        6.373569875328204e-06
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 42,
+      "hits": 6,
+      "equivalence": 5,
+      "near": 0,
+      "a": 0.07835851254475854,
+      "residual": 0.2792424813672644,
+      "masses": [
+        6.7581008290679965e-06,
+        6.363548174786957e-06
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 43,
+      "hits": 6,
+      "equivalence": 4,
+      "near": 0,
+      "a": 0.08171440494010779,
+      "residual": 0.28016048525176446,
+      "masses": [
+        6.7697221361214345e-06,
+        6.36568388823972e-06
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 44,
+      "hits": 6,
+      "equivalence": 3,
+      "near": 0,
+      "a": 0.08515957772449603,
+      "residual": 0.28146815629705324,
+      "masses": [
+        6.796071518480354e-06,
+        6.380055262500936e-06
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 45,
+      "hits": 6,
+      "equivalence": 3,
+      "near": 0,
+      "a": 0.08865767395495205,
+      "residual": 0.28191544266309787,
+      "masses": [
+        6.8356851133467526e-06,
+        6.404094332972916e-06
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 46,
+      "hits": 6,
+      "equivalence": 3,
+      "near": 0,
+      "a": 0.09224542376557586,
+      "residual": 0.2829924563956785,
+      "masses": [
+        6.887744925712652e-06,
+        6.43864205500743e-06
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 47,
+      "hits": 6,
+      "equivalence": 3,
+      "near": 0,
+      "a": 0.09586197714499609,
+      "residual": 0.2834368959110132,
+      "masses": [
+        6.9521090759551464e-06,
+        6.480964435837238e-06
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 48,
+      "hits": 6,
+      "equivalence": 3,
+      "near": 0,
+      "a": 0.09956703097636713,
+      "residual": 0.284081995442114,
+      "masses": [
+        7.0283964538375115e-06,
+        6.5342591035760254e-06
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 49,
+      "hits": 6,
+      "equivalence": 3,
+      "near": 0,
+      "a": 0.10335389687198027,
+      "residual": 0.2845373016794954,
+      "masses": [
+        7.115703252060147e-06,
+        6.594234225327723e-06
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 50,
+      "hits": 6,
+      "equivalence": 3,
+      "near": 0,
+      "a": 0.10716801197873507,
+      "residual": 0.2851276454350236,
+      "masses": [
+        7.2131727123400676e-06,
+        6.662411638427261e-06
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 51,
+      "hits": 6,
+      "equivalence": 3,
+      "near": 0,
+      "a": 0.11109845923564075,
+      "residual": 0.28589243183582036,
+      "masses": [
+        7.321348038176209e-06,
+        6.73738553136248e-06
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 52,
+      "hits": 6,
+      "equivalence": 3,
+      "near": 0,
+      "a": 0.11505179043859493,
+      "residual": 0.2863148145135286,
+      "masses": [
+        7.43871121157867e-06,
+        6.820748388860105e-06
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 53,
+      "hits": 6,
+      "equivalence": 3,
+      "near": 0,
+      "a": 0.11903594589004761,
+      "residual": 0.28674667109088436,
+      "masses": [
+        7.566479594066424e-06,
+        6.910357649789013e-06
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 54,
+      "hits": 6,
+      "equivalence": 2,
+      "near": 0,
+      "a": 0.12316607648530871,
+      "residual": 0.28718593679765614,
+      "masses": [
+        7.704846749207435e-06,
+        7.0065208142562165e-06
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 55,
+      "hits": 6,
+      "equivalence": 2,
+      "near": 0,
+      "a": 0.1273194363276549,
+      "residual": 0.2876405807930137,
+      "masses": [
+        7.85173106372569e-06,
+        7.108821224858587e-06
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 56,
+      "hits": 6,
+      "equivalence": 2,
+      "near": 0,
+      "a": 0.13154203232556622,
+      "residual": 0.2881091000407738,
+      "masses": [
+        8.009294084276537e-06,
+        7.218944838344542e-06
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 57,
+      "hits": 6,
+      "equivalence": 2,
+      "near": 0,
+      "a": 0.13580063576865273,
+      "residual": 0.28873286715724583,
+      "masses": [
+        8.176624522849587e-06,
+        7.3349406740172395e-06
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 58,
+      "hits": 6,
+      "equivalence": 2,
+      "near": 0,
+      "a": 0.14016362478471017,
+      "residual": 0.288943650820461,
+      "masses": [
+        8.352794747650737e-06,
+        7.456713040824377e-06
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 59,
+      "hits": 6,
+      "equivalence": 1,
+      "near": 0,
+      "a": 0.14453651340210869,
+      "residual": 0.28921072875709786,
+      "masses": [
+        8.539379656837051e-06,
+        7.585400439042479e-06
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 60,
+      "hits": 6,
+      "equivalence": 1,
+      "near": 0,
+      "a": 0.14900077818590884,
+      "residual": 0.2893553192304621,
+      "masses": [
+        8.735872045002422e-06,
+        7.720540508353767e-06
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 61,
+      "hits": 6,
+      "equivalence": 1,
+      "near": 0,
+      "a": 0.15353666985824127,
+      "residual": 0.28978851112374476,
+      "masses": [
+        8.942214826935585e-06,
+        7.860665709276884e-06
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 62,
+      "hits": 6,
+      "equivalence": 1,
+      "near": 0,
+      "a": 0.15811271497355894,
+      "residual": 0.29002005663867947,
+      "masses": [
+        9.15758271650507e-06,
+        8.007618903345915e-06
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 63,
+      "hits": 6,
+      "equivalence": 1,
+      "near": 0,
+      "a": 0.16278700209154107,
+      "residual": 0.29026912724619347,
+      "masses": [
+        9.385683388144892e-06,
+        8.160310376488753e-06
+      ]
+    },
+    {
+      "method": "adam",
+      "step": 64,
+      "hits": 6,
+      "equivalence": 1,
+      "near": 0,
+      "a": 0.16751023601075327,
+      "residual": 0.29044696318345065,
+      "masses": [
+        9.622449236148442e-06,
+        8.319588214441679e-06
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 1,
+      "hits": 0,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.09989034146534627,
+      "residual": 0.0011839632111917977,
+      "masses": [
+        0.2194681349555977,
+        0.21961290179319404
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 2,
+      "hits": 0,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.19054250390231314,
+      "residual": 0.0013662905345562231,
+      "masses": [
+        0.12663162155510702,
+        0.12667894423774878
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 3,
+      "hits": 0,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.2719616917703917,
+      "residual": 0.001152318377357498,
+      "masses": [
+        0.06950516251903474,
+        0.06953628602324627
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 4,
+      "hits": 0,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.3450756101411887,
+      "residual": 0.0010270212280752403,
+      "masses": [
+        0.037081855019638996,
+        0.03710263177667721
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 5,
+      "hits": 0,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.4109141403553898,
+      "residual": 0.0009478084172209707,
+      "masses": [
+        0.019489900980881457,
+        0.01949839427222328
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 6,
+      "hits": 0,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.4701179140074292,
+      "residual": 0.0009389744207777826,
+      "masses": [
+        0.010167550095709856,
+        0.010170413550544558
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 7,
+      "hits": 0,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.52339780448688,
+      "residual": 0.000953133693846694,
+      "masses": [
+        0.00528676730178375,
+        0.005287831738993983
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 8,
+      "hits": 0,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.5713728627702467,
+      "residual": 0.0009326932165499657,
+      "masses": [
+        0.0027457345927142654,
+        0.0027459254364090137
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 9,
+      "hits": 0,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.6144941784952621,
+      "residual": 0.0008382664683383418,
+      "masses": [
+        0.00142600331711274,
+        0.0014254734222168713
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 10,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.6533926822153154,
+      "residual": 0.0007962478164959097,
+      "masses": [
+        0.0007405544586951524,
+        0.0007402012550603016
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 11,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 0,
+      "a": 0.6883713477263396,
+      "residual": 0.0007320092041066268,
+      "masses": [
+        0.00038474961790980263,
+        0.00038447254971511237
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 12,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.7198451996590886,
+      "residual": 0.0006595138658228531,
+      "masses": [
+        0.00022451397822106085,
+        0.00022449393965860137
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 13,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.7478964366520714,
+      "residual": 0.0005700037057332738,
+      "masses": [
+        0.00022521607353418266,
+        0.0002252229892493221
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 14,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.773186972641938,
+      "residual": 0.0004841743464902641,
+      "masses": [
+        0.00022522000614974655,
+        0.0002252304056158123
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 15,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.7958829903630191,
+      "residual": 0.00042083665163889926,
+      "masses": [
+        0.00022524777258582017,
+        0.0002252753309695623
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 16,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.8163942835509057,
+      "residual": 0.00034735836297186825,
+      "masses": [
+        0.00022525794713598442,
+        0.00022525044082020496
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 17,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.8347800213778331,
+      "residual": 0.0003008920922934556,
+      "masses": [
+        0.00022522632704972343,
+        0.00022524777006045527
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 18,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.8514110469291862,
+      "residual": 0.0002645869908534036,
+      "masses": [
+        0.00022526924332166086,
+        0.00022525386802233155
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 19,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.8662901997617024,
+      "residual": 0.00023138457160458079,
+      "masses": [
+        0.00022526040887297814,
+        0.00022525440789164042
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 20,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.8797169679437792,
+      "residual": 0.00020489670991097564,
+      "masses": [
+        0.0002252316147728535,
+        0.00022523104005685852
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 21,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.8917773831792732,
+      "residual": 0.00017713394306406518,
+      "masses": [
+        0.0002252667922365775,
+        0.00022527131478004283
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 22,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9026346880358969,
+      "residual": 0.00015952107885180435,
+      "masses": [
+        0.00022522603882708047,
+        0.00022522802191085768
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 23,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9124403777896123,
+      "residual": 0.00014249673188790926,
+      "masses": [
+        0.000225211808464411,
+        0.00022523842784687308
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 24,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9212199264486071,
+      "residual": 0.00012083377002158327,
+      "masses": [
+        0.00022525386999367993,
+        0.00022522998711883605
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 25,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9290813647927338,
+      "residual": 0.00011317431385262246,
+      "masses": [
+        0.0002252345392558561,
+        0.0002252379213749844
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 26,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.936159638627846,
+      "residual": 9.6155608234506e-05,
+      "masses": [
+        0.00022521403804917845,
+        0.00022520934623456536
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 27,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9425660503625951,
+      "residual": 8.28573784516546e-05,
+      "masses": [
+        0.0002252030657175962,
+        0.00022523551561137714
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 28,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9483611697523404,
+      "residual": 7.39672890343551e-05,
+      "masses": [
+        0.00022524232407047196,
+        0.00022520220844734774
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 29,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9535309845868476,
+      "residual": 6.792523183843323e-05,
+      "masses": [
+        0.0002252019480289379,
+        0.00022523755655479768
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 30,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9582194959929728,
+      "residual": 6.59144606665935e-05,
+      "masses": [
+        0.00022522163756535826,
+        0.00022521331003081812
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 31,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9623787031648823,
+      "residual": 5.609185201383347e-05,
+      "masses": [
+        0.00022519004206112846,
+        0.0002252054354629261
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 32,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9662083534847337,
+      "residual": 4.740877148327217e-05,
+      "masses": [
+        0.0002252115236073575,
+        0.00022520239788592037
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 33,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9695862220031153,
+      "residual": 4.4625620820598875e-05,
+      "masses": [
+        0.00022521414425449366,
+        0.0002252272511079632
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 34,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9726315171095945,
+      "residual": 3.696042594233132e-05,
+      "masses": [
+        0.00022519693778162524,
+        0.00022519759116498524
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 35,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.975363369916229,
+      "residual": 3.624272354416721e-05,
+      "masses": [
+        0.00022522004415573824,
+        0.00022520275952447603
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 36,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9778541450896576,
+      "residual": 3.104512200441685e-05,
+      "masses": [
+        0.00022520224510285948,
+        0.0002252241877198728
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 37,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9800828736650575,
+      "residual": 2.7966843275636924e-05,
+      "masses": [
+        0.00022520932564855275,
+        0.000225176634207694
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 38,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9820732401997402,
+      "residual": 2.6950694694245127e-05,
+      "masses": [
+        0.0002252088610706954,
+        0.0002252247373128491
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 39,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.983914713070576,
+      "residual": 2.229762628821788e-05,
+      "masses": [
+        0.0002252117650239126,
+        0.00022519395653145495
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 40,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9854825419516641,
+      "residual": 1.9658652222169475e-05,
+      "masses": [
+        0.0002251997453579929,
+        0.00022520865925875736
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 41,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9868898221321194,
+      "residual": 1.736296431863924e-05,
+      "masses": [
+        0.0002252163701964021,
+        0.00022521873313665274
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 42,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9882563725384194,
+      "residual": 1.4830144027607778e-05,
+      "masses": [
+        0.00022520699635989377,
+        0.0002252140336001667
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 43,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9893709526848398,
+      "residual": 1.62570340401389e-05,
+      "masses": [
+        0.0002251900212552383,
+        0.0002251850879511534
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 44,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9904366566230982,
+      "residual": 1.3741383056383646e-05,
+      "masses": [
+        0.00022521559537202237,
+        0.00022519898507698555
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 45,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9914444246929358,
+      "residual": 1.1682876786443187e-05,
+      "masses": [
+        0.00022518922683311706,
+        0.0002251902509813813
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 46,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9923336203493062,
+      "residual": 1.1234696633758688e-05,
+      "masses": [
+        0.0002251932522496219,
+        0.00022520455492364188
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 47,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9930780734996822,
+      "residual": 9.642603674338374e-06,
+      "masses": [
+        0.00022521303234422028,
+        0.00022518312473532732
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 48,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9937404358831862,
+      "residual": 8.164382645190198e-06,
+      "masses": [
+        0.00022517995363987951,
+        0.00022520765847623009
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 49,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9943799647569853,
+      "residual": 7.809185477516302e-06,
+      "masses": [
+        0.00022520952169152863,
+        0.00022519967059463493
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 50,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9949430702902685,
+      "residual": 7.024141098563751e-06,
+      "masses": [
+        0.0002251911914782399,
+        0.00022519390748040088
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 51,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9954654835463462,
+      "residual": 6.381034681710641e-06,
+      "masses": [
+        0.0002252187169894949,
+        0.00022521538097319496
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 52,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9958715552731133,
+      "residual": 5.397447585329032e-06,
+      "masses": [
+        0.00022519556510377096,
+        0.00022518550774099327
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 53,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9962922214676628,
+      "residual": 4.459959791773444e-06,
+      "masses": [
+        0.00022519706962185787,
+        0.00022520602007062603
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 54,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9966615650502083,
+      "residual": 3.7453738582838734e-06,
+      "masses": [
+        0.0002251934016423639,
+        0.00022519582920960918
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 55,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9969890427059602,
+      "residual": 3.4508302279645403e-06,
+      "masses": [
+        0.00022519142690444858,
+        0.00022518596934258968
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 56,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9972523290654546,
+      "residual": 3.939952732480157e-06,
+      "masses": [
+        0.00022519201987967924,
+        0.0002252047538984161
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 57,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9975455973855836,
+      "residual": 2.559676380831487e-06,
+      "masses": [
+        0.00022519793394656186,
+        0.0002251820521910872
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 58,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9977828889285809,
+      "residual": 2.9305456149523173e-06,
+      "masses": [
+        0.0002251937273357897,
+        0.00022520732343613156
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 59,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9980087477332823,
+      "residual": 2.621328626722786e-06,
+      "masses": [
+        0.00022519631323585142,
+        0.00022519579551286787
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 60,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9982246629267502,
+      "residual": 2.4795957679743017e-06,
+      "masses": [
+        0.00022519867833472977,
+        0.00022519939123976295
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 61,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9984282161484671,
+      "residual": 2.1277131781719372e-06,
+      "masses": [
+        0.00022520089847047624,
+        0.00022518256093585225
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 62,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9985488105237695,
+      "residual": 1.926015387221084e-06,
+      "masses": [
+        0.0002251960407459359,
+        0.00022521740423240454
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 63,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9986775564974208,
+      "residual": 1.2535876765899296e-06,
+      "masses": [
+        0.00022519675328342673,
+        0.00022519412877129662
+      ]
+    },
+    {
+      "method": "joint",
+      "step": 64,
+      "hits": 6,
+      "equivalence": 6,
+      "near": 6,
+      "a": 0.9987844768578431,
+      "residual": 1.134414608209823e-06,
+      "masses": [
+        0.00022517678342549947,
+        0.0002251792127476351
+      ]
+    }
+  ],
+  "paired_contrasts": {
+    "joint-adam@16": {
+      "delta": 0.8019984943088453,
+      "conditional_interval": [
+        0.7996115580141764,
+        0.8042225426679256
+      ]
+    },
+    "joint-adam@64": {
+      "delta": 0.8312742408470899,
+      "conditional_interval": [
+        0.7797586784091592,
+        0.8945751407852014
+      ]
+    }
+  },
+  "completed_arms": 4,
+  "total_accepted_steps": 256,
+  "elapsed_s": 979.25,
+  "peak_reserved_gib": 13.91406,
+  "status": "verified_complete_log"
+}

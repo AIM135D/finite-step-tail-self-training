@@ -1,0 +1,1460 @@
+{
+  "adamw:r32": {
+    "status": "complete",
+    "assigned": 24,
+    "observed_pairs": 24,
+    "ratios_in_acceptance_interval": true,
+    "first_pass_both": {
+      "aligned": 24,
+      "nominal": 24
+    },
+    "equivalence_count": {
+      "aligned": 2,
+      "nominal": 1,
+      "full": 3
+    },
+    "all_observed_fisher": {
+      "aligned": 0.723576401448135,
+      "nominal": 0.7072862252796545,
+      "full": 0.6975479427308873
+    },
+    "both_full_and_aligned_equivalent": 1,
+    "matched_weighted_fisher": {
+      "aligned": 0.932600708129938,
+      "full": 0.933242795308333
+    },
+    "matched_transfer_ratio": 0.9993119827105841,
+    "matched_median_relative_fisher_residual": {
+      "aligned": 0.05710814643620304,
+      "full": 0.06421827401915532
+    },
+    "matched_weighted_fisher_diff_ci": {
+      "paired_reset_block_resamples": 5000,
+      "defined": 3427,
+      "seed": 20261206,
+      "95_percent_interval": null
+    },
+    "first_pass_rate_diff": 0,
+    "first_pass_rate_diff_ci": {
+      "paired_reset_block_resamples": 5000,
+      "defined": 5000,
+      "seed": 20261205,
+      "95_percent_interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "seconds_including_alignment": 1525.2810000000009,
+    "peak_reserved_gib": 8.84765625,
+    "blocks": [
+      {
+        "block": "H1",
+        "status": "completed",
+        "elapsed_seconds_including_alignment": 380.7970000000005,
+        "peak_reserved_gib": 8.74609375,
+        "actual_initial_rms_ratios": {
+          "W": 0.9991216381157255,
+          "E": 0.9992794530106125
+        },
+        "initial_rms": {
+          "aligned": {
+            "W": 0.597045622042463,
+            "E": 0.5920202544779319
+          },
+          "nominal": {
+            "W": 0.4828791660693092,
+            "E": 0.47884588109018106
+          },
+          "full": {
+            "W": 0.5975705051973951,
+            "E": 0.592447140481377
+          }
+        },
+        "rows": [
+          {
+            "row": 1357,
+            "aligned": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.8988985161211498,
+                "off_direction_per_target_norm": 0.04454537892643876,
+                "amplitude": 1.6817336402889254,
+                "off_direction_norm": 0.08333917668845381
+              },
+              "euclidean": {
+                "coefficient": 0.9037590767285618,
+                "off_direction_per_target_norm": 0.05240632546355998,
+                "amplitude": 0.6963562825541958,
+                "off_direction_norm": 0.040379648649537705
+              }
+            },
+            "nominal": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.9055625186311598,
+                "off_direction_per_target_norm": 0.051119364508651996,
+                "amplitude": 1.6942012069820083,
+                "off_direction_norm": 0.09563833227287835
+              },
+              "euclidean": {
+                "coefficient": 0.8988109658150775,
+                "off_direction_per_target_norm": 0.05714918652745183,
+                "amplitude": 0.6925437088162341,
+                "off_direction_norm": 0.044034075126866155
+              }
+            },
+            "full": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.8684701714029033,
+                "off_direction_per_target_norm": 0.046201833824504816,
+                "amplitude": 1.6248057780072103,
+                "off_direction_norm": 0.08643820942211514
+              },
+              "euclidean": {
+                "coefficient": 0.8766247538312127,
+                "off_direction_per_target_norm": 0.05567305405401035,
+                "amplitude": 0.6754489891073403,
+                "off_direction_norm": 0.042896698863399904
+              }
+            },
+            "first_pass_both": {
+              "aligned": true,
+              "nominal": true
+            }
+          },
+          {
+            "row": 6310,
+            "aligned": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.9940467663112096,
+                "off_direction_per_target_norm": 0.10024184120713475,
+                "amplitude": 1.8597448509979266,
+                "off_direction_norm": 0.18754072178245607
+              },
+              "euclidean": {
+                "coefficient": 1.0343860289281108,
+                "off_direction_per_target_norm": 0.12926137240513327,
+                "amplitude": 0.7970057821579299,
+                "off_direction_norm": 0.0995973053921832
+              }
+            },
+            "nominal": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 1.1810911336102308,
+                "off_direction_per_target_norm": 0.17073841614369642,
+                "amplitude": 2.209682913050447,
+                "off_direction_norm": 0.3194315409013368
+              },
+              "euclidean": {
+                "coefficient": 1.2474136566320078,
+                "off_direction_per_target_norm": 0.22001208071405476,
+                "amplitude": 0.9611459061456183,
+                "off_direction_norm": 0.16952172164912874
+              }
+            },
+            "full": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.9888223935673442,
+                "off_direction_per_target_norm": 0.10467373108237721,
+                "amplitude": 1.8499706626605388,
+                "off_direction_norm": 0.19583226766842857
+              },
+              "euclidean": {
+                "coefficient": 1.0308109814856021,
+                "off_direction_per_target_norm": 0.13497858084754136,
+                "amplitude": 0.7942511688864021,
+                "off_direction_norm": 0.10400247721292331
+              }
+            },
+            "first_pass_both": {
+              "aligned": true,
+              "nominal": true
+            }
+          },
+          {
+            "row": 4718,
+            "aligned": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.8387924237360653,
+                "off_direction_per_target_norm": 0.08548950155968972,
+                "amplitude": 1.569282194728093,
+                "off_direction_norm": 0.15994082545029584
+              },
+              "euclidean": {
+                "coefficient": 0.8699250839764168,
+                "off_direction_per_target_norm": 0.1097079351724453,
+                "amplitude": 0.6702868199910822,
+                "off_direction_norm": 0.0845311675097297
+              }
+            },
+            "nominal": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.7980373279386822,
+                "off_direction_per_target_norm": 0.073102007015213,
+                "amplitude": 1.4930341929943582,
+                "off_direction_norm": 0.136765276797444
+              },
+              "euclidean": {
+                "coefficient": 0.8239372176787563,
+                "off_direction_per_target_norm": 0.09359548158263897,
+                "amplitude": 0.6348526645372207,
+                "off_direction_norm": 0.07211634527055633
+              }
+            },
+            "full": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.8353613178572574,
+                "off_direction_per_target_norm": 0.08844578320813547,
+                "amplitude": 1.562862998260083,
+                "off_direction_norm": 0.16547168150267136
+              },
+              "euclidean": {
+                "coefficient": 0.8681530074819752,
+                "off_direction_per_target_norm": 0.11365690323699323,
+                "amplitude": 0.6689214156130284,
+                "off_direction_norm": 0.08757389072232294
+              }
+            },
+            "first_pass_both": {
+              "aligned": true,
+              "nominal": true
+            }
+          },
+          {
+            "row": 819,
+            "aligned": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.8017738597279185,
+                "off_direction_per_target_norm": 0.033439985960876155,
+                "amplitude": 1.5000248054998535,
+                "off_direction_norm": 0.06256228963850621
+              },
+              "euclidean": {
+                "coefficient": 0.8086099288963905,
+                "off_direction_per_target_norm": 0.04071222150448302,
+                "amplitude": 0.6230428203951756,
+                "off_direction_norm": 0.03136921326865919
+              }
+            },
+            "nominal": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.6973162151004473,
+                "off_direction_per_target_norm": 0.03876249746626476,
+                "amplitude": 1.3045968102313774,
+                "off_direction_norm": 0.0725200840823792
+              },
+              "euclidean": {
+                "coefficient": 0.6930520887115645,
+                "off_direction_per_target_norm": 0.04338157349553213,
+                "amplitude": 0.5340042369019049,
+                "off_direction_norm": 0.0334259782596612
+              }
+            },
+            "full": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.7744858216716161,
+                "off_direction_per_target_norm": 0.03832509975779517,
+                "amplitude": 1.4489720884759185,
+                "off_direction_norm": 0.07170176429730186
+              },
+              "euclidean": {
+                "coefficient": 0.7857022365271273,
+                "off_direction_per_target_norm": 0.04816693835847029,
+                "amplitude": 0.6053921921349338,
+                "off_direction_norm": 0.037113154380407284
+              }
+            },
+            "first_pass_both": {
+              "aligned": true,
+              "nominal": true
+            }
+          },
+          {
+            "row": 204,
+            "aligned": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.37151617934125114,
+                "off_direction_per_target_norm": 0.03047212528542546,
+                "amplitude": 0.69506317510217,
+                "off_direction_norm": 0.057009770585372786
+              },
+              "euclidean": {
+                "coefficient": 0.3836720517416124,
+                "off_direction_per_target_norm": 0.03929368710310005,
+                "amplitude": 0.2956235246210133,
+                "off_direction_norm": 0.030276216951545615
+              }
+            },
+            "nominal": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.33726438809633236,
+                "off_direction_per_target_norm": 0.020575955047219357,
+                "amplitude": 0.6309820930404324,
+                "off_direction_norm": 0.03849519735920647
+              },
+              "euclidean": {
+                "coefficient": 0.3453481878967212,
+                "off_direction_per_target_norm": 0.026524792573432085,
+                "amplitude": 0.26609456712855445,
+                "off_direction_norm": 0.020437643645933597
+              }
+            },
+            "full": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.32002346829068584,
+                "off_direction_per_target_norm": 0.028189861611620248,
+                "amplitude": 0.5987263552606055,
+                "off_direction_norm": 0.05273992306931533
+              },
+              "euclidean": {
+                "coefficient": 0.3312410844848409,
+                "off_direction_per_target_norm": 0.03634982575993519,
+                "amplitude": 0.25522488919949393,
+                "off_direction_norm": 0.028007939493462638
+              }
+            },
+            "first_pass_both": {
+              "aligned": true,
+              "nominal": true
+            }
+          },
+          {
+            "row": 3427,
+            "aligned": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.8177471572021753,
+                "off_direction_per_target_norm": 0.099004789176911,
+                "amplitude": 1.5299089706497928,
+                "off_direction_norm": 0.18522634259870555
+              },
+              "euclidean": {
+                "coefficient": 0.8565467232926218,
+                "off_direction_per_target_norm": 0.12761876299338604,
+                "amplitude": 0.6599786463280755,
+                "off_direction_norm": 0.09833165682155603
+              }
+            },
+            "nominal": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.8208490171661608,
+                "off_direction_per_target_norm": 0.09965691491205614,
+                "amplitude": 1.5357121866473111,
+                "off_direction_norm": 0.18644639332392438
+              },
+              "euclidean": {
+                "coefficient": 0.8599213035313129,
+                "off_direction_per_target_norm": 0.12846118175279456,
+                "amplitude": 0.6625787974200036,
+                "off_direction_norm": 0.09898074971673237
+              }
+            },
+            "full": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.8019284998297588,
+                "off_direction_per_target_norm": 0.09870293750285393,
+                "amplitude": 1.500314118983788,
+                "off_direction_norm": 0.18466161353804383
+              },
+              "euclidean": {
+                "coefficient": 0.8406873879890839,
+                "off_direction_per_target_norm": 0.12723766006191373,
+                "amplitude": 0.6477588545050948,
+                "off_direction_norm": 0.0980380128322849
+              }
+            },
+            "first_pass_both": {
+              "aligned": true,
+              "nominal": true
+            }
+          }
+        ],
+        "raw_sha256": {
+          "aligned": {
+            "calibration.json": "ceb578b751d4057a20319717ee90c2c1f5c3ced607bf2f3147d7c793d9bef9f9",
+            "run-index.jsonl": "9bf5c466e507b1ad96c0d007644de87cbe5191b08e722f6ada2d952722ce3a94",
+            "target-bank.jsonl": "bb6dde4dddd32d0d4589204dd94032676b7f513a9e8e826a4bebe1425d2e64ce",
+            "traces.jsonl": "060ac00c99adf20ff7e30375a7ec57b70195ab1d5c91cd394eaef2b3583abaf2"
+          },
+          "nominal": {
+            "calibration.json": "fb302c097ec3f3a516fdf49bc169d773a7fb4854e787fde0bd27b83b74f9931f",
+            "run-index.jsonl": "428934e7af1e84158092c064265d67822a9f511d7aedab7c77c2771ae7149669",
+            "target-bank.jsonl": "bb6dde4dddd32d0d4589204dd94032676b7f513a9e8e826a4bebe1425d2e64ce",
+            "traces.jsonl": "5ff93142d6acc349fca075a3132eb4ec7d13e7d28f0ab6d487be3d2677ece699"
+          }
+        }
+      },
+      {
+        "block": "H2",
+        "status": "completed",
+        "elapsed_seconds_including_alignment": 381.53099999999904,
+        "peak_reserved_gib": 8.74609375,
+        "actual_initial_rms_ratios": {
+          "W": 0.9993748828887861,
+          "E": 0.9999085326972366
+        },
+        "initial_rms": {
+          "aligned": {
+            "W": 0.5896721656549795,
+            "E": 0.5882240419854716
+          },
+          "nominal": {
+            "W": 0.47670227525613423,
+            "E": 0.47556409425933216
+          },
+          "full": {
+            "W": 0.5900410103868903,
+            "E": 0.5882778501737025
+          }
+        },
+        "rows": [
+          {
+            "row": 3967,
+            "aligned": {
+              "equivalent": true,
+              "fisher": {
+                "coefficient": 1.1662436458412089,
+                "off_direction_per_target_norm": 0.11308610091862975,
+                "amplitude": 2.181905005748199,
+                "off_direction_norm": 0.21157082446260955
+              },
+              "euclidean": {
+                "coefficient": 1.2115361998758782,
+                "off_direction_per_target_norm": 0.1458266337275501,
+                "amplitude": 0.9335019321513179,
+                "off_direction_norm": 0.11236102095648236
+              }
+            },
+            "nominal": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.8874276204662898,
+                "off_direction_per_target_norm": 0.06467244264332059,
+                "amplitude": 1.6602729405980805,
+                "off_direction_norm": 0.12099455104481427
+              },
+              "euclidean": {
+                "coefficient": 0.9136870388052873,
+                "off_direction_per_target_norm": 0.08338067635824345,
+                "amplitude": 0.7040058862407367,
+                "off_direction_norm": 0.06424572579216227
+              }
+            },
+            "full": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 1.153525303543961,
+                "off_direction_per_target_norm": 0.11714316466538269,
+                "amplitude": 2.1581104797740247,
+                "off_direction_norm": 0.21916111464703733
+              },
+              "euclidean": {
+                "coefficient": 1.2003555147085698,
+                "off_direction_per_target_norm": 0.15105759483525574,
+                "amplitude": 0.9248870915815295,
+                "off_direction_norm": 0.1163915338718636
+              }
+            },
+            "first_pass_both": {
+              "aligned": true,
+              "nominal": true
+            }
+          },
+          {
+            "row": 1738,
+            "aligned": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.45567477173326476,
+                "off_direction_per_target_norm": 0.03215356172846842,
+                "amplitude": 0.8525140256784299,
+                "off_direction_norm": 0.0601555408581674
+              },
+              "euclidean": {
+                "coefficient": 0.4628569857500172,
+                "off_direction_per_target_norm": 0.03942106335713187,
+                "amplitude": 0.3566363849067345,
+                "off_direction_norm": 0.030374361752552044
+              }
+            },
+            "nominal": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.5975554085651728,
+                "off_direction_per_target_norm": 0.0757318566323281,
+                "amplitude": 1.11795604787182,
+                "off_direction_norm": 0.14168541682513913
+              },
+              "euclidean": {
+                "coefficient": 0.5821512179771052,
+                "off_direction_per_target_norm": 0.08495581695979368,
+                "amplitude": 0.44855389945553925,
+                "off_direction_norm": 0.06545938890442236
+              }
+            },
+            "full": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.43295841378932315,
+                "off_direction_per_target_norm": 0.03322412470420845,
+                "amplitude": 0.8100143856700996,
+                "off_direction_norm": 0.062158438558030965
+              },
+              "euclidean": {
+                "coefficient": 0.44182063850516945,
+                "off_direction_per_target_norm": 0.04138112360514153,
+                "amplitude": 0.34042764859288493,
+                "off_direction_norm": 0.03188460967484893
+              }
+            },
+            "first_pass_both": {
+              "aligned": true,
+              "nominal": true
+            }
+          },
+          {
+            "row": 1583,
+            "aligned": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.780624744395681,
+                "off_direction_per_target_norm": 0.09463176998041535,
+                "amplitude": 1.4604572925062282,
+                "off_direction_norm": 0.1770449368443492
+              },
+              "euclidean": {
+                "coefficient": 0.8181339351146948,
+                "off_direction_per_target_norm": 0.12201714582858451,
+                "amplitude": 0.6303811716615423,
+                "off_direction_norm": 0.09401554934820944
+              }
+            },
+            "nominal": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.8008273385368947,
+                "off_direction_per_target_norm": 0.09604523561916375,
+                "amplitude": 1.4982539754232171,
+                "off_direction_norm": 0.1796893651879769
+              },
+              "euclidean": {
+                "coefficient": 0.8387731663012064,
+                "off_direction_per_target_norm": 0.12383152568220987,
+                "amplitude": 0.6462839256962134,
+                "off_direction_norm": 0.09541354892856801
+              }
+            },
+            "full": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.7880317595505552,
+                "off_direction_per_target_norm": 0.09762484902868558,
+                "amplitude": 1.4743149486672746,
+                "off_direction_norm": 0.18264463651371832
+              },
+              "euclidean": {
+                "coefficient": 0.8266126406657429,
+                "off_direction_per_target_norm": 0.1258689241372728,
+                "amplitude": 0.6369141072971893,
+                "off_direction_norm": 0.09698338678777371
+              }
+            },
+            "first_pass_both": {
+              "aligned": true,
+              "nominal": true
+            }
+          },
+          {
+            "row": 80,
+            "aligned": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.7628201958498103,
+                "off_direction_per_target_norm": 0.07206864896390165,
+                "amplitude": 1.4271470714937904,
+                "off_direction_norm": 0.1348319851452866
+              },
+              "euclidean": {
+                "coefficient": 0.7903211132562237,
+                "off_direction_per_target_norm": 0.0927853774597186,
+                "amplitude": 0.6089510873222356,
+                "off_direction_norm": 0.07149215115727486
+              }
+            },
+            "nominal": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.7193825870752211,
+                "off_direction_per_target_norm": 0.05538925292594094,
+                "amplitude": 1.3458804027655369,
+                "off_direction_norm": 0.10362679244146435
+              },
+              "euclidean": {
+                "coefficient": 0.7396611573251222,
+                "off_direction_per_target_norm": 0.07111027618098435,
+                "amplitude": 0.5699170355545469,
+                "off_direction_norm": 0.05479124785339763
+              }
+            },
+            "full": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.7307240538952474,
+                "off_direction_per_target_norm": 0.07375085409625247,
+                "amplitude": 1.3670989562945408,
+                "off_direction_norm": 0.13797919354557253
+              },
+              "euclidean": {
+                "coefficient": 0.7592966010013568,
+                "off_direction_per_target_norm": 0.09502392953825398,
+                "amplitude": 0.5850463603013363,
+                "off_direction_norm": 0.07321698008995406
+              }
+            },
+            "first_pass_both": {
+              "aligned": true,
+              "nominal": true
+            }
+          },
+          {
+            "row": 1516,
+            "aligned": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.17435070524123492,
+                "off_direction_per_target_norm": 0.014126465530909293,
+                "amplitude": 0.3261897099102182,
+                "off_direction_norm": 0.02642895930480127
+              },
+              "euclidean": {
+                "coefficient": 0.1801175705620362,
+                "off_direction_per_target_norm": 0.018209191419784602,
+                "amplitude": 0.1387825639475635,
+                "off_direction_norm": 0.01403038173768444
+              }
+            },
+            "nominal": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.2525988536590931,
+                "off_direction_per_target_norm": 0.012793494398767103,
+                "amplitude": 0.47258281338586944,
+                "off_direction_norm": 0.023935126737215397
+              },
+              "euclidean": {
+                "coefficient": 0.25789068764379586,
+                "off_direction_per_target_norm": 0.01647533692505121,
+                "amplitude": 0.198707603804145,
+                "off_direction_norm": 0.012694427829688383
+              }
+            },
+            "full": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.14816807816977712,
+                "off_direction_per_target_norm": 0.013698133220323068,
+                "amplitude": 0.27720508712185926,
+                "off_direction_norm": 0.025627599815363136
+              },
+              "euclidean": {
+                "coefficient": 0.15372767608758006,
+                "off_direction_per_target_norm": 0.017660905857864923,
+                "amplitude": 0.11844886076667789,
+                "off_direction_norm": 0.01360792169771607
+              }
+            },
+            "first_pass_both": {
+              "aligned": true,
+              "nominal": true
+            }
+          },
+          {
+            "row": 3991,
+            "aligned": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.6240902690735042,
+                "off_direction_per_target_norm": 0.02618642014255995,
+                "amplitude": 1.1675996580869032,
+                "off_direction_norm": 0.04899171917928413
+              },
+              "euclidean": {
+                "coefficient": 0.6343615932959275,
+                "off_direction_per_target_norm": 0.033755659684649976,
+                "amplitude": 0.48878256636904893,
+                "off_direction_norm": 0.026009106075321066
+              }
+            },
+            "nominal": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.633813700318669,
+                "off_direction_per_target_norm": 0.01059425967368328,
+                "amplitude": 1.1857910569275554,
+                "off_direction_norm": 0.01982061664098718
+              },
+              "euclidean": {
+                "coefficient": 0.6327657047810253,
+                "off_direction_per_target_norm": 0.011867244451526275,
+                "amplitude": 0.48755291676195356,
+                "off_direction_norm": 0.009143842029604015
+              }
+            },
+            "full": {
+              "equivalent": true,
+              "fisher": {
+                "coefficient": 0.5964383413567884,
+                "off_direction_per_target_norm": 0.030382417193319487,
+                "amplitude": 1.1158661462098283,
+                "off_direction_norm": 0.05684193727205089
+              },
+              "euclidean": {
+                "coefficient": 0.6085391185868233,
+                "off_direction_per_target_norm": 0.03917743557168124,
+                "amplitude": 0.4688860663417721,
+                "off_direction_norm": 0.030186643871347
+              }
+            },
+            "first_pass_both": {
+              "aligned": true,
+              "nominal": true
+            }
+          }
+        ],
+        "raw_sha256": {
+          "aligned": {
+            "calibration.json": "9913a5f9f792cfbea2e20e981f4f93815d98efc4b519bd7fd996f01a89d3d198",
+            "run-index.jsonl": "a640d4e8ec187be9e1e43ef2853dc21918bb56f43a83aeb00cf082c200ae1adc",
+            "target-bank.jsonl": "9e2e128452aee3a982003bff64e06219700a27a07bea9ee23d23d2742119da56",
+            "traces.jsonl": "9291ff377631f3e555b3be91f92c4606e728e93718e2a8013a921194bf813ac4"
+          },
+          "nominal": {
+            "calibration.json": "af28ee9d8d9fd7dea86750b3d9c20360bb90c6ba7247d360a96d0dbcd7dde9cb",
+            "run-index.jsonl": "73cda9f223488150ef5e6e064240cc95bf215e278b6564a8d3775d94a5535268",
+            "target-bank.jsonl": "9e2e128452aee3a982003bff64e06219700a27a07bea9ee23d23d2742119da56",
+            "traces.jsonl": "49ef6d1a049b7d5452412db7bc0faa6d6cfc5f6502729a40a6ced5930f70bdf6"
+          }
+        }
+      },
+      {
+        "block": "H3",
+        "status": "completed",
+        "elapsed_seconds_including_alignment": 383.2970000000023,
+        "peak_reserved_gib": 8.84765625,
+        "actual_initial_rms_ratios": {
+          "W": 0.99950979199085,
+          "E": 0.9985772457052073
+        },
+        "initial_rms": {
+          "aligned": {
+            "W": 0.5321316448746829,
+            "E": 0.5236379254704668
+          },
+          "nominal": {
+            "W": 0.4271075798860019,
+            "E": 0.4202728816185357
+          },
+          "full": {
+            "W": 0.5323926280049434,
+            "E": 0.524383995051547
+          }
+        },
+        "rows": [
+          {
+            "row": 7411,
+            "aligned": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.4389647746364586,
+                "off_direction_per_target_norm": 0.005756107330104985,
+                "amplitude": 0.8212515819844616,
+                "off_direction_norm": 0.010769001350589126
+              },
+              "euclidean": {
+                "coefficient": 0.43822053077545364,
+                "off_direction_per_target_norm": 0.006819261713286146,
+                "amplitude": 0.33765372609516103,
+                "off_direction_norm": 0.00525431595510749
+              }
+            },
+            "nominal": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.6138404486507183,
+                "off_direction_per_target_norm": 0.020517802863473215,
+                "amplitude": 1.1484234468653058,
+                "off_direction_norm": 0.03838640144742306
+              },
+              "euclidean": {
+                "coefficient": 0.6069301172261812,
+                "off_direction_per_target_norm": 0.02614755950336979,
+                "amplitude": 0.4676463131431905,
+                "off_direction_norm": 0.020146981427329975
+              }
+            },
+            "full": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.41757764285849286,
+                "off_direction_per_target_norm": 0.0038493939184412154,
+                "amplitude": 0.7812387681514819,
+                "off_direction_norm": 0.007201764305164014
+              },
+              "euclidean": {
+                "coefficient": 0.41889120927717455,
+                "off_direction_per_target_norm": 0.00451098883556927,
+                "amplitude": 0.3227602718445442,
+                "off_direction_norm": 0.003475766381845095
+              }
+            },
+            "first_pass_both": {
+              "aligned": true,
+              "nominal": true
+            }
+          },
+          {
+            "row": 7204,
+            "aligned": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.7280833554750475,
+                "off_direction_per_target_norm": 0.033947131379867816,
+                "amplitude": 1.3621585194293524,
+                "off_direction_norm": 0.06351109920526019
+              },
+              "euclidean": {
+                "coefficient": 0.713673620197626,
+                "off_direction_per_target_norm": 0.042767773424702574,
+                "amplitude": 0.5498933531232195,
+                "off_direction_norm": 0.03295303857190551
+              }
+            },
+            "nominal": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.7404760639118085,
+                "off_direction_per_target_norm": 0.06809263157803694,
+                "amplitude": 1.3853438226628316,
+                "off_direction_norm": 0.12739332319150365
+              },
+              "euclidean": {
+                "coefficient": 0.7117068273612015,
+                "off_direction_per_target_norm": 0.08731070592935405,
+                "amplitude": 0.5483779176676947,
+                "off_direction_norm": 0.06727385668781312
+              }
+            },
+            "full": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.6701073650338152,
+                "off_direction_per_target_norm": 0.02633481020860801,
+                "amplitude": 1.2536922446436136,
+                "off_direction_norm": 0.04926933957967657
+              },
+              "euclidean": {
+                "coefficient": 0.6589254589865217,
+                "off_direction_per_target_norm": 0.03318857970705795,
+                "amplitude": 0.5077092943410438,
+                "off_direction_norm": 0.025572164731908695
+              }
+            },
+            "first_pass_both": {
+              "aligned": true,
+              "nominal": true
+            }
+          },
+          {
+            "row": 6747,
+            "aligned": {
+              "equivalent": true,
+              "fisher": {
+                "coefficient": 0.932600708129938,
+                "off_direction_per_target_norm": 0.05325909780639115,
+                "amplitude": 1.7447864866738858,
+                "off_direction_norm": 0.09964152218088049
+              },
+              "euclidean": {
+                "coefficient": 0.9516072457239156,
+                "off_direction_per_target_norm": 0.06823248182549911,
+                "amplitude": 0.7332238216435285,
+                "off_direction_norm": 0.05257387573405456
+              }
+            },
+            "nominal": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.874768633945507,
+                "off_direction_per_target_norm": 0.05146629760121119,
+                "amplitude": 1.6365894623164285,
+                "off_direction_norm": 0.0962874033773718
+              },
+              "euclidean": {
+                "coefficient": 0.8903361832264017,
+                "off_direction_per_target_norm": 0.0648954542554461,
+                "amplitude": 0.6860137958661285,
+                "off_direction_norm": 0.05000265938525223
+              }
+            },
+            "full": {
+              "equivalent": true,
+              "fisher": {
+                "coefficient": 0.933242795308333,
+                "off_direction_per_target_norm": 0.059931241555513014,
+                "amplitude": 1.7459877564374233,
+                "off_direction_norm": 0.11212432017698869
+              },
+              "euclidean": {
+                "coefficient": 0.9547494096196428,
+                "off_direction_per_target_norm": 0.07681662650054996,
+                "amplitude": 0.7356448933936734,
+                "off_direction_norm": 0.059188053371377634
+              }
+            },
+            "first_pass_both": {
+              "aligned": true,
+              "nominal": true
+            }
+          },
+          {
+            "row": 716,
+            "aligned": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.9067838691312152,
+                "off_direction_per_target_norm": 0.09173581012656072,
+                "amplitude": 1.696486210445347,
+                "off_direction_norm": 0.17162693579104993
+              },
+              "euclidean": {
+                "coefficient": 0.9409365314715689,
+                "off_direction_per_target_norm": 0.11791972351468948,
+                "amplitude": 0.7250019192579285,
+                "off_direction_norm": 0.09085844050800078
+              }
+            },
+            "nominal": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.9475874350846029,
+                "off_direction_per_target_norm": 0.08310903546609816,
+                "amplitude": 1.772824894153121,
+                "off_direction_norm": 0.1554872527306135
+              },
+              "euclidean": {
+                "coefficient": 0.9769561225486886,
+                "off_direction_per_target_norm": 0.10638355928891204,
+                "amplitude": 0.7527554093057177,
+                "off_direction_norm": 0.0819696994241756
+              }
+            },
+            "full": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.8789772365706622,
+                "off_direction_per_target_norm": 0.0900830883358106,
+                "amplitude": 1.6444632639596586,
+                "off_direction_norm": 0.16853488726310636
+              },
+              "euclidean": {
+                "coefficient": 0.9126624235263402,
+                "off_direction_per_target_norm": 0.11583071968249571,
+                "amplitude": 0.7032164089286209,
+                "off_direction_norm": 0.08924884013962205
+              }
+            },
+            "first_pass_both": {
+              "aligned": true,
+              "nominal": true
+            }
+          },
+          {
+            "row": 333,
+            "aligned": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.6492927013895253,
+                "off_direction_per_target_norm": 0.06355608610649786,
+                "amplitude": 1.2147504515111136,
+                "off_direction_norm": 0.11890597896591878
+              },
+              "euclidean": {
+                "coefficient": 0.6745647496879282,
+                "off_direction_per_target_norm": 0.08195255197846661,
+                "amplitude": 0.5197595393842666,
+                "off_direction_norm": 0.06314534029149736
+              }
+            },
+            "nominal": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.6280999161486687,
+                "off_direction_per_target_norm": 0.04817727350874229,
+                "amplitude": 1.1751012372430105,
+                "off_direction_norm": 0.09013402525867854
+              },
+              "euclidean": {
+                "coefficient": 0.6471717073116031,
+                "off_direction_per_target_norm": 0.06211775582813904,
+                "amplitude": 0.4986528997407939,
+                "off_direction_norm": 0.0478624122765893
+              }
+            },
+            "full": {
+              "equivalent": true,
+              "fisher": {
+                "coefficient": 0.6114660792926763,
+                "off_direction_per_target_norm": 0.06194442427182468,
+                "amplitude": 1.143981280422401,
+                "off_direction_norm": 0.11589074879751748
+              },
+              "euclidean": {
+                "coefficient": 0.6360685531097207,
+                "off_direction_per_target_norm": 0.07987308740936977,
+                "amplitude": 0.49009779763035494,
+                "off_direction_norm": 0.061543090029977335
+              }
+            },
+            "first_pass_both": {
+              "aligned": true,
+              "nominal": true
+            }
+          },
+          {
+            "row": 4322,
+            "aligned": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.4356596022048477,
+                "off_direction_per_target_norm": 0.044835865106768784,
+                "amplitude": 0.8150679922181986,
+                "off_direction_norm": 0.08388264224406297
+              },
+              "euclidean": {
+                "coefficient": 0.45345282948756704,
+                "off_direction_per_target_norm": 0.05781205759598072,
+                "amplitude": 0.3493903793460673,
+                "off_direction_norm": 0.04454482455664161
+              }
+            },
+            "nominal": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.48714047405062433,
+                "off_direction_per_target_norm": 0.038779051766614496,
+                "amplitude": 0.9113826622969032,
+                "off_direction_norm": 0.07255105523573001
+              },
+              "euclidean": {
+                "coefficient": 0.5024826452142406,
+                "off_direction_per_target_norm": 0.04999948178904702,
+                "amplitude": 0.3871683902041514,
+                "off_direction_norm": 0.03852514919605526
+              }
+            },
+            "full": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.3927684756423314,
+                "off_direction_per_target_norm": 0.041738407315408274,
+                "amplitude": 0.7348237275804852,
+                "off_direction_norm": 0.07808766219494256
+              },
+              "euclidean": {
+                "coefficient": 0.4093434711803598,
+                "off_direction_per_target_norm": 0.053818704569328066,
+                "amplitude": 0.3154036349054545,
+                "off_direction_norm": 0.04146790224385848
+              }
+            },
+            "first_pass_both": {
+              "aligned": true,
+              "nominal": true
+            }
+          }
+        ],
+        "raw_sha256": {
+          "aligned": {
+            "calibration.json": "3b88f145fcc639a0416f997a38e3d96fef377eb3ccf935f42739f815b7d71453",
+            "run-index.jsonl": "4585438c9b56d51dc0e822eadad2b55441b41634cf78b8de8b4c857daf1ccd40",
+            "target-bank.jsonl": "1d1506a584f78555a2dbfb5159168ba0132cf8c46ee8943da0ed7260e92a6acb",
+            "traces.jsonl": "b21c786433c4d08abb9ed7b4952f8b7c940d363764d24e3a626b71405a149047"
+          },
+          "nominal": {
+            "calibration.json": "bb27080ce99bfa6db500974af89e9c879704e5a362f3e506e436bd932f1ad8ce",
+            "run-index.jsonl": "b1eaa800b1c2e54a024a512183322d47045a41f4c80e4b8e9616677ed9792a3c",
+            "target-bank.jsonl": "1d1506a584f78555a2dbfb5159168ba0132cf8c46ee8943da0ed7260e92a6acb",
+            "traces.jsonl": "1a27b8258c210326f1787139f022ae965b072ffef3b4ebd93a8389cfe1014c37"
+          }
+        }
+      },
+      {
+        "block": "H4",
+        "status": "completed",
+        "elapsed_seconds_including_alignment": 379.65599999999904,
+        "peak_reserved_gib": 8.84765625,
+        "actual_initial_rms_ratios": {
+          "W": 0.998087890375081,
+          "E": 0.9981038446765919
+        },
+        "initial_rms": {
+          "aligned": {
+            "W": 0.5381879409216792,
+            "E": 0.5354195942087836
+          },
+          "nominal": {
+            "W": 0.4329505201249634,
+            "E": 0.4308118146077601
+          },
+          "full": {
+            "W": 0.5392189867361564,
+            "E": 0.5364367616300202
+          }
+        },
+        "rows": [
+          {
+            "row": 5972,
+            "aligned": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.8981853444256175,
+                "off_direction_per_target_norm": 0.11582883030409424,
+                "amplitude": 1.6803993797354049,
+                "off_direction_norm": 0.21670214929074283
+              },
+              "euclidean": {
+                "coefficient": 0.9439157334719444,
+                "off_direction_per_target_norm": 0.14933623610541033,
+                "amplitude": 0.7272974270800674,
+                "off_direction_norm": 0.1150652080877881
+              }
+            },
+            "nominal": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 1.0276454787042641,
+                "off_direction_per_target_norm": 0.131954926059177,
+                "amplitude": 1.9226040991649103,
+                "off_direction_norm": 0.24687218209363157
+              },
+              "euclidean": {
+                "coefficient": 1.0798028729449576,
+                "off_direction_per_target_norm": 0.1701317907908402,
+                "amplitude": 0.8319999586805011,
+                "off_direction_norm": 0.1310884110931923
+              }
+            },
+            "full": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.9357962216592419,
+                "off_direction_per_target_norm": 0.1219611485924995,
+                "amplitude": 1.7507649175021158,
+                "off_direction_norm": 0.2281749971969465
+              },
+              "euclidean": {
+                "coefficient": 0.984042797685223,
+                "off_direction_per_target_norm": 0.15724936625791608,
+                "amplitude": 0.7582157702368738,
+                "off_direction_norm": 0.12116236167468526
+              }
+            },
+            "first_pass_both": {
+              "aligned": true,
+              "nominal": true
+            }
+          },
+          {
+            "row": 6493,
+            "aligned": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 1.0912913444967338,
+                "off_direction_per_target_norm": 0.1144927063584981,
+                "amplitude": 2.0416780453878722,
+                "off_direction_norm": 0.214202418179159
+              },
+              "euclidean": {
+                "coefficient": 1.1354465389491823,
+                "off_direction_per_target_norm": 0.14748650390686,
+                "amplitude": 0.8748740137291641,
+                "off_direction_norm": 0.11363996913786142
+              }
+            },
+            "nominal": {
+              "equivalent": true,
+              "fisher": {
+                "coefficient": 0.6971219283038566,
+                "off_direction_per_target_norm": 0.059682180636705696,
+                "amplitude": 1.3042333224340004,
+                "off_direction_norm": 0.11165835642454315
+              },
+              "euclidean": {
+                "coefficient": 0.7193235460480085,
+                "off_direction_per_target_norm": 0.07671278287615509,
+                "amplitude": 0.5542466829687364,
+                "off_direction_norm": 0.059108040719651554
+              }
+            },
+            "full": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 1.0502008219583694,
+                "off_direction_per_target_norm": 0.11337135430219149,
+                "amplitude": 1.9648024995832065,
+                "off_direction_norm": 0.2121045000695202
+              },
+              "euclidean": {
+                "coefficient": 1.094013372738183,
+                "off_direction_per_target_norm": 0.14605619686668064,
+                "amplitude": 0.8429493046556118,
+                "off_direction_norm": 0.11253790187341332
+              }
+            },
+            "first_pass_both": {
+              "aligned": true,
+              "nominal": true
+            }
+          },
+          {
+            "row": 3452,
+            "aligned": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.7716351653611494,
+                "off_direction_per_target_norm": 0.07707754997025802,
+                "amplitude": 1.4436388450360464,
+                "off_direction_norm": 0.1442030511468365
+              },
+              "euclidean": {
+                "coefficient": 0.8004698562940737,
+                "off_direction_per_target_norm": 0.09911091848410854,
+                "amplitude": 0.6167708051612163,
+                "off_direction_norm": 0.07636604990563697
+              }
+            },
+            "nominal": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.654321765308022,
+                "off_direction_per_target_norm": 0.05449568104004295,
+                "amplitude": 1.2241592399552133,
+                "off_direction_norm": 0.10195502430125691
+              },
+              "euclidean": {
+                "coefficient": 0.6734015891228454,
+                "off_direction_per_target_norm": 0.0696995981227792,
+                "amplitude": 0.5188633114093878,
+                "off_direction_norm": 0.053704304934884026
+              }
+            },
+            "full": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.7116649283107273,
+                "off_direction_per_target_norm": 0.07450751816897627,
+                "amplitude": 1.3314415688641015,
+                "off_direction_norm": 0.1393948232331024
+              },
+              "euclidean": {
+                "coefficient": 0.7399124387792968,
+                "off_direction_per_target_norm": 0.09588883295522864,
+                "amplitude": 0.5701106506714619,
+                "off_direction_norm": 0.07388339766043428
+              }
+            },
+            "first_pass_both": {
+              "aligned": true,
+              "nominal": true
+            }
+          },
+          {
+            "row": 1621,
+            "aligned": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.4345149906614057,
+                "off_direction_per_target_norm": 0.06073962711461279,
+                "amplitude": 0.8129265583375691,
+                "off_direction_norm": 0.11363671469614776
+              },
+              "euclidean": {
+                "coefficient": 0.41568179432527413,
+                "off_direction_per_target_norm": 0.0701202330358894,
+                "amplitude": 0.3202873824178962,
+                "off_direction_norm": 0.054028408749659765
+              }
+            },
+            "nominal": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.45687653816766444,
+                "off_direction_per_target_norm": 0.07107950324248498,
+                "amplitude": 0.8547623896530654,
+                "off_direction_norm": 0.13298140957416163
+              },
+              "euclidean": {
+                "coefficient": 0.43167713983484607,
+                "off_direction_per_target_norm": 0.08392681708440897,
+                "amplitude": 0.3326119715966125,
+                "off_direction_norm": 0.06466653321265393
+              }
+            },
+            "full": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.390785306015641,
+                "off_direction_per_target_norm": 0.054521262916322887,
+                "amplitude": 0.7311134499286808,
+                "off_direction_norm": 0.10200288498981086
+              },
+              "euclidean": {
+                "coefficient": 0.3745554706597129,
+                "off_direction_per_target_norm": 0.06262647016580934,
+                "amplitude": 0.28859909889156404,
+                "off_direction_norm": 0.04825438225419043
+              }
+            },
+            "first_pass_both": {
+              "aligned": true,
+              "nominal": true
+            }
+          },
+          {
+            "row": 6328,
+            "aligned": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.5722630458983209,
+                "off_direction_per_target_norm": 0.22033720222035427,
+                "amplitude": 1.0706370053142953,
+                "off_direction_norm": 0.41222504936382887
+              },
+              "euclidean": {
+                "coefficient": 0.48222134721517257,
+                "off_direction_per_target_norm": 0.28400328090870375,
+                "amplitude": 0.3715568378362062,
+                "off_direction_norm": 0.21882764336117216
+              }
+            },
+            "nominal": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.5104078360533941,
+                "off_direction_per_target_norm": 0.18368208736116082,
+                "amplitude": 0.9549131662404258,
+                "off_direction_norm": 0.3436476308434806
+              },
+              "euclidean": {
+                "coefficient": 0.4340510600517875,
+                "off_direction_per_target_norm": 0.23640428942614047,
+                "amplitude": 0.3344411031648768,
+                "off_direction_norm": 0.18215209827883852
+              }
+            },
+            "full": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.5305674575170748,
+                "off_direction_per_target_norm": 0.20339415891521317,
+                "amplitude": 0.9926294523204809,
+                "off_direction_norm": 0.38052660356142465
+              },
+              "euclidean": {
+                "coefficient": 0.44754857685287447,
+                "off_direction_per_target_norm": 0.2621795144793316,
+                "amplitude": 0.34484108792335977,
+                "off_direction_norm": 0.20201219192792141
+              }
+            },
+            "first_pass_both": {
+              "aligned": true,
+              "nominal": true
+            }
+          },
+          {
+            "row": 4300,
+            "aligned": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.8199794983705044,
+                "off_direction_per_target_norm": 0.05449955721900734,
+                "amplitude": 1.534085419016379,
+                "off_direction_norm": 0.10196227617723988
+              },
+              "euclidean": {
+                "coefficient": 0.8429166133163115,
+                "off_direction_per_target_norm": 0.06997111817403794,
+                "amplitude": 0.64947649707358,
+                "off_direction_norm": 0.053913514112863034
+              }
+            },
+            "nominal": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.7048567792182212,
+                "off_direction_per_target_norm": 0.03523704596745611,
+                "amplitude": 1.3187043208303904,
+                "off_direction_norm": 0.06592437803055783
+              },
+              "euclidean": {
+                "coefficient": 0.7198791664580201,
+                "off_direction_per_target_norm": 0.0447992144658466,
+                "amplitude": 0.5546747945896203,
+                "off_direction_norm": 0.034518286178335855
+              }
+            },
+            "full": {
+              "equivalent": false,
+              "fisher": {
+                "coefficient": 0.7790586724487105,
+                "off_direction_per_target_norm": 0.054940127179331756,
+                "amplitude": 1.4575273556678654,
+                "off_direction_norm": 0.10278653087328221
+              },
+              "euclidean": {
+                "coefficient": 0.8020801274332235,
+                "off_direction_per_target_norm": 0.07061318123523555,
+                "amplitude": 0.6180115367380671,
+                "off_direction_norm": 0.05440823074473286
+              }
+            },
+            "first_pass_both": {
+              "aligned": true,
+              "nominal": true
+            }
+          }
+        ],
+        "raw_sha256": {
+          "aligned": {
+            "calibration.json": "76cc2c3884123ab192a7813c2911217ded7965d09c88bd2d32171abb6192e543",
+            "run-index.jsonl": "442c5e485dd767f3687c570bf43fa2daa23d51dce128453589bf31ab61082e5d",
+            "target-bank.jsonl": "5e90e0e466c04b977ea35e3c0557cd321742e71601ce2622abc6a2a1c79ed15a",
+            "traces.jsonl": "ece07ad1e65cf0973d7dc44c5d8dc0146011771fa13513c5fe70836ba5147c87"
+          },
+          "nominal": {
+            "calibration.json": "42fa3839f26557a9319fd2940b29cce23d1b436cf7cfd9e69cb7d993d7e6cf66",
+            "run-index.jsonl": "f9f1f0de0e40ed13e9cd7bbbff09417be92437d99b00ab834c2074180d8ea086",
+            "target-bank.jsonl": "5e90e0e466c04b977ea35e3c0557cd321742e71601ce2622abc6a2a1c79ed15a",
+            "traces.jsonl": "59e6ef27a6a01ccaa5b31d92bfdd609ae9c3a2390239fbb2f2ea0d507846942a"
+          }
+        }
+      }
+    ]
+  }
+}

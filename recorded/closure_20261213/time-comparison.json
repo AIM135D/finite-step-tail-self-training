@@ -1,0 +1,25 @@
+{
+  "source": "plain_620130d10b.py.run17.ndjson",
+  "hash": "332586cbaf9b48b59f6a270cf0c88da59c8d45b490769fc37c2c4d7d2fd3937d",
+  "steps_per_arm": 64,
+  "plain_seconds": 333.53686089997063,
+  "by_arm": [
+    162.3014585999772,
+    171.23540229999344
+  ],
+  "instrumented_seconds": {
+    "adam": 481.3909999999996,
+    "mass": 485.3120000000017,
+    "joint": 483.46900000000096
+  },
+  "effective_clock_increase": 0.44952194697603676,
+  "conditional_increment": 0.004316657353380826,
+  "plain_max_reserved_gib": 7.95312,
+  "initial_score_max_abs_error": 4.594001683244642e-05,
+  "diagnostic_plain_median_masses": [
+    1.8201672834428862e-05,
+    1.4254367708469545e-05
+  ],
+  "host_time_including_startup": 360.89,
+  "scope": "One same-hardware training pair. Total implementation cost; not a solver-only estimate or statistical speed comparison."
+}

@@ -1,0 +1,1693 @@
+{
+  "source_sha256": "29a115cee7e371963dc1c583bcce248aad2a3f435cbb58e163bab5c4aec86b2e",
+  "models": 3,
+  "matrix_cells": 96,
+  "defined_models": [
+    "Mistral-7B-Instruct-v0.3",
+    "Qwen2.5-7B-Instruct",
+    "Qwen2.5-Math-1.5B-Instruct"
+  ],
+  "each_major_contrast_resamples": 5000,
+  "matched_contrasts": [
+    {
+      "model": "Qwen2.5-Math-1.5B-Instruct",
+      "benchmark": "gsm8k",
+      "candidate_pool": 4,
+      "assay": "actual PRM scores vs unadjusted likelihood ordering at the same tempered propensities",
+      "all_assigned": {
+        "interval": {
+          "estimate": -0.0221483942414175,
+          "lower": -0.03211517165005537,
+          "upper": -0.013289036544850499,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": -0.25249169435215946,
+          "lower": -0.2823920265780731,
+          "upper": -0.22259136212624583,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": -0.036544850498338874,
+          "lower": -0.06312292358803986,
+          "upper": -0.01107419712070875,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      },
+      "common_complete": {
+        "interval": {
+          "estimate": -0.0221483942414175,
+          "lower": -0.03211517165005537,
+          "upper": -0.013289036544850499,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": -0.25249169435215946,
+          "lower": -0.2823920265780731,
+          "upper": -0.22259136212624583,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": -0.036544850498338874,
+          "lower": -0.06312292358803986,
+          "upper": -0.01107419712070875,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      }
+    },
+    {
+      "model": "Qwen2.5-Math-1.5B-Instruct",
+      "benchmark": "gsm8k",
+      "candidate_pool": 8,
+      "assay": "actual PRM scores vs unadjusted likelihood ordering at the same tempered propensities",
+      "all_assigned": {
+        "interval": {
+          "estimate": -0.0221483942414175,
+          "lower": -0.03211517165005537,
+          "upper": -0.013289036544850499,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": 0.17275747508305647,
+          "lower": 0.14839424141749724,
+          "upper": 0.19933554817275748,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": 0.09413067552602436,
+          "lower": 0.07419712070874862,
+          "upper": 0.11517165005537099,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      },
+      "common_complete": {
+        "interval": {
+          "estimate": -0.0221483942414175,
+          "lower": -0.03211517165005537,
+          "upper": -0.013289036544850499,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": 0.17275747508305647,
+          "lower": 0.14839424141749724,
+          "upper": 0.19933554817275748,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": 0.09413067552602436,
+          "lower": 0.07419712070874862,
+          "upper": 0.11517165005537099,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      }
+    },
+    {
+      "model": "Qwen2.5-Math-1.5B-Instruct",
+      "benchmark": "gsm8k",
+      "candidate_pool": 16,
+      "assay": "actual PRM scores vs unadjusted likelihood ordering at the same tempered propensities",
+      "all_assigned": {
+        "interval": {
+          "estimate": -0.0221483942414175,
+          "lower": -0.03211517165005537,
+          "upper": -0.013289036544850499,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": 0.1184939091915836,
+          "lower": 0.09745293466223699,
+          "upper": 0.13953488372093023,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": 0.07641196013289037,
+          "lower": 0.059800664451827246,
+          "upper": 0.09413067552602436,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      },
+      "common_complete": {
+        "interval": {
+          "estimate": -0.0221483942414175,
+          "lower": -0.03211517165005537,
+          "upper": -0.013289036544850499,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": 0.1184939091915836,
+          "lower": 0.09745293466223699,
+          "upper": 0.13953488372093023,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": 0.07641196013289037,
+          "lower": 0.059800664451827246,
+          "upper": 0.09413067552602436,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      }
+    },
+    {
+      "model": "Qwen2.5-Math-1.5B-Instruct",
+      "benchmark": "gsm8k",
+      "candidate_pool": 32,
+      "assay": "actual PRM scores vs unadjusted likelihood ordering at the same tempered propensities",
+      "all_assigned": {
+        "interval": {
+          "estimate": -0.0221483942414175,
+          "lower": -0.03211517165005537,
+          "upper": -0.013289036544850499,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": 0.0664451827242525,
+          "lower": 0.05094130675526024,
+          "upper": 0.08305647840531562,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": 0.048726467331118496,
+          "lower": 0.035437430786267994,
+          "upper": 0.06312292358803986,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      },
+      "common_complete": {
+        "interval": {
+          "estimate": -0.0221483942414175,
+          "lower": -0.03211517165005537,
+          "upper": -0.013289036544850499,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": 0.0664451827242525,
+          "lower": 0.05094130675526024,
+          "upper": 0.08305647840531562,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": 0.048726467331118496,
+          "lower": 0.035437430786267994,
+          "upper": 0.06312292358803986,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      }
+    },
+    {
+      "model": "Qwen2.5-Math-1.5B-Instruct",
+      "benchmark": "math500",
+      "candidate_pool": 4,
+      "assay": "actual PRM scores vs unadjusted likelihood ordering at the same tempered propensities",
+      "all_assigned": {
+        "interval": {
+          "estimate": -0.015432098765432098,
+          "lower": -0.030864197530864196,
+          "upper": -0.0030864197530864196,
+          "questions": 324,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": -0.037037037037037035,
+          "lower": -0.05864197530864197,
+          "upper": -0.018518518518518517,
+          "questions": 324,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": -0.015432098765432098,
+          "lower": -0.040123456790123455,
+          "upper": 0.009259259259259259,
+          "questions": 324,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      },
+      "common_complete": {
+        "interval": {
+          "estimate": -0.012658227848101266,
+          "lower": -0.02531645569620253,
+          "upper": -0.0031645569620253164,
+          "questions": 316,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": -0.0379746835443038,
+          "lower": -0.060126582278481014,
+          "upper": -0.0189873417721519,
+          "questions": 316,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": -0.015822784810126583,
+          "lower": -0.04113924050632911,
+          "upper": 0.00949367088607595,
+          "questions": 316,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      }
+    },
+    {
+      "model": "Qwen2.5-Math-1.5B-Instruct",
+      "benchmark": "math500",
+      "candidate_pool": 8,
+      "assay": "actual PRM scores vs unadjusted likelihood ordering at the same tempered propensities",
+      "all_assigned": {
+        "interval": {
+          "estimate": -0.015432098765432098,
+          "lower": -0.030864197530864196,
+          "upper": -0.0030864197530864196,
+          "questions": 324,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": 0.12037037037037036,
+          "lower": 0.07098765432098765,
+          "upper": 0.1697530864197531,
+          "questions": 324,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": 0.06790123456790123,
+          "lower": 0.018518518518518517,
+          "upper": 0.11728395061728394,
+          "questions": 324,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      },
+      "common_complete": {
+        "interval": {
+          "estimate": -0.012658227848101266,
+          "lower": -0.02531645569620253,
+          "upper": -0.0031645569620253164,
+          "questions": 316,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": 0.12658227848101267,
+          "lower": 0.0759493670886076,
+          "upper": 0.17721518987341772,
+          "questions": 316,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": 0.06962025316455696,
+          "lower": 0.0189873417721519,
+          "upper": 0.12025316455696203,
+          "questions": 316,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      }
+    },
+    {
+      "model": "Qwen2.5-Math-1.5B-Instruct",
+      "benchmark": "math500",
+      "candidate_pool": 16,
+      "assay": "actual PRM scores vs unadjusted likelihood ordering at the same tempered propensities",
+      "all_assigned": {
+        "interval": {
+          "estimate": -0.015432098765432098,
+          "lower": -0.030864197530864196,
+          "upper": -0.0030864197530864196,
+          "questions": 324,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": 0.030864197530864196,
+          "lower": 0.012345679012345678,
+          "upper": 0.05246913580246913,
+          "questions": 324,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": 0.015432098765432098,
+          "lower": 0.0030864197530864196,
+          "upper": 0.030864197530864196,
+          "questions": 324,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      },
+      "common_complete": {
+        "interval": {
+          "estimate": -0.012658227848101266,
+          "lower": -0.02531645569620253,
+          "upper": -0.0031645569620253164,
+          "questions": 316,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": 0.03164556962025317,
+          "lower": 0.012658227848101266,
+          "upper": 0.05063291139240506,
+          "questions": 316,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": 0.015822784810126583,
+          "lower": 0.0031645569620253164,
+          "upper": 0.03164556962025317,
+          "questions": 316,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      }
+    },
+    {
+      "model": "Qwen2.5-Math-1.5B-Instruct",
+      "benchmark": "math500",
+      "candidate_pool": 32,
+      "assay": "actual PRM scores vs unadjusted likelihood ordering at the same tempered propensities",
+      "all_assigned": {
+        "interval": {
+          "estimate": -0.015432098765432098,
+          "lower": -0.030864197530864196,
+          "upper": -0.0030864197530864196,
+          "questions": 324,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": 0.006172839506172839,
+          "lower": 0.0,
+          "upper": 0.015432098765432098,
+          "questions": 324,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": 0.006172839506172839,
+          "lower": 0.0,
+          "upper": 0.015432098765432098,
+          "questions": 324,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      },
+      "common_complete": {
+        "interval": {
+          "estimate": -0.012658227848101266,
+          "lower": -0.02531645569620253,
+          "upper": -0.0031645569620253164,
+          "questions": 316,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": 0.006329113924050633,
+          "lower": 0.0,
+          "upper": 0.015822784810126583,
+          "questions": 316,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": 0.006329113924050633,
+          "lower": 0.0,
+          "upper": 0.015822784810126583,
+          "questions": 316,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      }
+    },
+    {
+      "model": "Qwen2.5-7B-Instruct",
+      "benchmark": "gsm8k",
+      "candidate_pool": 4,
+      "assay": "actual PRM scores vs unadjusted likelihood ordering at the same tempered propensities",
+      "all_assigned": {
+        "interval": {
+          "estimate": -0.03433001107419712,
+          "lower": -0.047619047619047616,
+          "upper": -0.023255813953488372,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": -0.22812846068660023,
+          "lower": -0.2591362126245847,
+          "upper": -0.1982281284606866,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": -0.0022148394241417496,
+          "lower": -0.028792912513842746,
+          "upper": 0.023255813953488372,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      },
+      "common_complete": {
+        "interval": {
+          "estimate": -0.03433001107419712,
+          "lower": -0.047619047619047616,
+          "upper": -0.023255813953488372,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": -0.22812846068660023,
+          "lower": -0.2591362126245847,
+          "upper": -0.1982281284606866,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": -0.0022148394241417496,
+          "lower": -0.028792912513842746,
+          "upper": 0.023255813953488372,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      }
+    },
+    {
+      "model": "Qwen2.5-7B-Instruct",
+      "benchmark": "gsm8k",
+      "candidate_pool": 8,
+      "assay": "actual PRM scores vs unadjusted likelihood ordering at the same tempered propensities",
+      "all_assigned": {
+        "interval": {
+          "estimate": -0.03433001107419712,
+          "lower": -0.047619047619047616,
+          "upper": -0.023255813953488372,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": 0.15503875968992248,
+          "lower": 0.13178294573643412,
+          "upper": 0.1805094130675526,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": 0.08748615725359911,
+          "lower": 0.06866002214839424,
+          "upper": 0.10631229235880399,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      },
+      "common_complete": {
+        "interval": {
+          "estimate": -0.03433001107419712,
+          "lower": -0.047619047619047616,
+          "upper": -0.023255813953488372,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": 0.15503875968992248,
+          "lower": 0.13178294573643412,
+          "upper": 0.1805094130675526,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": 0.08748615725359911,
+          "lower": 0.06866002214839424,
+          "upper": 0.10631229235880399,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      }
+    },
+    {
+      "model": "Qwen2.5-7B-Instruct",
+      "benchmark": "gsm8k",
+      "candidate_pool": 16,
+      "assay": "actual PRM scores vs unadjusted likelihood ordering at the same tempered propensities",
+      "all_assigned": {
+        "interval": {
+          "estimate": -0.03433001107419712,
+          "lower": -0.047619047619047616,
+          "upper": -0.023255813953488372,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": 0.10299003322259136,
+          "lower": 0.08416389811738649,
+          "upper": 0.12403100775193798,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": 0.06976744186046512,
+          "lower": 0.05426356589147287,
+          "upper": 0.08637873754152824,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      },
+      "common_complete": {
+        "interval": {
+          "estimate": -0.03433001107419712,
+          "lower": -0.047619047619047616,
+          "upper": -0.023255813953488372,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": 0.10299003322259136,
+          "lower": 0.08416389811738649,
+          "upper": 0.12403100775193798,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": 0.06976744186046512,
+          "lower": 0.05426356589147287,
+          "upper": 0.08637873754152824,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      }
+    },
+    {
+      "model": "Qwen2.5-7B-Instruct",
+      "benchmark": "gsm8k",
+      "candidate_pool": 32,
+      "assay": "actual PRM scores vs unadjusted likelihood ordering at the same tempered propensities",
+      "all_assigned": {
+        "interval": {
+          "estimate": -0.03433001107419712,
+          "lower": -0.047619047619047616,
+          "upper": -0.023255813953488372,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": 0.07973421926910298,
+          "lower": 0.06201550387596899,
+          "upper": 0.09856035437430787,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": 0.06201550387596899,
+          "lower": 0.046511627906976744,
+          "upper": 0.07862679955703211,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      },
+      "common_complete": {
+        "interval": {
+          "estimate": -0.03433001107419712,
+          "lower": -0.047619047619047616,
+          "upper": -0.023255813953488372,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": 0.07973421926910298,
+          "lower": 0.06201550387596899,
+          "upper": 0.09856035437430787,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": 0.06201550387596899,
+          "lower": 0.046511627906976744,
+          "upper": 0.07862679955703211,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      }
+    },
+    {
+      "model": "Qwen2.5-7B-Instruct",
+      "benchmark": "math500",
+      "candidate_pool": 4,
+      "assay": "actual PRM scores vs unadjusted likelihood ordering at the same tempered propensities",
+      "all_assigned": {
+        "interval": {
+          "estimate": -0.015432098765432098,
+          "lower": -0.030864197530864196,
+          "upper": -0.0030864197530864196,
+          "questions": 324,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": -0.13580246913580246,
+          "lower": -0.1728395061728395,
+          "upper": -0.10185185185185185,
+          "questions": 324,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": -0.021604938271604937,
+          "lower": -0.06172839506172839,
+          "upper": 0.015432098765432098,
+          "questions": 324,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      },
+      "common_complete": {
+        "interval": {
+          "estimate": -0.015822784810126583,
+          "lower": -0.03164556962025317,
+          "upper": -0.0031645569620253164,
+          "questions": 316,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": -0.13924050632911392,
+          "lower": -0.17721518987341772,
+          "upper": -0.10126582278481013,
+          "questions": 316,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": -0.022151898734177215,
+          "lower": -0.06329113924050633,
+          "upper": 0.0189873417721519,
+          "questions": 316,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      }
+    },
+    {
+      "model": "Qwen2.5-7B-Instruct",
+      "benchmark": "math500",
+      "candidate_pool": 8,
+      "assay": "actual PRM scores vs unadjusted likelihood ordering at the same tempered propensities",
+      "all_assigned": {
+        "interval": {
+          "estimate": -0.015432098765432098,
+          "lower": -0.030864197530864196,
+          "upper": -0.0030864197530864196,
+          "questions": 324,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": 0.1388888888888889,
+          "lower": 0.09876543209876543,
+          "upper": 0.17901234567901234,
+          "questions": 324,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": 0.08641975308641975,
+          "lower": 0.05246913580246913,
+          "upper": 0.12037037037037036,
+          "questions": 324,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      },
+      "common_complete": {
+        "interval": {
+          "estimate": -0.015822784810126583,
+          "lower": -0.03164556962025317,
+          "upper": -0.0031645569620253164,
+          "questions": 316,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": 0.14240506329113925,
+          "lower": 0.10126582278481013,
+          "upper": 0.18670886075949367,
+          "questions": 316,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": 0.08860759493670886,
+          "lower": 0.05379746835443038,
+          "upper": 0.12341772151898735,
+          "questions": 316,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      }
+    },
+    {
+      "model": "Qwen2.5-7B-Instruct",
+      "benchmark": "math500",
+      "candidate_pool": 16,
+      "assay": "actual PRM scores vs unadjusted likelihood ordering at the same tempered propensities",
+      "all_assigned": {
+        "interval": {
+          "estimate": -0.015432098765432098,
+          "lower": -0.030864197530864196,
+          "upper": -0.0030864197530864196,
+          "questions": 324,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": 0.021604938271604937,
+          "lower": 0.006172839506172839,
+          "upper": 0.040123456790123455,
+          "questions": 324,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": 0.018518518518518517,
+          "lower": 0.006172839506172839,
+          "upper": 0.033950617283950615,
+          "questions": 324,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      },
+      "common_complete": {
+        "interval": {
+          "estimate": -0.015822784810126583,
+          "lower": -0.03164556962025317,
+          "upper": -0.0031645569620253164,
+          "questions": 316,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": 0.022151898734177215,
+          "lower": 0.006329113924050633,
+          "upper": 0.04113924050632911,
+          "questions": 316,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": 0.0189873417721519,
+          "lower": 0.006329113924050633,
+          "upper": 0.03481012658227848,
+          "questions": 316,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      }
+    },
+    {
+      "model": "Qwen2.5-7B-Instruct",
+      "benchmark": "math500",
+      "candidate_pool": 32,
+      "assay": "actual PRM scores vs unadjusted likelihood ordering at the same tempered propensities",
+      "all_assigned": {
+        "interval": {
+          "estimate": -0.015432098765432098,
+          "lower": -0.030864197530864196,
+          "upper": -0.0030864197530864196,
+          "questions": 324,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": 0.012345679012345678,
+          "lower": 0.0030864197530864196,
+          "upper": 0.024691358024691357,
+          "questions": 324,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": 0.012345679012345678,
+          "lower": 0.0030864197530864196,
+          "upper": 0.024691358024691357,
+          "questions": 324,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      },
+      "common_complete": {
+        "interval": {
+          "estimate": -0.015822784810126583,
+          "lower": -0.03164556962025317,
+          "upper": -0.0031645569620253164,
+          "questions": 316,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": 0.012658227848101266,
+          "lower": 0.0031645569620253164,
+          "upper": 0.02531645569620253,
+          "questions": 316,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": 0.012658227848101266,
+          "lower": 0.0031645569620253164,
+          "upper": 0.02531645569620253,
+          "questions": 316,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      }
+    },
+    {
+      "model": "Mistral-7B-Instruct-v0.3",
+      "benchmark": "gsm8k",
+      "candidate_pool": 4,
+      "assay": "actual PRM scores vs unadjusted likelihood ordering at the same tempered propensities",
+      "all_assigned": {
+        "interval": {
+          "estimate": -0.03433001107419712,
+          "lower": -0.046511627906976744,
+          "upper": -0.0221483942414175,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": -0.2823920265780731,
+          "lower": -0.3133997785160576,
+          "upper": -0.2513842746400886,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": -0.026578073089700997,
+          "lower": -0.053156146179401995,
+          "upper": 0.0,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      },
+      "common_complete": {
+        "interval": {
+          "estimate": -0.03436807095343681,
+          "lower": -0.04656319290465632,
+          "upper": -0.02328159645232816,
+          "questions": 902,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": -0.2827050997782705,
+          "lower": -0.3148558758314856,
+          "upper": -0.2516629711751663,
+          "questions": 902,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": -0.026607538802660754,
+          "lower": -0.05432372505543237,
+          "upper": -0.0011086474501108647,
+          "questions": 902,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      }
+    },
+    {
+      "model": "Mistral-7B-Instruct-v0.3",
+      "benchmark": "gsm8k",
+      "candidate_pool": 8,
+      "assay": "actual PRM scores vs unadjusted likelihood ordering at the same tempered propensities",
+      "all_assigned": {
+        "interval": {
+          "estimate": -0.03433001107419712,
+          "lower": -0.046511627906976744,
+          "upper": -0.0221483942414175,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": 0.13953488372093023,
+          "lower": 0.11627906976744186,
+          "upper": 0.16279069767441862,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": 0.07862679955703211,
+          "lower": 0.06090808416389812,
+          "upper": 0.09745293466223699,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      },
+      "common_complete": {
+        "interval": {
+          "estimate": -0.03436807095343681,
+          "lower": -0.04656319290465632,
+          "upper": -0.02328159645232816,
+          "questions": 902,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": 0.13968957871396895,
+          "lower": 0.1164079822616408,
+          "upper": 0.164079822616408,
+          "questions": 902,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": 0.0787139689578714,
+          "lower": 0.06097560975609756,
+          "upper": 0.0975609756097561,
+          "questions": 902,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      }
+    },
+    {
+      "model": "Mistral-7B-Instruct-v0.3",
+      "benchmark": "gsm8k",
+      "candidate_pool": 16,
+      "assay": "actual PRM scores vs unadjusted likelihood ordering at the same tempered propensities",
+      "all_assigned": {
+        "interval": {
+          "estimate": -0.03433001107419712,
+          "lower": -0.046511627906976744,
+          "upper": -0.0221483942414175,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": 0.13953488372093023,
+          "lower": 0.1184939091915836,
+          "upper": 0.16168327796234774,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": 0.08527131782945736,
+          "lower": 0.06755260243632337,
+          "upper": 0.10409745293466224,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      },
+      "common_complete": {
+        "interval": {
+          "estimate": -0.03436807095343681,
+          "lower": -0.04656319290465632,
+          "upper": -0.02328159645232816,
+          "questions": 902,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": 0.13968957871396895,
+          "lower": 0.11862527716186252,
+          "upper": 0.1629711751662971,
+          "questions": 902,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": 0.08536585365853659,
+          "lower": 0.06762749445676275,
+          "upper": 0.10421286031042129,
+          "questions": 902,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      }
+    },
+    {
+      "model": "Mistral-7B-Instruct-v0.3",
+      "benchmark": "gsm8k",
+      "candidate_pool": 32,
+      "assay": "actual PRM scores vs unadjusted likelihood ordering at the same tempered propensities",
+      "all_assigned": {
+        "interval": {
+          "estimate": -0.03433001107419712,
+          "lower": -0.046511627906976744,
+          "upper": -0.0221483942414175,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": 0.07751937984496124,
+          "lower": 0.06090808416389812,
+          "upper": 0.09523809523809523,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": 0.06312292358803986,
+          "lower": 0.047619047619047616,
+          "upper": 0.07862679955703211,
+          "questions": 903,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      },
+      "common_complete": {
+        "interval": {
+          "estimate": -0.03436807095343681,
+          "lower": -0.04656319290465632,
+          "upper": -0.02328159645232816,
+          "questions": 902,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": 0.07760532150776053,
+          "lower": 0.0609478935698448,
+          "upper": 0.09534368070953436,
+          "questions": 902,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": 0.06319290465631928,
+          "lower": 0.04656319290465632,
+          "upper": 0.07982261640798226,
+          "questions": 902,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      }
+    },
+    {
+      "model": "Mistral-7B-Instruct-v0.3",
+      "benchmark": "math500",
+      "candidate_pool": 4,
+      "assay": "actual PRM scores vs unadjusted likelihood ordering at the same tempered propensities",
+      "all_assigned": {
+        "interval": {
+          "estimate": -0.05246913580246913,
+          "lower": -0.07716049382716049,
+          "upper": -0.030864197530864196,
+          "questions": 324,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": -0.2623456790123457,
+          "lower": -0.3148148148148148,
+          "upper": -0.21296296296296297,
+          "questions": 324,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": -0.046296296296296294,
+          "lower": -0.08641975308641975,
+          "upper": -0.006172839506172839,
+          "questions": 324,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      },
+      "common_complete": {
+        "interval": {
+          "estimate": -0.05177993527508091,
+          "lower": -0.07766990291262135,
+          "upper": -0.02912621359223301,
+          "questions": 309,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": -0.27184466019417475,
+          "lower": -0.32362459546925565,
+          "upper": -0.22006472491909385,
+          "questions": 309,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": -0.04854368932038835,
+          "lower": -0.09061488673139159,
+          "upper": -0.006391585760518977,
+          "questions": 309,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      }
+    },
+    {
+      "model": "Mistral-7B-Instruct-v0.3",
+      "benchmark": "math500",
+      "candidate_pool": 8,
+      "assay": "actual PRM scores vs unadjusted likelihood ordering at the same tempered propensities",
+      "all_assigned": {
+        "interval": {
+          "estimate": -0.05246913580246913,
+          "lower": -0.07716049382716049,
+          "upper": -0.030864197530864196,
+          "questions": 324,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": 0.13271604938271606,
+          "lower": 0.09259259259259259,
+          "upper": 0.1728395061728395,
+          "questions": 324,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": 0.09567901234567901,
+          "lower": 0.06172839506172839,
+          "upper": 0.13271604938271606,
+          "questions": 324,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      },
+      "common_complete": {
+        "interval": {
+          "estimate": -0.05177993527508091,
+          "lower": -0.07766990291262135,
+          "upper": -0.02912621359223301,
+          "questions": 309,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": 0.13915857605177995,
+          "lower": 0.0970873786407767,
+          "upper": 0.18122977346278318,
+          "questions": 309,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": 0.10032362459546926,
+          "lower": 0.06472491909385113,
+          "upper": 0.13915857605177995,
+          "questions": 309,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      }
+    },
+    {
+      "model": "Mistral-7B-Instruct-v0.3",
+      "benchmark": "math500",
+      "candidate_pool": 16,
+      "assay": "actual PRM scores vs unadjusted likelihood ordering at the same tempered propensities",
+      "all_assigned": {
+        "interval": {
+          "estimate": -0.05246913580246913,
+          "lower": -0.07716049382716049,
+          "upper": -0.030864197530864196,
+          "questions": 324,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": 0.1111111111111111,
+          "lower": 0.07716049382716049,
+          "upper": 0.14506172839506173,
+          "questions": 324,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": 0.08641975308641975,
+          "lower": 0.05555555555555555,
+          "upper": 0.11728395061728394,
+          "questions": 324,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      },
+      "common_complete": {
+        "interval": {
+          "estimate": -0.05177993527508091,
+          "lower": -0.07766990291262135,
+          "upper": -0.02912621359223301,
+          "questions": 309,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": 0.11650485436893204,
+          "lower": 0.08414239482200647,
+          "upper": 0.15210355987055016,
+          "questions": 309,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": 0.09061488673139159,
+          "lower": 0.061488673139158574,
+          "upper": 0.12297734627831715,
+          "questions": 309,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      }
+    },
+    {
+      "model": "Mistral-7B-Instruct-v0.3",
+      "benchmark": "math500",
+      "candidate_pool": 32,
+      "assay": "actual PRM scores vs unadjusted likelihood ordering at the same tempered propensities",
+      "all_assigned": {
+        "interval": {
+          "estimate": -0.05246913580246913,
+          "lower": -0.07716049382716049,
+          "upper": -0.030864197530864196,
+          "questions": 324,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": 0.07716049382716049,
+          "lower": 0.04938271604938271,
+          "upper": 0.10802469135802469,
+          "questions": 324,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": 0.07716049382716049,
+          "lower": 0.04938271604938271,
+          "upper": 0.10802469135802469,
+          "questions": 324,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      },
+      "common_complete": {
+        "interval": {
+          "estimate": -0.05177993527508091,
+          "lower": -0.07766990291262135,
+          "upper": -0.02912621359223301,
+          "questions": 309,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "certificate": {
+          "estimate": 0.08090614886731391,
+          "lower": 0.05177993527508091,
+          "upper": 0.11326860841423948,
+          "questions": 309,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        },
+        "visible": {
+          "estimate": 0.08090614886731391,
+          "lower": 0.05177993527508091,
+          "upper": 0.11326860841423948,
+          "questions": 309,
+          "paired_training_seeds": 1,
+          "resamples": 5000,
+          "rng_seed": 123005,
+          "bootstrap": "paired_question_given_seeds"
+        }
+      }
+    }
+  ]
+}

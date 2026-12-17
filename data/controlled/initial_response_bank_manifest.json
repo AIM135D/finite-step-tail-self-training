@@ -1,0 +1,18 @@
+{
+  "scope": "Data input catalog only. Complete responses from historical base Qwen3.5-2B across three initial-proposer seeds. Uses GSM8K training questions.",
+  "frozen_logs_archive_sha256": "48975e05e733d43a14ec3098729a64d1c8b829cc53b3666e27f8a7ccda7eecb7",
+  "train_sha256": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465",
+  "source_seeds": [
+    82111,
+    82117,
+    82123
+  ],
+  "row_stats": {
+    "questions": 576,
+    "complete_distinct_replies": 4796,
+    "questions_with_at_least_5": 555,
+    "questions_with_two_legacy_correct_and_two_legacy_incorrect": 196
+  },
+  "bank_sha256": "55e52c7725a77d7533f2c887058a29bd6acad79b80458a1886ced09a17541c0a",
+  "bank_bytes": 2479327
+}

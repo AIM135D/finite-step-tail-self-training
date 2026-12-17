@@ -1,0 +1,72 @@
+{
+  "status": "independent_four_logit_construction_checked",
+  "scope": "Deterministic Decimal verification of the analytical example.",
+  "cases": [
+    {
+      "s": 0.35,
+      "q": 0.05,
+      "xi": 0.012,
+      "learning_rate": 1.918579575985288,
+      "centered_rms": [
+        0.33270626069864173,
+        0.33270626069864173,
+        0.33270626069864173,
+        0.33270626069864173
+      ],
+      "attained_tail_masses": [
+        0.2,
+        0.2,
+        0.2,
+        0.2
+      ],
+      "conditional_tv_full": 0.015347280822941348,
+      "conditional_tv_restricted": 0.0,
+      "maximum_rms_error": 2e-78,
+      "maximum_attained_tail_mass_error": 1e-78
+    },
+    {
+      "s": 0.1,
+      "q": 0.013,
+      "xi": 0.003,
+      "learning_rate": 6.086183863382711,
+      "centered_rms": [
+        0.30597831619703053,
+        0.30597831619703053,
+        0.30597831619703053,
+        0.30597831619703053
+      ],
+      "attained_tail_masses": [
+        0.052,
+        0.052,
+        0.052,
+        0.052
+      ],
+      "conditional_tv_full": 0.012171691449027907,
+      "conditional_tv_restricted": 0.0,
+      "maximum_rms_error": 0.0,
+      "maximum_attained_tail_mass_error": 3e-79
+    },
+    {
+      "s": 0.8,
+      "q": 0.14,
+      "xi": 0.025,
+      "learning_rate": 1.3016878083092671,
+      "centered_rms": [
+        0.4965431423936613,
+        0.4965431423936613,
+        0.4965431423936613,
+        0.4965431423936613
+      ],
+      "attained_tail_masses": [
+        0.56,
+        0.56,
+        0.56,
+        0.56
+      ],
+      "conditional_tv_full": 0.02169096857189308,
+      "conditional_tv_restricted": 0.0,
+      "maximum_rms_error": 1e-78,
+      "maximum_attained_tail_mass_error": 1e-78
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "scope": "Independent logits algebra and conditional targets from actual PRM-scored development replies. No policy fits.",
+  "uniform_tail_checks": {
+    "trials": 2500,
+    "maximum_error_to_analytic_remainder_ratio": 0.02399657601364517
+  },
+  "empirical_scores": {
+    "source_sha256": "8e085b20f1bf3a1b0538f9c213cba046de4149a97af6ff075257cfbf34141b42",
+    "target_settings_sha256": "468170ab24fac7d6358c44e6df923dbef3ffbef4cfdc0aa5e879ed8f05053b17",
+    "step_rate": 1.0,
+    "real_score_slates": {
+      "train_gsm8k:4857": {
+        "initial_tail_mass": 0.25,
+        "target_tail_mass": 0.04111201298701299,
+        "tail_categories": 2,
+        "bcdf_after_step": 0.22476843629483817,
+        "tpo_after_step": 0.22478265611816328,
+        "tpo_minus_bcdf_log_odds": 8.16051702634546e-05,
+        "quadratic_term": 8.161018654765929e-05,
+        "bound_on_remainder": 2.3162475389587402e-05
+      },
+      "train_gsm8k:6845": {
+        "initial_tail_mass": 0.375,
+        "target_tail_mass": 0.0591846671388102,
+        "tail_categories": 3,
+        "bcdf_after_step": 0.33641777607368567,
+        "tpo_after_step": 0.33643672130935764,
+        "tpo_minus_bcdf_log_odds": 8.486337591229187e-05,
+        "quadratic_term": 8.452750320652254e-05,
+        "bound_on_remainder": 6.910450709121218e-05
+      },
+      "train_math:3469": {
+        "initial_tail_mass": 0.5,
+        "target_tail_mass": 0.07798913043478262,
+        "tail_categories": 4,
+        "bcdf_after_step": 0.4474500328432088,
+        "tpo_after_step": 0.44747305070755394,
+        "tpo_minus_bcdf_log_odds": 9.309938242330063e-05,
+        "quadratic_term": 9.247773331620912e-05,
+        "bound_on_remainder": 0.0001581178787802903
+      },
+      "train_math:6297": {
+        "initial_tail_mass": 0.875,
+        "target_tail_mass": 0.15852333690987125,
+        "tail_categories": 7,
+        "bcdf_after_step": 0.7553070938691386,
+        "tpo_after_step": 0.7553285593641592,
+        "tpo_minus_bcdf_log_odds": 0.00011614722665598265,
+        "quadratic_term": 0.00011549348334880294,
+        "bound_on_remainder": 0.0013278785703424837
+      }
+    }
+  },
+  "linear_shared_parameter_case": {
+    "central_difference": 0.010000000000010001,
+    "exact_first_order_coefficient": 0.01,
+    "verification_step": 0.0001
+  }
+}

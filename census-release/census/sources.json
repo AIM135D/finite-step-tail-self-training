@@ -1,0 +1,115 @@
+{
+  "schema": "fixed-response-library-index-v1",
+  "benchmark_counts": {
+    "gsm8k": 903,
+    "math500": 324
+  },
+  "donor_response_counts": {
+    "uts:mistral7b:gsm8k": 169,
+    "moda:GLM-4-9B": 2024,
+    "moda:Llama3-1-8B": 2168,
+    "uts:qwen7b:gsm8k": 154,
+    "uts:qwen7b:math": 173,
+    "uts:mistral7b:math": 189,
+    "math-rollouts:qwen-oat": 645,
+    "math-rollouts:qwen-base": 613
+  },
+  "distribution_status_by_bank": {
+    "contains_source_without_declared_license": 860,
+    "all_five_sources_declare_license": 367
+  },
+  "benchmark_sha256": {
+    "gsm8k": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+    "math500": "35dc41080a3680858b27fa7e0533d2d547825316fc5dafe5d316f4ccc5a06132"
+  },
+  "original_bank_sha256": "3ec20add960ec68d660c2363062ab2ab680574699b1bdb3f88e71ad0d820981a",
+  "index_sha256": "e07b9b7a4902b69313f7f4df1c0e610233a01ceb1fbbb07bd3b61c1d84e3bc72",
+  "math_verify": "0.9.0",
+  "original_newline": "CRLF",
+  "sources": [
+    {
+      "id": "uts:qwen7b:gsm8k",
+      "format": "uts",
+      "model_slug": "qwen7b",
+      "task": "gsm8k",
+      "benchmark": "gsm8k",
+      "sha256": "a726d6f158d19349d07014ecf0dc0918efae3b20851e1d88aea556b9ee23d2fb",
+      "source": "https://huggingface.co/datasets/UTSCybeR/DiversityCombining/resolve/e35e285e10cf2c30dd24948b83307b3cb85e822a/sc_records/qwen7b_sc_kvar_v2_gsm8k.jsonl",
+      "licence": "cc-by-sa-4.0",
+      "filename": "qwen7b_sc_kvar_v2_gsm8k.jsonl"
+    },
+    {
+      "id": "uts:qwen7b:math",
+      "format": "uts",
+      "model_slug": "qwen7b",
+      "task": "math",
+      "benchmark": "math500",
+      "sha256": "df30d6955b8b050ebc8d4d7840670380525117448f847edd2a417c9259f4f5ea",
+      "source": "https://huggingface.co/datasets/UTSCybeR/DiversityCombining/resolve/e35e285e10cf2c30dd24948b83307b3cb85e822a/sc_records/qwen7b_sc_kvar_v2_math.jsonl",
+      "licence": "cc-by-sa-4.0",
+      "filename": "qwen7b_sc_kvar_v2_math.jsonl"
+    },
+    {
+      "id": "uts:mistral7b:gsm8k",
+      "format": "uts",
+      "model_slug": "mistral7b",
+      "task": "gsm8k",
+      "benchmark": "gsm8k",
+      "sha256": "7f317a76fbf3c13082b88e11ebf28bd984500200d089a0e1acf8600bdb96a7f1",
+      "source": "https://huggingface.co/datasets/UTSCybeR/DiversityCombining/resolve/e35e285e10cf2c30dd24948b83307b3cb85e822a/sc_records/mistral7b_sc_kvar_v2_gsm8k.jsonl",
+      "licence": "cc-by-sa-4.0",
+      "filename": "mistral7b_sc_kvar_v2_gsm8k.jsonl"
+    },
+    {
+      "id": "uts:mistral7b:math",
+      "format": "uts",
+      "model_slug": "mistral7b",
+      "task": "math",
+      "benchmark": "math500",
+      "sha256": "09d29e6e1d5bd620bdfda903cdd3248eed39862eb3b7262b7307c8319fde401d",
+      "source": "https://huggingface.co/datasets/UTSCybeR/DiversityCombining/resolve/e35e285e10cf2c30dd24948b83307b3cb85e822a/sc_records/mistral7b_sc_kvar_v2_math.jsonl",
+      "licence": "cc-by-sa-4.0",
+      "filename": "mistral7b_sc_kvar_v2_math.jsonl"
+    },
+    {
+      "id": "moda:Llama3-1-8B",
+      "format": "moda",
+      "benchmark": "gsm8k",
+      "sha256": "d4d2a2da01e68f084ffd3ed683ddb28f2b2b35e255d833fbd1736b745ee8d105",
+      "source": "https://huggingface.co/datasets/Hkang/moda-general-capability-rollouts/resolve/ed262f6c5df99f19f6802835c8f2766bfd43dfd5/commit-12ea99b2-n10-temp1-max2048/yuancarrieyjy__Llama3-1-8B-nonthinking/gsm8k_results.json",
+      "licence": null,
+      "filename": "moda-Llama3-1-8B-gsm8k.json"
+    },
+    {
+      "id": "moda:GLM-4-9B",
+      "format": "moda",
+      "benchmark": "gsm8k",
+      "sha256": "099d2bebb6c0fc608086713c3fe155d1a4a032523645362593b113d8f88b8153",
+      "source": "https://huggingface.co/datasets/Hkang/moda-general-capability-rollouts/resolve/ed262f6c5df99f19f6802835c8f2766bfd43dfd5/commit-12ea99b2-n10-temp1-max2048/yuancarrieyjy__GLM-4-9B-nonthinking/gsm8k_results.json",
+      "licence": null,
+      "filename": "moda-GLM-4-9B-gsm8k.json"
+    },
+    {
+      "id": "math-rollouts:qwen-base",
+      "format": "math_rollouts",
+      "benchmark": "math500",
+      "sha256": "a72c88096e65eefa859875c033d6c69b4c75113dca327ec995d569b718c5a4d3",
+      "source": "https://huggingface.co/datasets/ChrisMcCormick/math-rollouts/resolve/52a6d84f695f0f6820ee4c6d26d0f0b1d00b79a6/generations/qwen2.5-math-1.5b/math500_passK.parquet",
+      "licence": "mit",
+      "filename": "math500-qwen-base-verified-rollouts.jsonl",
+      "upstream_filename": "math500-qwen-base-passk.parquet",
+      "upstream_file_sha256": "0e06ebacb4b854fbe0bed9d6482b3dea358ddf556e7049cd77544281fd7f4db3"
+    },
+    {
+      "id": "math-rollouts:qwen-oat",
+      "format": "math_rollouts",
+      "benchmark": "math500",
+      "sha256": "fd5c1c9578f70af6a3af81f2bd5236a8724fe9408815a030aa2a2067d02e19bf",
+      "source": "https://huggingface.co/datasets/ChrisMcCormick/math-rollouts/resolve/52a6d84f695f0f6820ee4c6d26d0f0b1d00b79a6/generations/qwen2.5-math-1.5b-oat-zero/math500_passK.parquet",
+      "licence": "mit",
+      "filename": "math500-qwen-oat-verified-rollouts.jsonl",
+      "upstream_filename": "math500-qwen-oat-passk.parquet",
+      "upstream_file_sha256": "b38db3cbe23c2a3ba94d04e7be14b76f6989e1cb3d47da5bd2d56a9a0f7b1689"
+    }
+  ]
+}

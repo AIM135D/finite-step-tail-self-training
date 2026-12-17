@@ -1,0 +1,265 @@
+{
+  "scope": "Mistral LoRA only. Block-level guard on six monitoring questions. No independent checks used in the acceptance decision.",
+  "arms": {
+    "adam/Wshape_low": {
+      "status": "complete",
+      "accepted": 16,
+      "rejections": 0,
+      "first_passage": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "median_tail_mass": 7.643277758596111e-06,
+      "final_ce": -0.029068291406231496,
+      "final_kl": 0.006944551989892967,
+      "evaluation_violations": [
+        1,
+        4,
+        8
+      ],
+      "evaluation_pass": false,
+      "terminal_attempts": [],
+      "ratios": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "initial_linear_error": 0.07011031056310171
+    },
+    "adam/hard_low": {
+      "status": "complete",
+      "accepted": 16,
+      "rejections": 0,
+      "first_passage": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "median_tail_mass": 8.05752704550561e-06,
+      "final_ce": -0.05919102691907381,
+      "final_kl": 0.00686936647324911,
+      "evaluation_violations": [
+        1,
+        4,
+        8
+      ],
+      "evaluation_pass": false,
+      "terminal_attempts": [],
+      "ratios": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "initial_linear_error": 0.0701096999978779
+    },
+    "joint/Wshape_low": {
+      "status": "guard_exhausted",
+      "accepted": 6,
+      "rejections": 13,
+      "first_passage": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "median_tail_mass": 0.2508522109870761,
+      "final_ce": -0.035530079657592806,
+      "final_kl": 0.01778373777492658,
+      "evaluation_violations": [
+        4
+      ],
+      "evaluation_pass": false,
+      "terminal_attempts": [
+        {
+          "factor": 1.0,
+          "failed": [
+            "kl0",
+            "kl_last"
+          ],
+          "kl0": 0.022463398707120982,
+          "kl_last": 0.003498125599638681,
+          "mean": -0.05640725982652012,
+          "worst": -0.01723652089348282
+        },
+        {
+          "factor": 0.5,
+          "failed": [
+            "kl0"
+          ],
+          "kl0": 0.014938283965140827,
+          "kl_last": 0.0007257363422746323,
+          "mean": -0.044006552722272774,
+          "worst": -0.011646341401030158
+        },
+        {
+          "factor": 0.25,
+          "failed": [
+            "kl0"
+          ],
+          "kl0": 0.012145436962376792,
+          "kl_last": 0.00016494013271516487,
+          "mean": -0.03769391929901448,
+          "worst": -0.007623030098136141
+        },
+        {
+          "factor": 0.125,
+          "failed": [
+            "kl0"
+          ],
+          "kl0": 0.010944652303743448,
+          "kl_last": 3.935150988847053e-05,
+          "mean": -0.03457886899007845,
+          "worst": -0.005566940026090927
+        },
+        {
+          "factor": 0.0625,
+          "failed": [
+            "kl0"
+          ],
+          "kl0": 0.010388631194036928,
+          "kl_last": 9.614390559422564e-06,
+          "mean": -0.033038676159504135,
+          "worst": -0.0045562344412457545
+        }
+      ],
+      "ratios": [
+        1.0,
+        1.0,
+        0.5,
+        0.5,
+        0.25,
+        0.0625
+      ],
+      "initial_linear_error": 2.5041130861382865
+    },
+    "joint/hard_low": {
+      "status": "guard_exhausted",
+      "accepted": 5,
+      "rejections": 9,
+      "first_passage": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "median_tail_mass": 0.2836626136108764,
+      "final_ce": -0.03350017170929979,
+      "final_kl": 0.01712349895264104,
+      "evaluation_violations": [
+        4
+      ],
+      "evaluation_pass": false,
+      "terminal_attempts": [
+        {
+          "factor": 1.0,
+          "failed": [
+            "kl0",
+            "kl_last"
+          ],
+          "kl0": 0.022620827274434,
+          "kl_last": 0.0035576582305536656,
+          "mean": -0.05616871136658411,
+          "worst": -0.01649482804821445
+        },
+        {
+          "factor": 0.5,
+          "failed": [
+            "kl0"
+          ],
+          "kl0": 0.01487949496391286,
+          "kl_last": 0.0007340472502003231,
+          "mean": -0.04346075514118639,
+          "worst": -0.011067748652066722
+        },
+        {
+          "factor": 0.25,
+          "failed": [
+            "kl0"
+          ],
+          "kl0": 0.012023239844423727,
+          "kl_last": 0.00016703311939856704,
+          "mean": -0.03707404664379549,
+          "worst": -0.007273758860192547
+        },
+        {
+          "factor": 0.125,
+          "failed": [
+            "kl0"
+          ],
+          "kl0": 0.010798746863248743,
+          "kl_last": 3.985066569072049e-05,
+          "mean": -0.03394388761384144,
+          "worst": -0.005349326178542446
+        },
+        {
+          "factor": 0.0625,
+          "failed": [
+            "kl0"
+          ],
+          "kl0": 0.010232650286563425,
+          "kl_last": 9.733478594844107e-06,
+          "mean": -0.03240148206487509,
+          "worst": -0.0044051784893572865
+        }
+      ],
+      "ratios": [
+        1.0,
+        1.0,
+        0.5,
+        0.5,
+        0.25
+      ],
+      "initial_linear_error": 2.525637485597582
+    }
+  },
+  "descriptive_only": {
+    "step": 5,
+    "passed": 0,
+    "near": 0,
+    "matched": 4,
+    "weighted": 0.12136433055849136,
+    "median_residual": 0.5203499063572279,
+    "ci": [
+      0.06276058526362135,
+      0.18592657236697596
+    ]
+  },
+  "valid_joint_16": false
+}

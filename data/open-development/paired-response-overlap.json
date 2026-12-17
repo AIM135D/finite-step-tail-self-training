@@ -1,0 +1,38 @@
+{
+  "references": {
+    "bcdf": {
+      "rollouts": "02cea1d4ada881d14da97f03f6b3cd576ce82e48a8a1e294bf48236c9faba788",
+      "grade": "3689f6572c71b2c85518f9c67d7ab28557d2030720325a913937ce61b18353f5"
+    },
+    "tpo_equal_tail": {
+      "rollouts": "e311327b3316e87a9c3f924df609d1dbee44856c5e4a6e5fa7e1238af8a527ff",
+      "grade": "f5aa262ed6b629b507d2dbb766d43a8990a0c653382727bbfcfea33020ff2765"
+    }
+  },
+  "total": {
+    "questions": 64,
+    "identical_correct_counts": 64,
+    "paired_slots": 512,
+    "identical_token_sequences": 511,
+    "same_binary_outcome": 512,
+    "same_grading_status": 511
+  },
+  "domains": {
+    "train_gsm8k": {
+      "questions": 32,
+      "identical_correct_counts": 32,
+      "paired_slots": 256,
+      "identical_token_sequences": 255,
+      "same_binary_outcome": 256,
+      "same_grading_status": 255
+    },
+    "train_math": {
+      "questions": 32,
+      "identical_correct_counts": 32,
+      "paired_slots": 256,
+      "identical_token_sequences": 256,
+      "same_binary_outcome": 256,
+      "same_grading_status": 256
+    }
+  }
+}

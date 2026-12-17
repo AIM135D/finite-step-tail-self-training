@@ -1,0 +1,16 @@
+{
+  "status": "complete",
+  "model_id": "Qwen/Qwen2.5-Math-PRM-7B",
+  "kind": "prm",
+  "questions_assigned": 1239,
+  "scored": {
+    "math500": 1606,
+    "gsm8k_dev": 60,
+    "gsm8k": 4515
+  },
+  "unscored_inputs": 14,
+  "allocator_cache_releases": 6,
+  "peak_reserved_gib": 21.51171875,
+  "real_elapsed_seconds": 385.5,
+  "scores_sha256": "fc9298700e55d57c5d0b85dc63c727c74343b45c67988e348a53486ba69a2a20"
+}

@@ -1,0 +1,19 @@
+{
+  "banks": "census-release/census/response-index.jsonl",
+  "development_banks": "data/census/temperature-index.jsonl",
+  "prm_scores": "data/census/scores/prm/reply-scores.jsonl",
+  "policy_scores": {
+    "Qwen2.5-Math-1.5B-Instruct": {
+      "development_scores": "data/census/scores/qwen_math_15b/development.jsonl",
+      "locked_scores": "data/census/scores/qwen_math_15b/reply-scores.jsonl"
+    },
+    "Qwen2.5-7B-Instruct": {
+      "development_scores": "data/census/scores/qwen_7b/reply-scores.jsonl",
+      "locked_scores": "data/census/scores/qwen_7b/reply-scores.jsonl"
+    },
+    "Mistral-7B-Instruct-v0.3": {
+      "development_scores": "data/census/scores/mistral_7b/reply-scores.jsonl",
+      "locked_scores": "data/census/scores/mistral_7b/reply-scores.jsonl"
+    }
+  }
+}

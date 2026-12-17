@@ -1,0 +1,21 @@
+{
+  "N": 4,
+  "S0": 0.2,
+  "Q": 0.0016000000000000003,
+  "fitting_first_passages": {
+    "sgd": 177,
+    "SignGD": 4,
+    "AdamW_literal": 6
+  },
+  "step_budget": 16,
+  "labels": 256,
+  "literal_adamw_config": {
+    "eta": 0.5,
+    "eps": 0.01,
+    "beta1": 0.9,
+    "beta2": 0.999,
+    "decay": 0.02
+  },
+  "static_equal_q_lower_bound_error": 0.3318490073999534,
+  "labels_necessary_for_10_percent_error": 1006
+}

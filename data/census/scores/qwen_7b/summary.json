@@ -1,0 +1,16 @@
+{
+  "status": "complete",
+  "model_id": "Qwen/Qwen2.5-7B-Instruct",
+  "kind": "likelihood",
+  "questions_assigned": 1239,
+  "scored": {
+    "math500": 1607,
+    "gsm8k_dev": 60,
+    "gsm8k": 4515
+  },
+  "unscored_inputs": 13,
+  "allocator_cache_releases": 8,
+  "peak_reserved_gib": 21.765625,
+  "real_elapsed_seconds": 454.48500000010245,
+  "scores_sha256": "9784e587489dc3c0abe6badb0eade6c15f7705fba60033718b11b3949982f43d"
+}

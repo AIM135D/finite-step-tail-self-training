@@ -1,0 +1,3392 @@
+{
+  "status": "completed",
+  "config_sha256": "9cfb3b7742a67590cb108437ffadb19bd4ab3a5c5844717af9d1c2f2ff4ed6f3",
+  "scope": "holdout",
+  "expected_blocks": [
+    "H1",
+    "H2"
+  ],
+  "expected_optimizers": [
+    "sgd",
+    "adamw"
+  ],
+  "optimizers": {
+    "sgd": {
+      "assigned": 12,
+      "observed": 12,
+      "blocks": [
+        {
+          "block": "H1",
+          "rows": [
+            {
+              "row": 1357,
+              "final_mass": {
+                "W": 0.06006558509658616,
+                "E": 0.07877094748190952,
+                "Wshape_low": 0.07602582259209416,
+                "hard_low": 0.06117289461578593
+              },
+              "first_passage": {
+                "W": {
+                  "through": 16,
+                  "possible": 2,
+                  "certain": 2
+                },
+                "E": {
+                  "through": 16,
+                  "possible": 3,
+                  "certain": 3
+                },
+                "Wshape_low": {
+                  "through": 16,
+                  "possible": null,
+                  "certain": null
+                },
+                "hard_low": {
+                  "through": 16,
+                  "possible": null,
+                  "certain": null
+                }
+              },
+              "initial_centered_msd": {
+                "W": 0.13632425747315285,
+                "E": 0.053042789362878616,
+                "Wshape_low": 0.04987735434733735,
+                "hard_low": 0.013823974470219894
+              },
+              "high_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": -0.27110719192150334,
+                "projection_fisher": {
+                  "coefficient": -0.06885952286198918,
+                  "off_direction_per_target_norm": 0.11254264464685203,
+                  "amplitude": -0.12882808679110563,
+                  "off_direction_norm": 0.21055408155127583
+                },
+                "projection_euclidean": {
+                  "coefficient": -0.11315354302867586,
+                  "off_direction_per_target_norm": 0.14508787109881846,
+                  "amplitude": -0.08718604616012125,
+                  "off_direction_norm": 0.11179179624706566
+                },
+                "relative_residual_fisher": 1.6343802566337002,
+                "relative_residual_euclidean": 1.2822211944530069,
+                "intended_fisher_norm_sq": 3.500201899924427
+              },
+              "low_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": 0.2173688605509323,
+                "projection_fisher": {
+                  "coefficient": 0.047785335396213026,
+                  "off_direction_per_target_norm": 0.04866580680547425,
+                  "amplitude": 0.055409471839320615,
+                  "off_direction_norm": 0.05643042220730009
+                },
+                "projection_euclidean": {
+                  "coefficient": 0.06981428315771304,
+                  "off_direction_per_target_norm": 0.056346778188648236,
+                  "amplitude": 0.03512813740447593,
+                  "off_direction_norm": 0.028351753781370514
+                },
+                "relative_residual_fisher": 1.0184255567521034,
+                "relative_residual_euclidean": 0.807095276783961,
+                "intended_fisher_norm_sq": 1.3445555318241673
+              }
+            },
+            {
+              "row": 6310,
+              "final_mass": {
+                "W": 0.05162490261422642,
+                "E": 0.12699679069076947,
+                "Wshape_low": 0.03524404135423518,
+                "hard_low": 0.01773490869358912
+              },
+              "first_passage": {
+                "W": {
+                  "through": 16,
+                  "possible": 3,
+                  "certain": 3
+                },
+                "E": {
+                  "through": 16,
+                  "possible": 2,
+                  "certain": 2
+                },
+                "Wshape_low": {
+                  "through": 16,
+                  "possible": null,
+                  "certain": null
+                },
+                "hard_low": {
+                  "through": 16,
+                  "possible": null,
+                  "certain": null
+                }
+              },
+              "initial_centered_msd": {
+                "W": 1.4969396524454903,
+                "E": 0.05349843847605763,
+                "Wshape_low": 0.19166804954061756,
+                "hard_low": 0.16120515708095506
+              },
+              "high_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": -0.900157651115693,
+                "projection_fisher": {
+                  "coefficient": -0.3564993938300923,
+                  "off_direction_per_target_norm": 0.22781637394569554,
+                  "amplitude": -0.6669685315910271,
+                  "off_direction_norm": 0.4262177020008357
+                },
+                "projection_euclidean": {
+                  "coefficient": -0.445610872903221,
+                  "off_direction_per_target_norm": 0.27598080115585477,
+                  "amplitude": -0.34334806577418747,
+                  "off_direction_norm": 0.21264623470768196
+                },
+                "relative_residual_fisher": 0.6390371986278127,
+                "relative_residual_euclidean": 0.6193313896445095,
+                "intended_fisher_norm_sq": 3.500201899924427
+              },
+              "low_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": 0.6867615355348642,
+                "projection_fisher": {
+                  "coefficient": -0.09112224382524128,
+                  "off_direction_per_target_norm": 0.07986617000630762,
+                  "amplitude": -0.10566077147531223,
+                  "off_direction_norm": 0.09260879433378638
+                },
+                "projection_euclidean": {
+                  "coefficient": -0.11058781651666276,
+                  "off_direction_per_target_norm": 0.08493462624534978,
+                  "amplitude": -0.05564397195173546,
+                  "off_direction_norm": 0.042736172115445246
+                },
+                "relative_residual_fisher": 0.87647281995688,
+                "relative_residual_euclidean": 0.7680287840076153,
+                "intended_fisher_norm_sq": 1.3445555318241673
+              }
+            },
+            {
+              "row": 4718,
+              "final_mass": {
+                "W": 0.05583634054047697,
+                "E": 0.04435662231688262,
+                "Wshape_low": 0.026577498920787285,
+                "hard_low": 0.04375682148657038
+              },
+              "first_passage": {
+                "W": {
+                  "through": 16,
+                  "possible": 4,
+                  "certain": 4
+                },
+                "E": {
+                  "through": 16,
+                  "possible": 3,
+                  "certain": 3
+                },
+                "Wshape_low": {
+                  "through": 16,
+                  "possible": null,
+                  "certain": null
+                },
+                "hard_low": {
+                  "through": 16,
+                  "possible": null,
+                  "certain": null
+                }
+              },
+              "initial_centered_msd": {
+                "W": 0.39541569550933486,
+                "E": 0.09871400694586585,
+                "Wshape_low": 0.131014975972896,
+                "hard_low": 0.14977665905616794
+              },
+              "high_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": 0.23016290453083688,
+                "projection_fisher": {
+                  "coefficient": 0.008204745028112638,
+                  "off_direction_per_target_norm": 0.2773269474464915,
+                  "amplitude": 0.015350115142375722,
+                  "off_direction_norm": 0.5188461750854036
+                },
+                "projection_euclidean": {
+                  "coefficient": 0.1260896925230253,
+                  "off_direction_per_target_norm": 0.35439823140937055,
+                  "amplitude": 0.09715349125075136,
+                  "off_direction_norm": 0.2730677249310016
+                },
+                "relative_residual_fisher": 33.80080020722909,
+                "relative_residual_euclidean": 2.8106836040119116,
+                "intended_fisher_norm_sq": 3.500201899924427
+              },
+              "low_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": -0.4985825677680804,
+                "projection_fisher": {
+                  "coefficient": 0.3178309869840766,
+                  "off_direction_per_target_norm": 0.36793361671638014,
+                  "amplitude": 0.3685408290417341,
+                  "off_direction_norm": 0.4266373188583147
+                },
+                "projection_euclidean": {
+                  "coefficient": 0.37118689941592464,
+                  "off_direction_per_target_norm": 0.40672300450736865,
+                  "amplitude": 0.18676843499156423,
+                  "off_direction_norm": 0.20464897642249388
+                },
+                "relative_residual_fisher": 1.1576392226816252,
+                "relative_residual_euclidean": 1.0957364205131197,
+                "intended_fisher_norm_sq": 1.3445555318241673
+              }
+            },
+            {
+              "row": 819,
+              "final_mass": {
+                "W": 0.03028531427429673,
+                "E": 0.07986440873605033,
+                "Wshape_low": 0.12023833066176255,
+                "hard_low": 0.019858613421837895
+              },
+              "first_passage": {
+                "W": {
+                  "through": 16,
+                  "possible": 2,
+                  "certain": 2
+                },
+                "E": {
+                  "through": 16,
+                  "possible": 2,
+                  "certain": 2
+                },
+                "Wshape_low": {
+                  "through": 16,
+                  "possible": null,
+                  "certain": null
+                },
+                "hard_low": {
+                  "through": 16,
+                  "possible": null,
+                  "certain": null
+                }
+              },
+              "initial_centered_msd": {
+                "W": 0.1755894341920507,
+                "E": 0.07274812312437481,
+                "Wshape_low": 0.10699802766701016,
+                "hard_low": 0.05806529025237871
+              },
+              "high_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": -0.9696673883167795,
+                "projection_fisher": {
+                  "coefficient": 0.18261531862975686,
+                  "off_direction_per_target_norm": 0.04631746763864636,
+                  "amplitude": 0.34165183172952523,
+                  "off_direction_norm": 0.08665454671905039
+                },
+                "projection_euclidean": {
+                  "coefficient": 0.1966481718692757,
+                  "off_direction_per_target_norm": 0.053314034700798145,
+                  "amplitude": 0.15151957358995974,
+                  "off_direction_norm": 0.04107904857409649
+                },
+                "relative_residual_fisher": 0.25363407618915385,
+                "relative_residual_euclidean": 0.27111380794447104,
+                "intended_fisher_norm_sq": 3.500201899924427
+              },
+              "low_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": 1.8008380234149994,
+                "projection_fisher": {
+                  "coefficient": 0.01209070784165201,
+                  "off_direction_per_target_norm": 0.6577447705221834,
+                  "amplitude": 0.014019776781195564,
+                  "off_direction_norm": 0.7626877584414234
+                },
+                "projection_euclidean": {
+                  "coefficient": 0.1924577513706875,
+                  "off_direction_per_target_norm": 0.7016263510915421,
+                  "amplitude": 0.09683809714744682,
+                  "off_direction_norm": 0.3530341608187349
+                },
+                "relative_residual_fisher": 54.40084891111823,
+                "relative_residual_euclidean": 3.6456123283918,
+                "intended_fisher_norm_sq": 1.3445555318241673
+              }
+            },
+            {
+              "row": 204,
+              "final_mass": {
+                "W": 0.07990031418235986,
+                "E": 0.0995377810781348,
+                "Wshape_low": 0.09042065829226849,
+                "hard_low": 0.1045028670033164
+              },
+              "first_passage": {
+                "W": {
+                  "through": 16,
+                  "possible": 4,
+                  "certain": 4
+                },
+                "E": {
+                  "through": 16,
+                  "possible": 8,
+                  "certain": 8
+                },
+                "Wshape_low": {
+                  "through": 16,
+                  "possible": null,
+                  "certain": null
+                },
+                "hard_low": {
+                  "through": 16,
+                  "possible": null,
+                  "certain": null
+                }
+              },
+              "initial_centered_msd": {
+                "W": 0.2500054908150241,
+                "E": 0.22703967145860257,
+                "Wshape_low": 0.09873508458945775,
+                "hard_low": 0.18754089388274983
+              },
+              "high_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": -0.21975749646195197,
+                "projection_fisher": {
+                  "coefficient": 0.14295582913600105,
+                  "off_direction_per_target_norm": 0.09871980667824443,
+                  "amplitude": 0.2674535808233626,
+                  "off_direction_norm": 0.18469317378564615
+                },
+                "projection_euclidean": {
+                  "coefficient": 0.1664863626420549,
+                  "off_direction_per_target_norm": 0.12170154029962166,
+                  "amplitude": 0.12827956871542553,
+                  "off_direction_norm": 0.09377237182605645
+                },
+                "relative_residual_fisher": 0.6905616040625201,
+                "relative_residual_euclidean": 0.7310000553095123,
+                "intended_fisher_norm_sq": 3.500201899924427
+              },
+              "low_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": -0.1447417442435821,
+                "projection_fisher": {
+                  "coefficient": 0.49357142229152023,
+                  "off_direction_per_target_norm": 0.04655437131789344,
+                  "amplitude": 0.5723205999789378,
+                  "off_direction_norm": 0.053982107798295806
+                },
+                "projection_euclidean": {
+                  "coefficient": 0.5033291721129278,
+                  "off_direction_per_target_norm": 0.049412467309087355,
+                  "amplitude": 0.25325786526693933,
+                  "off_direction_norm": 0.024862647908403382
+                },
+                "relative_residual_fisher": 0.09432144815385367,
+                "relative_residual_euclidean": 0.09817127646636997,
+                "intended_fisher_norm_sq": 1.3445555318241673
+              }
+            },
+            {
+              "row": 3427,
+              "final_mass": {
+                "W": 0.12979309822074606,
+                "E": 0.11459941862324376,
+                "Wshape_low": 0.15167530099416401,
+                "hard_low": 0.11904938812553098
+              },
+              "first_passage": {
+                "W": {
+                  "through": 16,
+                  "possible": 2,
+                  "certain": 2
+                },
+                "E": {
+                  "through": 16,
+                  "possible": 4,
+                  "certain": 4
+                },
+                "Wshape_low": {
+                  "through": 16,
+                  "possible": null,
+                  "certain": null
+                },
+                "hard_low": {
+                  "through": 16,
+                  "possible": null,
+                  "certain": null
+                }
+              },
+              "initial_centered_msd": {
+                "W": 0.4638633818927477,
+                "E": 0.2434944254070305,
+                "Wshape_low": 0.5328346953519819,
+                "hard_low": 0.6115956506149339
+              },
+              "high_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": 0.12449889927076141,
+                "projection_fisher": {
+                  "coefficient": 0.2943797620486755,
+                  "off_direction_per_target_norm": 0.03708641028822579,
+                  "amplitude": 0.5507499901032026,
+                  "off_direction_norm": 0.0693843216566849
+                },
+                "projection_euclidean": {
+                  "coefficient": 0.3093801464613662,
+                  "off_direction_per_target_norm": 0.047819279306561664,
+                  "amplitude": 0.2383807966452272,
+                  "off_direction_norm": 0.03684527926720815
+                },
+                "relative_residual_fisher": 0.1259815213862887,
+                "relative_residual_euclidean": 0.15456479626604963,
+                "intended_fisher_norm_sq": 3.500201899924427
+              },
+              "low_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": 0.2422036250173445,
+                "projection_fisher": {
+                  "coefficient": 0.21260370712845567,
+                  "off_direction_per_target_norm": 0.2090574697353253,
+                  "amplitude": 0.24652456711652407,
+                  "off_direction_norm": 0.24241252857287965
+                },
+                "projection_euclidean": {
+                  "coefficient": 0.3089819280210296,
+                  "off_direction_per_target_norm": 0.24052820088544563,
+                  "amplitude": 0.15546904060452962,
+                  "off_direction_norm": 0.121025488026111
+                },
+                "relative_residual_fisher": 0.9833199644492194,
+                "relative_residual_euclidean": 0.7784539452711133,
+                "intended_fisher_norm_sq": 1.3445555318241673
+              }
+            }
+          ],
+          "initial_rms": {
+            "W": 0.697392514098983,
+            "E": 0.35320849715496416,
+            "Wshape_low": 0.430334789721774,
+            "hard_low": 0.44384825210076123
+          },
+          "main_update_seconds": 1528.8735566999603,
+          "median_step_seconds": 23.89134185000148,
+          "peak_reserved_gib": 18.9609375,
+          "sha256": {
+            "target-bank.jsonl": "a5cd46c9445b6d17412eade342cb2f4b6f95d349f9bfe3ed0aec5f2537c27b8a",
+            "traces.jsonl": "39f56ec3f4e7a3d299617564b1afdc9c83552e9097d43132217676a894c96516",
+            "timing.jsonl": "f48957b23aa6575d8fc8b00e6ed9e667a4cd05367a0e3eacb2718a4db964bc4b",
+            "calibration.json": "425bee6602aa8425aeb8f60417f364590b458094065f0fa1cc8b7c3284ce88ab"
+          },
+          "target_geometry": [
+            {
+              "row": 1357,
+              "origin": [
+                -2.6592600369327783,
+                -2.4769384801388235,
+                -1.870802676568508,
+                -3.170085660698769,
+                -0.4307829160924542
+              ],
+              "targets": {
+                "W": [
+                  -15.880294765926799,
+                  -10.607851835016117,
+                  -8.839769081366073,
+                  -2.9977454476974636,
+                  -0.05136608306234602
+                ],
+                "E": [
+                  -6.729210920849416,
+                  -5.434547434818775,
+                  -3.7160697020117723,
+                  -3.903010756905347,
+                  -0.051366083062346135
+                ],
+                "Wshape_low": [
+                  -21.28452146747856,
+                  -16.012078536567877,
+                  -14.243995782917834,
+                  -8.401972149249225,
+                  -0.00022521289758339446
+                ],
+                "hard_low": [
+                  -21.274080295462227,
+                  -14.968245369400442,
+                  -9.42515786738964,
+                  -8.844293206616339,
+                  -0.0002252128975833941
+                ]
+              }
+            },
+            {
+              "row": 6310,
+              "origin": [
+                -2.6592600369327783,
+                -2.4769384801388235,
+                -1.870802676568508,
+                -3.170085660698769,
+                -0.4307829160924542
+              ],
+              "targets": {
+                "W": [
+                  -15.880294765926799,
+                  -10.607851835016117,
+                  -8.839769081366073,
+                  -2.9977454476974636,
+                  -0.05136608306234602
+                ],
+                "E": [
+                  -6.729210920849416,
+                  -5.434547434818775,
+                  -3.7160697020117723,
+                  -3.903010756905347,
+                  -0.051366083062346135
+                ],
+                "Wshape_low": [
+                  -21.28452146747856,
+                  -16.012078536567877,
+                  -14.243995782917834,
+                  -8.401972149249225,
+                  -0.00022521289758339446
+                ],
+                "hard_low": [
+                  -21.274080295462227,
+                  -14.968245369400442,
+                  -9.42515786738964,
+                  -8.844293206616339,
+                  -0.0002252128975833941
+                ]
+              }
+            },
+            {
+              "row": 4718,
+              "origin": [
+                -2.6592600369327783,
+                -2.4769384801388235,
+                -1.870802676568508,
+                -3.170085660698769,
+                -0.4307829160924542
+              ],
+              "targets": {
+                "W": [
+                  -15.880294765926799,
+                  -10.607851835016117,
+                  -8.839769081366073,
+                  -2.9977454476974636,
+                  -0.05136608306234602
+                ],
+                "E": [
+                  -6.729210920849416,
+                  -5.434547434818775,
+                  -3.7160697020117723,
+                  -3.903010756905347,
+                  -0.051366083062346135
+                ],
+                "Wshape_low": [
+                  -21.28452146747856,
+                  -16.012078536567877,
+                  -14.243995782917834,
+                  -8.401972149249225,
+                  -0.00022521289758339446
+                ],
+                "hard_low": [
+                  -21.274080295462227,
+                  -14.968245369400442,
+                  -9.42515786738964,
+                  -8.844293206616339,
+                  -0.0002252128975833941
+                ]
+              }
+            },
+            {
+              "row": 819,
+              "origin": [
+                -2.6592600369327783,
+                -2.4769384801388235,
+                -1.870802676568508,
+                -3.170085660698769,
+                -0.4307829160924542
+              ],
+              "targets": {
+                "W": [
+                  -15.880294765926799,
+                  -10.607851835016117,
+                  -8.839769081366073,
+                  -2.9977454476974636,
+                  -0.05136608306234602
+                ],
+                "E": [
+                  -6.729210920849416,
+                  -5.434547434818775,
+                  -3.7160697020117723,
+                  -3.903010756905347,
+                  -0.051366083062346135
+                ],
+                "Wshape_low": [
+                  -21.28452146747856,
+                  -16.012078536567877,
+                  -14.243995782917834,
+                  -8.401972149249225,
+                  -0.00022521289758339446
+                ],
+                "hard_low": [
+                  -21.274080295462227,
+                  -14.968245369400442,
+                  -9.42515786738964,
+                  -8.844293206616339,
+                  -0.0002252128975833941
+                ]
+              }
+            },
+            {
+              "row": 204,
+              "origin": [
+                -2.6592600369327783,
+                -2.4769384801388235,
+                -1.870802676568508,
+                -3.170085660698769,
+                -0.4307829160924542
+              ],
+              "targets": {
+                "W": [
+                  -15.880294765926799,
+                  -10.607851835016117,
+                  -8.839769081366073,
+                  -2.9977454476974636,
+                  -0.05136608306234602
+                ],
+                "E": [
+                  -6.729210920849416,
+                  -5.434547434818775,
+                  -3.7160697020117723,
+                  -3.903010756905347,
+                  -0.051366083062346135
+                ],
+                "Wshape_low": [
+                  -21.28452146747856,
+                  -16.012078536567877,
+                  -14.243995782917834,
+                  -8.401972149249225,
+                  -0.00022521289758339446
+                ],
+                "hard_low": [
+                  -21.274080295462227,
+                  -14.968245369400442,
+                  -9.42515786738964,
+                  -8.844293206616339,
+                  -0.0002252128975833941
+                ]
+              }
+            },
+            {
+              "row": 3427,
+              "origin": [
+                -2.6592600369327783,
+                -2.4769384801388235,
+                -1.870802676568508,
+                -3.170085660698769,
+                -0.4307829160924542
+              ],
+              "targets": {
+                "W": [
+                  -15.880294765926799,
+                  -10.607851835016117,
+                  -8.839769081366073,
+                  -2.9977454476974636,
+                  -0.05136608306234602
+                ],
+                "E": [
+                  -6.729210920849416,
+                  -5.434547434818775,
+                  -3.7160697020117723,
+                  -3.903010756905347,
+                  -0.051366083062346135
+                ],
+                "Wshape_low": [
+                  -21.28452146747856,
+                  -16.012078536567877,
+                  -14.243995782917834,
+                  -8.401972149249225,
+                  -0.00022521289758339446
+                ],
+                "hard_low": [
+                  -21.274080295462227,
+                  -14.968245369400442,
+                  -9.42515786738964,
+                  -8.844293206616339,
+                  -0.0002252128975833941
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "block": "H2",
+          "rows": [
+            {
+              "row": 3967,
+              "final_mass": {
+                "W": 0.04165510313723125,
+                "E": 0.05980108477154103,
+                "Wshape_low": 0.04277436408256404,
+                "hard_low": 0.0358837103301947
+              },
+              "first_passage": {
+                "W": {
+                  "through": 16,
+                  "possible": 3,
+                  "certain": 3
+                },
+                "E": {
+                  "through": 16,
+                  "possible": 3,
+                  "certain": 3
+                },
+                "Wshape_low": {
+                  "through": 16,
+                  "possible": null,
+                  "certain": null
+                },
+                "hard_low": {
+                  "through": 16,
+                  "possible": null,
+                  "certain": null
+                }
+              },
+              "initial_centered_msd": {
+                "W": 0.35536010134839946,
+                "E": 0.18047223319958422,
+                "Wshape_low": 0.02182701183955779,
+                "hard_low": 0.08460543355976377
+              },
+              "high_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": -0.3615999153737497,
+                "projection_fisher": {
+                  "coefficient": 0.45054149012345135,
+                  "off_direction_per_target_norm": 0.3090416507190821,
+                  "amplitude": 0.8429102581635483,
+                  "off_direction_norm": 0.5781806632715077
+                },
+                "projection_euclidean": {
+                  "coefficient": 0.3492641831446985,
+                  "off_direction_per_target_norm": 0.3596519692570537,
+                  "amplitude": 0.26911188442427925,
+                  "off_direction_norm": 0.27711578757438876
+                },
+                "relative_residual_fisher": 0.6859338318306769,
+                "relative_residual_euclidean": 1.029741916330572,
+                "intended_fisher_norm_sq": 3.500201899924427
+              },
+              "low_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": 0.17565551183006267,
+                "projection_fisher": {
+                  "coefficient": -0.6284432997799181,
+                  "off_direction_per_target_norm": 0.2621761023146644,
+                  "amplitude": -0.7287112465161164,
+                  "off_direction_norm": 0.30400622361852253
+                },
+                "projection_euclidean": {
+                  "coefficient": -0.5187163998770086,
+                  "off_direction_per_target_norm": 0.2903867752231637,
+                  "amplitude": -0.2610001871346513,
+                  "off_direction_norm": 0.14611260159240047
+                },
+                "relative_residual_fisher": 0.417183383777787,
+                "relative_residual_euclidean": 0.5598179955212839,
+                "intended_fisher_norm_sq": 1.3445555318241673
+              }
+            },
+            {
+              "row": 1738,
+              "final_mass": {
+                "W": 0.06000257430550007,
+                "E": 0.03316387073547655,
+                "Wshape_low": 0.01589711939591995,
+                "hard_low": 0.035854385107442224
+              },
+              "first_passage": {
+                "W": {
+                  "through": 16,
+                  "possible": 2,
+                  "certain": 2
+                },
+                "E": {
+                  "through": 16,
+                  "possible": 2,
+                  "certain": 2
+                },
+                "Wshape_low": {
+                  "through": 16,
+                  "possible": null,
+                  "certain": null
+                },
+                "hard_low": {
+                  "through": 16,
+                  "possible": null,
+                  "certain": null
+                }
+              },
+              "initial_centered_msd": {
+                "W": 0.2036742267272044,
+                "E": 0.2998500423611017,
+                "Wshape_low": 0.2604572808446509,
+                "hard_low": 0.08710464404514276
+              },
+              "high_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": 0.5929264138831987,
+                "projection_fisher": {
+                  "coefficient": -0.012444283276689559,
+                  "off_direction_per_target_norm": 0.08610371304587895,
+                  "amplitude": -0.02328179370681389,
+                  "off_direction_norm": 0.16108994306485544
+                },
+                "projection_euclidean": {
+                  "coefficient": -0.04716697781047818,
+                  "off_direction_per_target_norm": 0.10544523640256925,
+                  "amplitude": -0.03634267380894656,
+                  "off_direction_norm": 0.08124671134716022
+                },
+                "relative_residual_fisher": 6.919137979377817,
+                "relative_residual_euclidean": 2.235573303556975,
+                "intended_fisher_norm_sq": 3.500201899924427
+              },
+              "low_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": -0.8133279550196146,
+                "projection_fisher": {
+                  "coefficient": -0.053905671954130346,
+                  "off_direction_per_target_norm": 0.18444285967914587,
+                  "amplitude": -0.0625063063250729,
+                  "off_direction_norm": 0.2138706646006992
+                },
+                "projection_euclidean": {
+                  "coefficient": -0.01941783991000593,
+                  "off_direction_per_target_norm": 0.19566682484903108,
+                  "amplitude": -0.009770386769078291,
+                  "off_direction_norm": 0.09845279214952332
+                },
+                "relative_residual_fisher": 3.4215853915352876,
+                "relative_residual_euclidean": 10.076652488426625,
+                "intended_fisher_norm_sq": 1.3445555318241673
+              }
+            },
+            {
+              "row": 1583,
+              "final_mass": {
+                "W": 0.08829775672248402,
+                "E": 0.07568661955355728,
+                "Wshape_low": 0.02601936128745204,
+                "hard_low": 0.035774319531968954
+              },
+              "first_passage": {
+                "W": {
+                  "through": 16,
+                  "possible": 3,
+                  "certain": 3
+                },
+                "E": {
+                  "through": 16,
+                  "possible": 1,
+                  "certain": 1
+                },
+                "Wshape_low": {
+                  "through": 16,
+                  "possible": null,
+                  "certain": null
+                },
+                "hard_low": {
+                  "through": 16,
+                  "possible": null,
+                  "certain": null
+                }
+              },
+              "initial_centered_msd": {
+                "W": 0.08821584170818393,
+                "E": 0.4165064647532054,
+                "Wshape_low": 0.16757326748915602,
+                "hard_low": 0.19409263065459376
+              },
+              "high_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": 0.15411331351341273,
+                "projection_fisher": {
+                  "coefficient": 0.0684112223373448,
+                  "off_direction_per_target_norm": 0.06007918555802491,
+                  "amplitude": 0.12798936911638203,
+                  "off_direction_norm": 0.11240110604484933
+                },
+                "projection_euclidean": {
+                  "coefficient": 0.07964233034378179,
+                  "off_direction_per_target_norm": 0.06727576665293514,
+                  "amplitude": 0.06136528917961396,
+                  "off_direction_norm": 0.051836716198748516
+                },
+                "relative_residual_fisher": 0.878206579349898,
+                "relative_residual_euclidean": 0.8447237337548323,
+                "intended_fisher_norm_sq": 3.500201899924427
+              },
+              "low_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": -0.3183893786939125,
+                "projection_fisher": {
+                  "coefficient": 0.036243857280019755,
+                  "off_direction_per_target_norm": 0.2817815776385976,
+                  "amplitude": 0.04202655422744534,
+                  "off_direction_norm": 0.32673974686055185
+                },
+                "projection_euclidean": {
+                  "coefficient": -0.012205171749797553,
+                  "off_direction_per_target_norm": 0.29892398772715856,
+                  "amplitude": -0.006141221120949787,
+                  "off_direction_norm": 0.15040823223311142
+                },
+                "relative_residual_fisher": 7.774602340516777,
+                "relative_residual_euclidean": 24.491583883866017,
+                "intended_fisher_norm_sq": 1.3445555318241673
+              }
+            },
+            {
+              "row": 80,
+              "final_mass": {
+                "W": 0.04467827248887009,
+                "E": 0.06765350808884646,
+                "Wshape_low": 0.04703390115252456,
+                "hard_low": 0.022413473482280545
+              },
+              "first_passage": {
+                "W": {
+                  "through": 16,
+                  "possible": 1,
+                  "certain": 1
+                },
+                "E": {
+                  "through": 16,
+                  "possible": 1,
+                  "certain": 1
+                },
+                "Wshape_low": {
+                  "through": 16,
+                  "possible": null,
+                  "certain": null
+                },
+                "hard_low": {
+                  "through": 16,
+                  "possible": null,
+                  "certain": null
+                }
+              },
+              "initial_centered_msd": {
+                "W": 0.16971622969449504,
+                "E": 0.21955936930238557,
+                "Wshape_low": 0.4242617149305349,
+                "hard_low": 0.3585010761882933
+              },
+              "high_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": -0.414911900349626,
+                "projection_fisher": {
+                  "coefficient": 0.002867335065451521,
+                  "off_direction_per_target_norm": 0.10598816171710382,
+                  "amplitude": 0.005364447433240583,
+                  "off_direction_norm": 0.19829141314102844
+                },
+                "projection_euclidean": {
+                  "coefficient": 0.02104935434437097,
+                  "off_direction_per_target_norm": 0.12748393727106028,
+                  "amplitude": 0.016218758426715718,
+                  "off_direction_norm": 0.09822777212351096
+                },
+                "relative_residual_fisher": 36.96399593969804,
+                "relative_residual_euclidean": 6.0564298165825745,
+                "intended_fisher_norm_sq": 3.500201899924427
+              },
+              "low_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": 0.7412063700347713,
+                "projection_fisher": {
+                  "coefficient": -0.0073522807092848705,
+                  "off_direction_per_target_norm": 0.47705586701811287,
+                  "amplitude": -0.008525334970196431,
+                  "off_direction_norm": 0.5531699926379013
+                },
+                "projection_euclidean": {
+                  "coefficient": -0.18639922369008477,
+                  "off_direction_per_target_norm": 0.5518744701768233,
+                  "amplitude": -0.09378965514952135,
+                  "off_direction_norm": 0.277684183544496
+                },
+                "relative_residual_fisher": 64.88542615295688,
+                "relative_residual_euclidean": 2.9607122779351975,
+                "intended_fisher_norm_sq": 1.3445555318241673
+              }
+            },
+            {
+              "row": 1516,
+              "final_mass": {
+                "W": 0.03716560661343459,
+                "E": 0.06533134504109574,
+                "Wshape_low": 0.014583265250099987,
+                "hard_low": 0.04042758315719222
+              },
+              "first_passage": {
+                "W": {
+                  "through": 16,
+                  "possible": 2,
+                  "certain": 2
+                },
+                "E": {
+                  "through": 16,
+                  "possible": 1,
+                  "certain": 1
+                },
+                "Wshape_low": {
+                  "through": 16,
+                  "possible": null,
+                  "certain": null
+                },
+                "hard_low": {
+                  "through": 16,
+                  "possible": null,
+                  "certain": null
+                }
+              },
+              "initial_centered_msd": {
+                "W": 0.3164055408900944,
+                "E": 0.39755264500795595,
+                "Wshape_low": 0.1122673000419709,
+                "hard_low": 0.340895961958463
+              },
+              "high_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": -0.5640881568411706,
+                "projection_fisher": {
+                  "coefficient": 0.19108231602378098,
+                  "off_direction_per_target_norm": 0.0339450824415024,
+                  "amplitude": 0.3574925902738968,
+                  "off_direction_norm": 0.06350726588201601
+                },
+                "projection_euclidean": {
+                  "coefficient": 0.20550960862610498,
+                  "off_direction_per_target_norm": 0.043383566318740116,
+                  "amplitude": 0.1583474078180945,
+                  "off_direction_norm": 0.033427513751803556
+                },
+                "relative_residual_fisher": 0.1776463837568192,
+                "relative_residual_euclidean": 0.2111023742820232,
+                "intended_fisher_norm_sq": 3.500201899924427
+              },
+              "low_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": -1.0196376478539957,
+                "projection_fisher": {
+                  "coefficient": -0.16845500638617078,
+                  "off_direction_per_target_norm": 0.44262308464512023,
+                  "amplitude": -0.19533195393846334,
+                  "off_direction_norm": 0.5132434697951425
+                },
+                "projection_euclidean": {
+                  "coefficient": -0.29609507327034934,
+                  "off_direction_per_target_norm": 0.5042878495018608,
+                  "amplitude": -0.14898482012817277,
+                  "off_direction_norm": 0.2537402386369978
+                },
+                "relative_residual_fisher": 2.6275448509404296,
+                "relative_residual_euclidean": 1.7031281335823552,
+                "intended_fisher_norm_sq": 1.3445555318241673
+              }
+            },
+            {
+              "row": 3991,
+              "final_mass": {
+                "W": 0.07955638996010583,
+                "E": 0.06737656749103649,
+                "Wshape_low": 0.0369227568826021,
+                "hard_low": 0.017780998207687953
+              },
+              "first_passage": {
+                "W": {
+                  "through": 16,
+                  "possible": 1,
+                  "certain": 1
+                },
+                "E": {
+                  "through": 16,
+                  "possible": 3,
+                  "certain": 3
+                },
+                "Wshape_low": {
+                  "through": 16,
+                  "possible": null,
+                  "certain": null
+                },
+                "hard_low": {
+                  "through": 16,
+                  "possible": null,
+                  "certain": null
+                }
+              },
+              "initial_centered_msd": {
+                "W": 0.341784652127181,
+                "E": 0.19632108555850888,
+                "Wshape_low": 0.04318777394811656,
+                "hard_low": 0.115017662712902
+              },
+              "high_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": 0.16616878376316224,
+                "projection_fisher": {
+                  "coefficient": 0.2608419623710309,
+                  "off_direction_per_target_norm": 0.028911066508231133,
+                  "amplitude": 0.4880047024788046,
+                  "off_direction_norm": 0.05408921279937888
+                },
+                "projection_euclidean": {
+                  "coefficient": 0.27254615181361885,
+                  "off_direction_per_target_norm": 0.035460206644463026,
+                  "amplitude": 0.20999979971253452,
+                  "off_direction_norm": 0.027322478206167136
+                },
+                "relative_residual_fisher": 0.11083748276324881,
+                "relative_residual_euclidean": 0.13010716316667184,
+                "intended_fisher_norm_sq": 3.500201899924427
+              },
+              "low_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": 0.7306977079654517,
+                "projection_fisher": {
+                  "coefficient": 0.23749548151119854,
+                  "off_direction_per_target_norm": 0.3521823221173913,
+                  "amplitude": 0.2753878169034162,
+                  "off_direction_norm": 0.4083729097612786
+                },
+                "projection_euclidean": {
+                  "coefficient": 0.14472649992848163,
+                  "off_direction_per_target_norm": 0.37521532430829097,
+                  "amplitude": 0.07282137903030096,
+                  "off_direction_norm": 0.18879539934244036
+                },
+                "relative_residual_fisher": 1.482901147745773,
+                "relative_residual_euclidean": 2.592582039182238,
+                "intended_fisher_norm_sq": 1.3445555318241673
+              }
+            }
+          ],
+          "initial_rms": {
+            "W": 0.49584214431872675,
+            "E": 0.5338947836703941,
+            "Wshape_low": 0.4142411433561348,
+            "hard_low": 0.44351200831528764
+          },
+          "main_update_seconds": 1526.769882999979,
+          "median_step_seconds": 23.88309174999813,
+          "peak_reserved_gib": 18.9609375,
+          "sha256": {
+            "target-bank.jsonl": "5126a2056d1bdffd30eceecfff27a90498a470e2eefc83488bef61976942cdb4",
+            "traces.jsonl": "e32a879bde5c216f3e39c45679c68eedd97b2e4eb57d1a6ebed6f2c416bdc2e5",
+            "timing.jsonl": "72e1a785e12257ef4c2c2d0f333673d40cc5297dda0990936f3a8b1cda7b8ef2",
+            "calibration.json": "425bee6602aa8425aeb8f60417f364590b458094065f0fa1cc8b7c3284ce88ab"
+          },
+          "target_geometry": [
+            {
+              "row": 3967,
+              "origin": [
+                -2.6592600369327783,
+                -2.4769384801388235,
+                -1.870802676568508,
+                -3.170085660698769,
+                -0.4307829160924542
+              ],
+              "targets": {
+                "W": [
+                  -15.880294765926799,
+                  -10.607851835016117,
+                  -8.839769081366073,
+                  -2.9977454476974636,
+                  -0.05136608306234602
+                ],
+                "E": [
+                  -6.729210920849416,
+                  -5.434547434818775,
+                  -3.7160697020117723,
+                  -3.903010756905347,
+                  -0.051366083062346135
+                ],
+                "Wshape_low": [
+                  -21.28452146747856,
+                  -16.012078536567877,
+                  -14.243995782917834,
+                  -8.401972149249225,
+                  -0.00022521289758339446
+                ],
+                "hard_low": [
+                  -21.274080295462227,
+                  -14.968245369400442,
+                  -9.42515786738964,
+                  -8.844293206616339,
+                  -0.0002252128975833941
+                ]
+              }
+            },
+            {
+              "row": 1738,
+              "origin": [
+                -2.6592600369327783,
+                -2.4769384801388235,
+                -1.870802676568508,
+                -3.170085660698769,
+                -0.4307829160924542
+              ],
+              "targets": {
+                "W": [
+                  -15.880294765926799,
+                  -10.607851835016117,
+                  -8.839769081366073,
+                  -2.9977454476974636,
+                  -0.05136608306234602
+                ],
+                "E": [
+                  -6.729210920849416,
+                  -5.434547434818775,
+                  -3.7160697020117723,
+                  -3.903010756905347,
+                  -0.051366083062346135
+                ],
+                "Wshape_low": [
+                  -21.28452146747856,
+                  -16.012078536567877,
+                  -14.243995782917834,
+                  -8.401972149249225,
+                  -0.00022521289758339446
+                ],
+                "hard_low": [
+                  -21.274080295462227,
+                  -14.968245369400442,
+                  -9.42515786738964,
+                  -8.844293206616339,
+                  -0.0002252128975833941
+                ]
+              }
+            },
+            {
+              "row": 1583,
+              "origin": [
+                -2.6592600369327783,
+                -2.4769384801388235,
+                -1.870802676568508,
+                -3.170085660698769,
+                -0.4307829160924542
+              ],
+              "targets": {
+                "W": [
+                  -15.880294765926799,
+                  -10.607851835016117,
+                  -8.839769081366073,
+                  -2.9977454476974636,
+                  -0.05136608306234602
+                ],
+                "E": [
+                  -6.729210920849416,
+                  -5.434547434818775,
+                  -3.7160697020117723,
+                  -3.903010756905347,
+                  -0.051366083062346135
+                ],
+                "Wshape_low": [
+                  -21.28452146747856,
+                  -16.012078536567877,
+                  -14.243995782917834,
+                  -8.401972149249225,
+                  -0.00022521289758339446
+                ],
+                "hard_low": [
+                  -21.274080295462227,
+                  -14.968245369400442,
+                  -9.42515786738964,
+                  -8.844293206616339,
+                  -0.0002252128975833941
+                ]
+              }
+            },
+            {
+              "row": 80,
+              "origin": [
+                -2.6592600369327783,
+                -2.4769384801388235,
+                -1.870802676568508,
+                -3.170085660698769,
+                -0.4307829160924542
+              ],
+              "targets": {
+                "W": [
+                  -15.880294765926799,
+                  -10.607851835016117,
+                  -8.839769081366073,
+                  -2.9977454476974636,
+                  -0.05136608306234602
+                ],
+                "E": [
+                  -6.729210920849416,
+                  -5.434547434818775,
+                  -3.7160697020117723,
+                  -3.903010756905347,
+                  -0.051366083062346135
+                ],
+                "Wshape_low": [
+                  -21.28452146747856,
+                  -16.012078536567877,
+                  -14.243995782917834,
+                  -8.401972149249225,
+                  -0.00022521289758339446
+                ],
+                "hard_low": [
+                  -21.274080295462227,
+                  -14.968245369400442,
+                  -9.42515786738964,
+                  -8.844293206616339,
+                  -0.0002252128975833941
+                ]
+              }
+            },
+            {
+              "row": 1516,
+              "origin": [
+                -2.6592600369327783,
+                -2.4769384801388235,
+                -1.870802676568508,
+                -3.170085660698769,
+                -0.4307829160924542
+              ],
+              "targets": {
+                "W": [
+                  -15.880294765926799,
+                  -10.607851835016117,
+                  -8.839769081366073,
+                  -2.9977454476974636,
+                  -0.05136608306234602
+                ],
+                "E": [
+                  -6.729210920849416,
+                  -5.434547434818775,
+                  -3.7160697020117723,
+                  -3.903010756905347,
+                  -0.051366083062346135
+                ],
+                "Wshape_low": [
+                  -21.28452146747856,
+                  -16.012078536567877,
+                  -14.243995782917834,
+                  -8.401972149249225,
+                  -0.00022521289758339446
+                ],
+                "hard_low": [
+                  -21.274080295462227,
+                  -14.968245369400442,
+                  -9.42515786738964,
+                  -8.844293206616339,
+                  -0.0002252128975833941
+                ]
+              }
+            },
+            {
+              "row": 3991,
+              "origin": [
+                -2.6592600369327783,
+                -2.4769384801388235,
+                -1.870802676568508,
+                -3.170085660698769,
+                -0.4307829160924542
+              ],
+              "targets": {
+                "W": [
+                  -15.880294765926799,
+                  -10.607851835016117,
+                  -8.839769081366073,
+                  -2.9977454476974636,
+                  -0.05136608306234602
+                ],
+                "E": [
+                  -6.729210920849416,
+                  -5.434547434818775,
+                  -3.7160697020117723,
+                  -3.903010756905347,
+                  -0.051366083062346135
+                ],
+                "Wshape_low": [
+                  -21.28452146747856,
+                  -16.012078536567877,
+                  -14.243995782917834,
+                  -8.401972149249225,
+                  -0.00022521289758339446
+                ],
+                "hard_low": [
+                  -21.274080295462227,
+                  -14.968245369400442,
+                  -9.42515786738964,
+                  -8.844293206616339,
+                  -0.0002252128975833941
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "first_passages": {
+        "W": 12,
+        "E": 12,
+        "Wshape_low": 0,
+        "hard_low": 0
+      },
+      "endpoint_median_mass": {
+        "W": 0.05791945742298852,
+        "E": 0.07167006382120186,
+        "Wshape_low": 0.03984856048258307,
+        "hard_low": 0.035869047718818464
+      },
+      "pairs": {
+        "high_pair": {
+          "all": {
+            "count": 12,
+            "median_fisher": 0.10568352573667292,
+            "median_euclidean": 0.14628802758254011,
+            "weighted_fisher": 0.0970080650662362,
+            "positive_count": 9,
+            "median_relative_residual": 0.6882477179465984
+          },
+          "equivalent": {
+            "count": 0,
+            "median_fisher": null,
+            "weighted_fisher": null,
+            "median_relative_residual": null
+          },
+          "median_absolute_log_mass_ratio": 0.3163535536476265,
+          "matched_fisher_interval": {
+            "paired_reset_block_resamples": 5000,
+            "defined": 0,
+            "seed": 20261206,
+            "95_percent_interval": null
+          },
+          "leave_one_block_out": {
+            "H1": {
+              "count": 0,
+              "median_fisher": null,
+              "weighted_fisher": null,
+              "median_relative_residual": null
+            },
+            "H2": {
+              "count": 0,
+              "median_fisher": null,
+              "weighted_fisher": null,
+              "median_relative_residual": null
+            }
+          }
+        },
+        "low_pair": {
+          "all": {
+            "count": 12,
+            "median_fisher": 0.024167282560835883,
+            "median_euclidean": 0.028804555703957745,
+            "weighted_fisher": 0.03402858298153253,
+            "positive_count": 7,
+            "median_relative_residual": 1.320270185213699
+          },
+          "equivalent": {
+            "count": 0,
+            "median_fisher": null,
+            "weighted_fisher": null,
+            "median_relative_residual": null
+          },
+          "median_absolute_log_mass_ratio": 0.5926720516514723,
+          "matched_fisher_interval": {
+            "paired_reset_block_resamples": 5000,
+            "defined": 0,
+            "seed": 20261206,
+            "95_percent_interval": null
+          },
+          "leave_one_block_out": {
+            "H1": {
+              "count": 0,
+              "median_fisher": null,
+              "weighted_fisher": null,
+              "median_relative_residual": null
+            },
+            "H2": {
+              "count": 0,
+              "median_fisher": null,
+              "weighted_fisher": null,
+              "median_relative_residual": null
+            }
+          }
+        }
+      }
+    },
+    "adamw": {
+      "assigned": 12,
+      "observed": 12,
+      "blocks": [
+        {
+          "block": "H1",
+          "rows": [
+            {
+              "row": 1357,
+              "final_mass": {
+                "W": 0.013940652542910107,
+                "E": 0.021714321529334023,
+                "Wshape_low": 2.474694857263927e-09,
+                "hard_low": 7.073878425361864e-09
+              },
+              "first_passage": {
+                "W": {
+                  "through": 16,
+                  "possible": 1,
+                  "certain": 1
+                },
+                "E": {
+                  "through": 16,
+                  "possible": 1,
+                  "certain": 1
+                },
+                "Wshape_low": {
+                  "through": 16,
+                  "possible": 5,
+                  "certain": 5
+                },
+                "hard_low": {
+                  "through": 16,
+                  "possible": 5,
+                  "certain": 5
+                }
+              },
+              "initial_centered_msd": {
+                "W": 0.146851871853872,
+                "E": 0.15543723592129252,
+                "Wshape_low": 0.028033639203142568,
+                "hard_low": 0.07880016607223853
+              },
+              "high_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": -0.4431628061043531,
+                "projection_fisher": {
+                  "coefficient": 0.2125063326916157,
+                  "off_direction_per_target_norm": 0.026908864555093597,
+                  "amplitude": 0.39757441140747674,
+                  "off_direction_norm": 0.050343327898185235
+                },
+                "projection_euclidean": {
+                  "coefficient": 0.22314030095437878,
+                  "off_direction_per_target_norm": 0.034693910806616664,
+                  "amplitude": 0.1719320496598283,
+                  "off_direction_norm": 0.026732038857097438
+                },
+                "relative_residual_fisher": 0.12662617727323505,
+                "relative_residual_euclidean": 0.15548025461214135,
+                "intended_fisher_norm_sq": 3.500201899924427
+              },
+              "low_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": -1.050291806086591,
+                "projection_fisher": {
+                  "coefficient": 0.2717951733208841,
+                  "off_direction_per_target_norm": 0.08889420229224569,
+                  "amplitude": 0.31516001462198157,
+                  "off_direction_norm": 0.10307724656006931
+                },
+                "projection_euclidean": {
+                  "coefficient": 0.31123276369035247,
+                  "off_direction_per_target_norm": 0.09983983066192159,
+                  "amplitude": 0.1566015834179859,
+                  "off_direction_norm": 0.05023595647338704
+                },
+                "relative_residual_fisher": 0.32706321163141594,
+                "relative_residual_euclidean": 0.32078830479831133,
+                "intended_fisher_norm_sq": 1.3445555318241673
+              }
+            },
+            {
+              "row": 6310,
+              "final_mass": {
+                "W": 8.01774410699078e-09,
+                "E": 0.07183540077805713,
+                "Wshape_low": 7.09172469362969e-10,
+                "hard_low": 4.175422434358458e-10
+              },
+              "first_passage": {
+                "W": {
+                  "through": 16,
+                  "possible": 1,
+                  "certain": 1
+                },
+                "E": {
+                  "through": 16,
+                  "possible": 1,
+                  "certain": 1
+                },
+                "Wshape_low": {
+                  "through": 16,
+                  "possible": 5,
+                  "certain": 5
+                },
+                "hard_low": {
+                  "through": 16,
+                  "possible": 5,
+                  "certain": 5
+                }
+              },
+              "initial_centered_msd": {
+                "W": 0.37907916336411085,
+                "E": 0.2752902666236506,
+                "Wshape_low": 0.30767046316483976,
+                "hard_low": 0.15933538771301803
+              },
+              "high_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": -16.00823086066563,
+                "projection_fisher": {
+                  "coefficient": 1.7080441723518256,
+                  "off_direction_per_target_norm": 0.22595584232761545,
+                  "amplitude": 3.1955502119845307,
+                  "off_direction_norm": 0.42273686567189384
+                },
+                "projection_euclidean": {
+                  "coefficient": 1.7966071815372309,
+                  "off_direction_per_target_norm": 0.29126197216987093,
+                  "amplitude": 1.384305541554401,
+                  "off_direction_norm": 0.22442054460331717
+                },
+                "relative_residual_fisher": 0.13228922646449726,
+                "relative_residual_euclidean": 0.16211778243069164,
+                "intended_fisher_norm_sq": 3.500201899924427
+              },
+              "low_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": 0.529713033106777,
+                "projection_fisher": {
+                  "coefficient": 0.01604892379626982,
+                  "off_direction_per_target_norm": 0.08548859962150185,
+                  "amplitude": 0.018609524946669915,
+                  "off_direction_norm": 0.09912828096809712
+                },
+                "projection_euclidean": {
+                  "coefficient": -0.01654666721515989,
+                  "off_direction_per_target_norm": 0.09897335333505433,
+                  "amplitude": -0.008325711777448182,
+                  "off_direction_norm": 0.04979997499195729
+                },
+                "relative_residual_fisher": 5.3267496753502925,
+                "relative_residual_euclidean": 5.98146756975785,
+                "intended_fisher_norm_sq": 1.3445555318241673
+              }
+            },
+            {
+              "row": 4718,
+              "final_mass": {
+                "W": 1.5510522279988713e-06,
+                "E": 0.02644335359109492,
+                "Wshape_low": 2.3583235664537673e-09,
+                "hard_low": 4.017010171544519e-09
+              },
+              "first_passage": {
+                "W": {
+                  "through": 16,
+                  "possible": 1,
+                  "certain": 1
+                },
+                "E": {
+                  "through": 16,
+                  "possible": 1,
+                  "certain": 1
+                },
+                "Wshape_low": {
+                  "through": 16,
+                  "possible": 5,
+                  "certain": 5
+                },
+                "hard_low": {
+                  "through": 16,
+                  "possible": 5,
+                  "certain": 5
+                }
+              },
+              "initial_centered_msd": {
+                "W": 0.5311356976923741,
+                "E": 0.40594917257227864,
+                "Wshape_low": 0.3823981153973221,
+                "hard_low": 1.019392180230917
+              },
+              "high_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": -9.743826566324051,
+                "projection_fisher": {
+                  "coefficient": 1.6801045353497817,
+                  "off_direction_per_target_norm": 0.21414532985436338,
+                  "amplitude": 3.1432784297965335,
+                  "off_direction_norm": 0.4006407827669766
+                },
+                "projection_euclidean": {
+                  "coefficient": 1.7643765697901137,
+                  "off_direction_per_target_norm": 0.2760712241062244,
+                  "amplitude": 1.359471501644215,
+                  "off_direction_norm": 0.21271590658285133
+                },
+                "relative_residual_fisher": 0.12745952727862875,
+                "relative_residual_euclidean": 0.1564695591820658,
+                "intended_fisher_norm_sq": 3.500201899924427
+              },
+              "low_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": -0.5325868740789552,
+                "projection_fisher": {
+                  "coefficient": 0.3248185039945181,
+                  "off_direction_per_target_norm": 0.2537217805908937,
+                  "amplitude": 0.37664320237042515,
+                  "off_direction_norm": 0.29420301730868553
+                },
+                "projection_euclidean": {
+                  "coefficient": 0.21443517886813268,
+                  "off_direction_per_target_norm": 0.29465236290513247,
+                  "amplitude": 0.10789638003754148,
+                  "off_direction_norm": 0.14825889807251386
+                },
+                "relative_residual_fisher": 0.7811186169220694,
+                "relative_residual_euclidean": 1.3740859333828312,
+                "intended_fisher_norm_sq": 1.3445555318241673
+              }
+            },
+            {
+              "row": 819,
+              "final_mass": {
+                "W": 0.001352607788755558,
+                "E": 0.00013511765856274947,
+                "Wshape_low": 6.623392050997967e-15,
+                "hard_low": 2.7944053761551295e-11
+              },
+              "first_passage": {
+                "W": {
+                  "through": 16,
+                  "possible": 1,
+                  "certain": 1
+                },
+                "E": {
+                  "through": 16,
+                  "possible": 2,
+                  "certain": 2
+                },
+                "Wshape_low": {
+                  "through": 16,
+                  "possible": 4,
+                  "certain": 4
+                },
+                "hard_low": {
+                  "through": 16,
+                  "possible": 5,
+                  "certain": 5
+                }
+              },
+              "initial_centered_msd": {
+                "W": 0.1685865148687141,
+                "E": 0.27294897784365235,
+                "Wshape_low": 0.2722572206917241,
+                "hard_low": 0.1673367783226829
+              },
+              "high_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": 2.3036437597097015,
+                "projection_fisher": {
+                  "coefficient": 0.8099990821444821,
+                  "off_direction_per_target_norm": 0.08722123247618038,
+                  "amplitude": 1.5154132314330535,
+                  "off_direction_norm": 0.1631806907809871
+                },
+                "projection_euclidean": {
+                  "coefficient": 0.8449619986059531,
+                  "off_direction_per_target_norm": 0.11247340241801318,
+                  "amplitude": 0.6510524888764415,
+                  "off_direction_norm": 0.08666199035869061
+                },
+                "relative_residual_fisher": 0.10768065594007976,
+                "relative_residual_euclidean": 0.1331106045047891,
+                "intended_fisher_norm_sq": 3.500201899924427
+              },
+              "low_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": -8.347352077257732,
+                "projection_fisher": {
+                  "coefficient": 0.007417371908160145,
+                  "off_direction_per_target_norm": 0.006695561152399263,
+                  "amplitude": 0.0086008114510281,
+                  "off_direction_norm": 0.00776383599793081
+                },
+                "projection_euclidean": {
+                  "coefficient": 0.0047148105718130846,
+                  "off_direction_per_target_norm": 0.007368433806208534,
+                  "amplitude": 0.002372329931807484,
+                  "off_direction_norm": 0.0037075415444079154
+                },
+                "relative_residual_fisher": 0.9026864548928996,
+                "relative_residual_euclidean": 1.5628271155282059,
+                "intended_fisher_norm_sq": 1.3445555318241673
+              }
+            },
+            {
+              "row": 204,
+              "final_mass": {
+                "W": 0.05131907356197891,
+                "E": 0.10457369497004748,
+                "Wshape_low": 0.0002655856110084399,
+                "hard_low": 0.0003887268171666881
+              },
+              "first_passage": {
+                "W": {
+                  "through": 16,
+                  "possible": 1,
+                  "certain": 1
+                },
+                "E": {
+                  "through": 16,
+                  "possible": 2,
+                  "certain": 2
+                },
+                "Wshape_low": {
+                  "through": 16,
+                  "possible": 15,
+                  "certain": 15
+                },
+                "hard_low": {
+                  "through": 16,
+                  "possible": 15,
+                  "certain": 15
+                }
+              },
+              "initial_centered_msd": {
+                "W": 0.46200567163465844,
+                "E": 0.07968554339921488,
+                "Wshape_low": 0.3184728779156458,
+                "hard_low": 0.3827713198271846
+              },
+              "high_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": -0.7118295504802772,
+                "projection_fisher": {
+                  "coefficient": 1.486336905599767,
+                  "off_direction_per_target_norm": 0.1880821296322275,
+                  "amplitude": 2.7807619326553485,
+                  "off_direction_norm": 0.3518795935992728
+                },
+                "projection_euclidean": {
+                  "coefficient": 1.5600548338447668,
+                  "off_direction_per_target_norm": 0.24244187883831336,
+                  "amplitude": 1.2020393627572106,
+                  "off_direction_norm": 0.1868041271512545
+                },
+                "relative_residual_fisher": 0.12654071154637217,
+                "relative_residual_euclidean": 0.15540599828841498,
+                "intended_fisher_norm_sq": 3.500201899924427
+              },
+              "low_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": -0.38093958670263284,
+                "projection_fisher": {
+                  "coefficient": -0.0032806563761622336,
+                  "off_direction_per_target_norm": 0.0032990367756216238,
+                  "amplitude": -0.003804084152224133,
+                  "off_direction_norm": 0.0038253971391017196
+                },
+                "projection_euclidean": {
+                  "coefficient": -0.002093975621469918,
+                  "off_direction_per_target_norm": 0.0035778023340849187,
+                  "amplitude": -0.0010536162519415853,
+                  "off_direction_norm": 0.0018002266343388573
+                },
+                "relative_residual_fisher": 1.005602659148622,
+                "relative_residual_euclidean": 1.7086169950600436,
+                "intended_fisher_norm_sq": 1.3445555318241673
+              }
+            },
+            {
+              "row": 3427,
+              "final_mass": {
+                "W": 0.028260708709583825,
+                "E": 0.016154121109569014,
+                "Wshape_low": 5.377505375236275e-06,
+                "hard_low": 1.8710184600247382e-06
+              },
+              "first_passage": {
+                "W": {
+                  "through": 16,
+                  "possible": 1,
+                  "certain": 1
+                },
+                "E": {
+                  "through": 16,
+                  "possible": 2,
+                  "certain": 2
+                },
+                "Wshape_low": {
+                  "through": 16,
+                  "possible": 5,
+                  "certain": 5
+                },
+                "hard_low": {
+                  "through": 16,
+                  "possible": 5,
+                  "certain": 5
+                }
+              },
+              "initial_centered_msd": {
+                "W": 1.0629245382441312,
+                "E": 0.5175248544130202,
+                "Wshape_low": 0.9180010880751281,
+                "hard_low": 0.752345679116884
+              },
+              "high_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": 0.5592972609499753,
+                "projection_fisher": {
+                  "coefficient": 0.0053459774635026035,
+                  "off_direction_per_target_norm": 0.0006813495121325314,
+                  "amplitude": 0.010001696497835898,
+                  "off_direction_norm": 0.0012747249826289542
+                },
+                "projection_euclidean": {
+                  "coefficient": 0.005614099198591827,
+                  "off_direction_per_target_norm": 0.0008783793755116879,
+                  "amplitude": 0.004325725017305758,
+                  "off_direction_norm": 0.0006768009443597595
+                },
+                "relative_residual_fisher": 0.1274508762493214,
+                "relative_residual_euclidean": 0.1564595395343228,
+                "intended_fisher_norm_sq": 3.500201899924427
+              },
+              "low_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": 1.0557416681001701,
+                "projection_fisher": {
+                  "coefficient": 0.4084383613650505,
+                  "off_direction_per_target_norm": 0.0008038281872193669,
+                  "amplitude": 0.4736045838018446,
+                  "off_direction_norm": 0.00093207874202581
+                },
+                "projection_euclidean": {
+                  "coefficient": 0.40874617749340186,
+                  "off_direction_per_target_norm": 0.0009308139779996848,
+                  "amplitude": 0.2056669672322806,
+                  "off_direction_norm": 0.0004683534634784448
+                },
+                "relative_residual_fisher": 0.001968052620064569,
+                "relative_residual_euclidean": 0.002277242037363665,
+                "intended_fisher_norm_sq": 1.3445555318241673
+              }
+            }
+          ],
+          "initial_rms": {
+            "W": 0.6770750152503857,
+            "E": 0.5333597989433133,
+            "Wshape_low": 0.609211704369918,
+            "hard_low": 0.6531949059919411
+          },
+          "main_update_seconds": 2505.6029810000036,
+          "median_step_seconds": 38.70823145000031,
+          "peak_reserved_gib": 18.9609375,
+          "sha256": {
+            "target-bank.jsonl": "a5cd46c9445b6d17412eade342cb2f4b6f95d349f9bfe3ed0aec5f2537c27b8a",
+            "traces.jsonl": "13af21d57268af3b70443d48731c13454b884a40c6d545d42976a2a7f46471ec",
+            "timing.jsonl": "73545abd9431d13ed637e039cafec673d06d9125a3215810561ce0fb58a501fa",
+            "calibration.json": "942a5826313ce7855ea76c06ee63f92c51128ccc622149609e59265d9d410c6a"
+          },
+          "target_geometry": [
+            {
+              "row": 1357,
+              "origin": [
+                -2.6592600369327783,
+                -2.4769384801388235,
+                -1.870802676568508,
+                -3.170085660698769,
+                -0.4307829160924542
+              ],
+              "targets": {
+                "W": [
+                  -15.880294765926799,
+                  -10.607851835016117,
+                  -8.839769081366073,
+                  -2.9977454476974636,
+                  -0.05136608306234602
+                ],
+                "E": [
+                  -6.729210920849416,
+                  -5.434547434818775,
+                  -3.7160697020117723,
+                  -3.903010756905347,
+                  -0.051366083062346135
+                ],
+                "Wshape_low": [
+                  -21.28452146747856,
+                  -16.012078536567877,
+                  -14.243995782917834,
+                  -8.401972149249225,
+                  -0.00022521289758339446
+                ],
+                "hard_low": [
+                  -21.274080295462227,
+                  -14.968245369400442,
+                  -9.42515786738964,
+                  -8.844293206616339,
+                  -0.0002252128975833941
+                ]
+              }
+            },
+            {
+              "row": 6310,
+              "origin": [
+                -2.6592600369327783,
+                -2.4769384801388235,
+                -1.870802676568508,
+                -3.170085660698769,
+                -0.4307829160924542
+              ],
+              "targets": {
+                "W": [
+                  -15.880294765926799,
+                  -10.607851835016117,
+                  -8.839769081366073,
+                  -2.9977454476974636,
+                  -0.05136608306234602
+                ],
+                "E": [
+                  -6.729210920849416,
+                  -5.434547434818775,
+                  -3.7160697020117723,
+                  -3.903010756905347,
+                  -0.051366083062346135
+                ],
+                "Wshape_low": [
+                  -21.28452146747856,
+                  -16.012078536567877,
+                  -14.243995782917834,
+                  -8.401972149249225,
+                  -0.00022521289758339446
+                ],
+                "hard_low": [
+                  -21.274080295462227,
+                  -14.968245369400442,
+                  -9.42515786738964,
+                  -8.844293206616339,
+                  -0.0002252128975833941
+                ]
+              }
+            },
+            {
+              "row": 4718,
+              "origin": [
+                -2.6592600369327783,
+                -2.4769384801388235,
+                -1.870802676568508,
+                -3.170085660698769,
+                -0.4307829160924542
+              ],
+              "targets": {
+                "W": [
+                  -15.880294765926799,
+                  -10.607851835016117,
+                  -8.839769081366073,
+                  -2.9977454476974636,
+                  -0.05136608306234602
+                ],
+                "E": [
+                  -6.729210920849416,
+                  -5.434547434818775,
+                  -3.7160697020117723,
+                  -3.903010756905347,
+                  -0.051366083062346135
+                ],
+                "Wshape_low": [
+                  -21.28452146747856,
+                  -16.012078536567877,
+                  -14.243995782917834,
+                  -8.401972149249225,
+                  -0.00022521289758339446
+                ],
+                "hard_low": [
+                  -21.274080295462227,
+                  -14.968245369400442,
+                  -9.42515786738964,
+                  -8.844293206616339,
+                  -0.0002252128975833941
+                ]
+              }
+            },
+            {
+              "row": 819,
+              "origin": [
+                -2.6592600369327783,
+                -2.4769384801388235,
+                -1.870802676568508,
+                -3.170085660698769,
+                -0.4307829160924542
+              ],
+              "targets": {
+                "W": [
+                  -15.880294765926799,
+                  -10.607851835016117,
+                  -8.839769081366073,
+                  -2.9977454476974636,
+                  -0.05136608306234602
+                ],
+                "E": [
+                  -6.729210920849416,
+                  -5.434547434818775,
+                  -3.7160697020117723,
+                  -3.903010756905347,
+                  -0.051366083062346135
+                ],
+                "Wshape_low": [
+                  -21.28452146747856,
+                  -16.012078536567877,
+                  -14.243995782917834,
+                  -8.401972149249225,
+                  -0.00022521289758339446
+                ],
+                "hard_low": [
+                  -21.274080295462227,
+                  -14.968245369400442,
+                  -9.42515786738964,
+                  -8.844293206616339,
+                  -0.0002252128975833941
+                ]
+              }
+            },
+            {
+              "row": 204,
+              "origin": [
+                -2.6592600369327783,
+                -2.4769384801388235,
+                -1.870802676568508,
+                -3.170085660698769,
+                -0.4307829160924542
+              ],
+              "targets": {
+                "W": [
+                  -15.880294765926799,
+                  -10.607851835016117,
+                  -8.839769081366073,
+                  -2.9977454476974636,
+                  -0.05136608306234602
+                ],
+                "E": [
+                  -6.729210920849416,
+                  -5.434547434818775,
+                  -3.7160697020117723,
+                  -3.903010756905347,
+                  -0.051366083062346135
+                ],
+                "Wshape_low": [
+                  -21.28452146747856,
+                  -16.012078536567877,
+                  -14.243995782917834,
+                  -8.401972149249225,
+                  -0.00022521289758339446
+                ],
+                "hard_low": [
+                  -21.274080295462227,
+                  -14.968245369400442,
+                  -9.42515786738964,
+                  -8.844293206616339,
+                  -0.0002252128975833941
+                ]
+              }
+            },
+            {
+              "row": 3427,
+              "origin": [
+                -2.6592600369327783,
+                -2.4769384801388235,
+                -1.870802676568508,
+                -3.170085660698769,
+                -0.4307829160924542
+              ],
+              "targets": {
+                "W": [
+                  -15.880294765926799,
+                  -10.607851835016117,
+                  -8.839769081366073,
+                  -2.9977454476974636,
+                  -0.05136608306234602
+                ],
+                "E": [
+                  -6.729210920849416,
+                  -5.434547434818775,
+                  -3.7160697020117723,
+                  -3.903010756905347,
+                  -0.051366083062346135
+                ],
+                "Wshape_low": [
+                  -21.28452146747856,
+                  -16.012078536567877,
+                  -14.243995782917834,
+                  -8.401972149249225,
+                  -0.00022521289758339446
+                ],
+                "hard_low": [
+                  -21.274080295462227,
+                  -14.968245369400442,
+                  -9.42515786738964,
+                  -8.844293206616339,
+                  -0.0002252128975833941
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "block": "H2",
+          "rows": [
+            {
+              "row": 3967,
+              "final_mass": {
+                "W": 0.007861760976061866,
+                "E": 0.020875973368944735,
+                "Wshape_low": 4.262045530923006e-12,
+                "hard_low": 2.2615453458384602e-09
+              },
+              "first_passage": {
+                "W": {
+                  "through": 16,
+                  "possible": 2,
+                  "certain": 2
+                },
+                "E": {
+                  "through": 16,
+                  "possible": 2,
+                  "certain": 2
+                },
+                "Wshape_low": {
+                  "through": 16,
+                  "possible": 5,
+                  "certain": 5
+                },
+                "hard_low": {
+                  "through": 16,
+                  "possible": 5,
+                  "certain": 5
+                }
+              },
+              "initial_centered_msd": {
+                "W": 0.09221620505158981,
+                "E": 0.12964693602240288,
+                "Wshape_low": 0.38106979069407665,
+                "hard_low": 0.2814969373186528
+              },
+              "high_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": -0.9765882739990417,
+                "projection_fisher": {
+                  "coefficient": 0.0006344610550623598,
+                  "off_direction_per_target_norm": 8.049858696645439e-05,
+                  "amplitude": 0.0011870021816876265,
+                  "off_direction_norm": 0.0001506034099170372
+                },
+                "projection_euclidean": {
+                  "coefficient": 0.0006661296782042495,
+                  "off_direction_per_target_norm": 0.00010377603567393405,
+                  "amplitude": 0.0005132602242761788,
+                  "off_direction_norm": 7.996057387517301e-05
+                },
+                "relative_residual_fisher": 0.1268771129829905,
+                "relative_residual_euclidean": 0.155789539288646,
+                "intended_fisher_norm_sq": 3.500201899924427
+              },
+              "low_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": -6.274054423324866,
+                "projection_fisher": {
+                  "coefficient": 0.0050051270035601555,
+                  "off_direction_per_target_norm": 0.004408216356630405,
+                  "amplitude": 0.005803693569512291,
+                  "off_direction_norm": 0.005111546001489449
+                },
+                "projection_euclidean": {
+                  "coefficient": 0.003314561531286861,
+                  "off_direction_per_target_norm": 0.004815499285615183,
+                  "amplitude": 0.001667772949034017,
+                  "off_direction_norm": 0.0024229930169748825
+                },
+                "relative_residual_fisher": 0.8807401597391701,
+                "relative_residual_euclidean": 1.4528314650853957,
+                "intended_fisher_norm_sq": 1.3445555318241673
+              }
+            },
+            {
+              "row": 1738,
+              "final_mass": {
+                "W": 0.0024154625001575817,
+                "E": 0.028124972766216318,
+                "Wshape_low": 1.22250877679943e-08,
+                "hard_low": 4.292997105509057e-09
+              },
+              "first_passage": {
+                "W": {
+                  "through": 16,
+                  "possible": 1,
+                  "certain": 1
+                },
+                "E": {
+                  "through": 16,
+                  "possible": 2,
+                  "certain": 2
+                },
+                "Wshape_low": {
+                  "through": 16,
+                  "possible": 5,
+                  "certain": 5
+                },
+                "hard_low": {
+                  "through": 16,
+                  "possible": 5,
+                  "certain": 5
+                }
+              },
+              "initial_centered_msd": {
+                "W": 0.33549233837719195,
+                "E": 0.7180824589834879,
+                "Wshape_low": 0.5313599235540725,
+                "hard_low": 0.48889313449666394
+              },
+              "high_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": -2.454767111990833,
+                "projection_fisher": {
+                  "coefficient": 0.2205575806820678,
+                  "off_direction_per_target_norm": 0.02805999147838269,
+                  "amplitude": 0.41263735160486276,
+                  "off_direction_norm": 0.05249695128994601
+                },
+                "projection_euclidean": {
+                  "coefficient": 0.23160196292093285,
+                  "off_direction_per_target_norm": 0.0361744748596485,
+                  "amplitude": 0.17845185302666025,
+                  "off_direction_norm": 0.027872829701251003
+                },
+                "relative_residual_fisher": 0.12722297457021425,
+                "relative_residual_euclidean": 0.1561924363827529,
+                "intended_fisher_norm_sq": 3.500201899924427
+              },
+              "low_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": 1.0465050997140253,
+                "projection_fisher": {
+                  "coefficient": 0.06579585126158308,
+                  "off_direction_per_target_norm": 0.0695777539121794,
+                  "amplitude": 0.07629356030242988,
+                  "off_direction_norm": 0.08067886442721531
+                },
+                "projection_euclidean": {
+                  "coefficient": 0.04114612787400727,
+                  "off_direction_per_target_norm": 0.07534663557357059,
+                  "amplitude": 0.02070331124585326,
+                  "off_direction_norm": 0.037911826171933505
+                },
+                "relative_residual_fisher": 1.0574793482884004,
+                "relative_residual_euclidean": 1.8311962623624758,
+                "intended_fisher_norm_sq": 1.3445555318241673
+              }
+            },
+            {
+              "row": 1583,
+              "final_mass": {
+                "W": 0.1447962603265377,
+                "E": 0.06815715737217314,
+                "Wshape_low": 5.215167634344671e-13,
+                "hard_low": 4.604115154094164e-12
+              },
+              "first_passage": {
+                "W": {
+                  "through": 16,
+                  "possible": 2,
+                  "certain": 2
+                },
+                "E": {
+                  "through": 16,
+                  "possible": 2,
+                  "certain": 2
+                },
+                "Wshape_low": {
+                  "through": 16,
+                  "possible": 5,
+                  "certain": 5
+                },
+                "hard_low": {
+                  "through": 16,
+                  "possible": 5,
+                  "certain": 5
+                }
+              },
+              "initial_centered_msd": {
+                "W": 0.2516371387577048,
+                "E": 0.7066673837876671,
+                "Wshape_low": 0.7163753941601364,
+                "hard_low": 0.2464852626065861
+              },
+              "high_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": 0.7535114767130109,
+                "projection_fisher": {
+                  "coefficient": 1.483965983565049,
+                  "off_direction_per_target_norm": 0.18913261025232697,
+                  "amplitude": 2.7763262157498483,
+                  "off_direction_norm": 0.3538449195683444
+                },
+                "projection_euclidean": {
+                  "coefficient": 1.5583926087645097,
+                  "off_direction_per_target_norm": 0.2438252019279713,
+                  "amplitude": 1.200758600098819,
+                  "off_direction_norm": 0.18786999276642763
+                },
+                "relative_residual_fisher": 0.12745077201699645,
+                "relative_residual_euclidean": 0.15645941886318068,
+                "intended_fisher_norm_sq": 3.500201899924427
+              },
+              "low_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": -2.1779643627051435,
+                "projection_fisher": {
+                  "coefficient": 0.7923308531581714,
+                  "off_direction_per_target_norm": 0.8360021734017735,
+                  "amplitude": 0.918747011640141,
+                  "off_direction_norm": 0.969386078399011
+                },
+                "projection_euclidean": {
+                  "coefficient": 0.4853156665831278,
+                  "off_direction_per_target_norm": 0.9660180858830028,
+                  "amplitude": 0.24419409108254178,
+                  "off_direction_norm": 0.4860669553742728
+                },
+                "relative_residual_fisher": 1.0551175308515772,
+                "relative_residual_euclidean": 1.9904943367772723,
+                "intended_fisher_norm_sq": 1.3445555318241673
+              }
+            },
+            {
+              "row": 80,
+              "final_mass": {
+                "W": 2.31235607242265e-05,
+                "E": 0.24079701934598882,
+                "Wshape_low": 1.321598472403551e-10,
+                "hard_low": 2.0443094769042586e-10
+              },
+              "first_passage": {
+                "W": {
+                  "through": 16,
+                  "possible": 1,
+                  "certain": 1
+                },
+                "E": {
+                  "through": 16,
+                  "possible": 1,
+                  "certain": 1
+                },
+                "Wshape_low": {
+                  "through": 16,
+                  "possible": 4,
+                  "certain": 4
+                },
+                "hard_low": {
+                  "through": 16,
+                  "possible": 4,
+                  "certain": 4
+                }
+              },
+              "initial_centered_msd": {
+                "W": 0.7975323354321382,
+                "E": 0.7845646385303919,
+                "Wshape_low": 0.501777849892874,
+                "hard_low": 0.4522880453879717
+              },
+              "high_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": -9.25085757169972,
+                "projection_fisher": {
+                  "coefficient": 1.7116440656267788,
+                  "off_direction_per_target_norm": 0.21804264498089032,
+                  "amplitude": 3.2022851898639724,
+                  "off_direction_norm": 0.4079322020290415
+                },
+                "projection_euclidean": {
+                  "coefficient": 1.7974518444520782,
+                  "off_direction_per_target_norm": 0.28109573728084425,
+                  "amplitude": 1.3849563635959605,
+                  "off_direction_norm": 0.21658734910112512
+                },
+                "relative_residual_fisher": 0.12738784269441342,
+                "relative_residual_euclidean": 0.15638568462819175,
+                "intended_fisher_norm_sq": 3.500201899924427
+              },
+              "low_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": -0.43621810045298304,
+                "projection_fisher": {
+                  "coefficient": 0.9245591421929624,
+                  "off_direction_per_target_norm": 0.9019973856018008,
+                  "amplitude": 1.0720722859504568,
+                  "off_direction_norm": 1.0459108076199592
+                },
+                "projection_euclidean": {
+                  "coefficient": 0.5809416142026095,
+                  "off_direction_per_target_norm": 1.0442320419672257,
+                  "amplitude": 0.2923097670656626,
+                  "off_direction_norm": 0.5254215182517216
+                },
+                "relative_residual_fisher": 0.9755972813835928,
+                "relative_residual_euclidean": 1.7974819094351173,
+                "intended_fisher_norm_sq": 1.3445555318241673
+              }
+            },
+            {
+              "row": 1516,
+              "final_mass": {
+                "W": 0.004111830075169685,
+                "E": 0.034937651399289595,
+                "Wshape_low": 3.7865103473661917e-10,
+                "hard_low": 2.362981905548094e-10
+              },
+              "first_passage": {
+                "W": {
+                  "through": 16,
+                  "possible": 2,
+                  "certain": 2
+                },
+                "E": {
+                  "through": 16,
+                  "possible": 1,
+                  "certain": 1
+                },
+                "Wshape_low": {
+                  "through": 16,
+                  "possible": 5,
+                  "certain": 5
+                },
+                "hard_low": {
+                  "through": 16,
+                  "possible": 5,
+                  "certain": 5
+                }
+              },
+              "initial_centered_msd": {
+                "W": 0.5705574661533795,
+                "E": 0.5805955402390313,
+                "Wshape_low": 0.44281963674567315,
+                "hard_low": 0.3626013120794177
+              },
+              "high_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": -2.1396968811710764,
+                "projection_fisher": {
+                  "coefficient": 1.593294214155895,
+                  "off_direction_per_target_norm": 0.20306485276603406,
+                  "amplitude": 2.9808665058053614,
+                  "off_direction_norm": 0.37991051039951995
+                },
+                "projection_euclidean": {
+                  "coefficient": 1.673203475027304,
+                  "off_direction_per_target_norm": 0.2617863204846704,
+                  "amplitude": 1.2892216319911103,
+                  "off_direction_norm": 0.20170923164182833
+                },
+                "relative_residual_fisher": 0.1274496894307841,
+                "relative_residual_euclidean": 0.15645815012450798,
+                "intended_fisher_norm_sq": 3.500201899924427
+              },
+              "low_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": 0.4715205014985777,
+                "projection_fisher": {
+                  "coefficient": -0.26468882071541516,
+                  "off_direction_per_target_norm": 0.16841219578200614,
+                  "amplitude": -0.30691984551344337,
+                  "off_direction_norm": 0.1952823129147849
+                },
+                "projection_euclidean": {
+                  "coefficient": -0.19328538707212797,
+                  "off_direction_per_target_norm": 0.19562993698891284,
+                  "amplitude": -0.09725453486371433,
+                  "off_direction_norm": 0.09843423145162339
+                },
+                "relative_residual_fisher": 0.6362648612314362,
+                "relative_residual_euclidean": 1.0121299905404124,
+                "intended_fisher_norm_sq": 1.3445555318241673
+              }
+            },
+            {
+              "row": 3991,
+              "final_mass": {
+                "W": 5.8982277069374306e-05,
+                "E": 0.1120205243877537,
+                "Wshape_low": 1.1407593149061158e-10,
+                "hard_low": 5.136738581117115e-10
+              },
+              "first_passage": {
+                "W": {
+                  "through": 16,
+                  "possible": 1,
+                  "certain": 1
+                },
+                "E": {
+                  "through": 16,
+                  "possible": 2,
+                  "certain": 2
+                },
+                "Wshape_low": {
+                  "through": 16,
+                  "possible": 5,
+                  "certain": 5
+                },
+                "hard_low": {
+                  "through": 16,
+                  "possible": 5,
+                  "certain": 5
+                }
+              },
+              "initial_centered_msd": {
+                "W": 0.44520208959081653,
+                "E": 0.09892682658139215,
+                "Wshape_low": 0.33470604854155195,
+                "hard_low": 0.42223114868556555
+              },
+              "high_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": -7.549200376825116,
+                "projection_fisher": {
+                  "coefficient": 0.3886814597935887,
+                  "off_direction_per_target_norm": 0.04859101458281845,
+                  "amplitude": 0.7271774005280348,
+                  "off_direction_norm": 0.09090808625684953
+                },
+                "projection_euclidean": {
+                  "coefficient": 0.40783513918423603,
+                  "off_direction_per_target_norm": 0.06264517291790386,
+                  "amplitude": 0.3142414485565435,
+                  "off_direction_norm": 0.048268792929842194
+                },
+                "relative_residual_fisher": 0.12501500485416248,
+                "relative_residual_euclidean": 0.15360415741323466,
+                "intended_fisher_norm_sq": 3.500201899924427
+              },
+              "low_pair": {
+                "equivalent": false,
+                "signed_log_mass_ratio": -1.5047242543931816,
+                "projection_fisher": {
+                  "coefficient": -0.5511028555221698,
+                  "off_direction_per_target_norm": 0.4491292673774965,
+                  "amplitude": -0.6390311567436405,
+                  "off_direction_norm": 0.5207877121009032
+                },
+                "projection_euclidean": {
+                  "coefficient": -0.3495945182841412,
+                  "off_direction_per_target_norm": 0.5062661276047202,
+                  "amplitude": -0.17590389414146881,
+                  "off_direction_norm": 0.254735639891273
+                },
+                "relative_residual_fisher": 0.8149645077631591,
+                "relative_residual_euclidean": 1.448152362598662,
+                "intended_fisher_norm_sq": 1.3445555318241673
+              }
+            }
+          ],
+          "initial_rms": {
+            "W": 0.6445460383560434,
+            "E": 0.7092817710125707,
+            "Wshape_low": 0.6961930579454219,
+            "hard_low": 0.6129159595157748
+          },
+          "main_update_seconds": 2491.602404700003,
+          "median_step_seconds": 38.53724119999606,
+          "peak_reserved_gib": 18.9609375,
+          "sha256": {
+            "target-bank.jsonl": "5126a2056d1bdffd30eceecfff27a90498a470e2eefc83488bef61976942cdb4",
+            "traces.jsonl": "f2696dd35963f8a84a785fea15918571947e580627f445c90268b5510ebbe607",
+            "timing.jsonl": "1f77c714dfa8e748abf454f4354fb00d9f9049bbbcccb660a2f20a39e42dbde8",
+            "calibration.json": "942a5826313ce7855ea76c06ee63f92c51128ccc622149609e59265d9d410c6a"
+          },
+          "target_geometry": [
+            {
+              "row": 3967,
+              "origin": [
+                -2.6592600369327783,
+                -2.4769384801388235,
+                -1.870802676568508,
+                -3.170085660698769,
+                -0.4307829160924542
+              ],
+              "targets": {
+                "W": [
+                  -15.880294765926799,
+                  -10.607851835016117,
+                  -8.839769081366073,
+                  -2.9977454476974636,
+                  -0.05136608306234602
+                ],
+                "E": [
+                  -6.729210920849416,
+                  -5.434547434818775,
+                  -3.7160697020117723,
+                  -3.903010756905347,
+                  -0.051366083062346135
+                ],
+                "Wshape_low": [
+                  -21.28452146747856,
+                  -16.012078536567877,
+                  -14.243995782917834,
+                  -8.401972149249225,
+                  -0.00022521289758339446
+                ],
+                "hard_low": [
+                  -21.274080295462227,
+                  -14.968245369400442,
+                  -9.42515786738964,
+                  -8.844293206616339,
+                  -0.0002252128975833941
+                ]
+              }
+            },
+            {
+              "row": 1738,
+              "origin": [
+                -2.6592600369327783,
+                -2.4769384801388235,
+                -1.870802676568508,
+                -3.170085660698769,
+                -0.4307829160924542
+              ],
+              "targets": {
+                "W": [
+                  -15.880294765926799,
+                  -10.607851835016117,
+                  -8.839769081366073,
+                  -2.9977454476974636,
+                  -0.05136608306234602
+                ],
+                "E": [
+                  -6.729210920849416,
+                  -5.434547434818775,
+                  -3.7160697020117723,
+                  -3.903010756905347,
+                  -0.051366083062346135
+                ],
+                "Wshape_low": [
+                  -21.28452146747856,
+                  -16.012078536567877,
+                  -14.243995782917834,
+                  -8.401972149249225,
+                  -0.00022521289758339446
+                ],
+                "hard_low": [
+                  -21.274080295462227,
+                  -14.968245369400442,
+                  -9.42515786738964,
+                  -8.844293206616339,
+                  -0.0002252128975833941
+                ]
+              }
+            },
+            {
+              "row": 1583,
+              "origin": [
+                -2.6592600369327783,
+                -2.4769384801388235,
+                -1.870802676568508,
+                -3.170085660698769,
+                -0.4307829160924542
+              ],
+              "targets": {
+                "W": [
+                  -15.880294765926799,
+                  -10.607851835016117,
+                  -8.839769081366073,
+                  -2.9977454476974636,
+                  -0.05136608306234602
+                ],
+                "E": [
+                  -6.729210920849416,
+                  -5.434547434818775,
+                  -3.7160697020117723,
+                  -3.903010756905347,
+                  -0.051366083062346135
+                ],
+                "Wshape_low": [
+                  -21.28452146747856,
+                  -16.012078536567877,
+                  -14.243995782917834,
+                  -8.401972149249225,
+                  -0.00022521289758339446
+                ],
+                "hard_low": [
+                  -21.274080295462227,
+                  -14.968245369400442,
+                  -9.42515786738964,
+                  -8.844293206616339,
+                  -0.0002252128975833941
+                ]
+              }
+            },
+            {
+              "row": 80,
+              "origin": [
+                -2.6592600369327783,
+                -2.4769384801388235,
+                -1.870802676568508,
+                -3.170085660698769,
+                -0.4307829160924542
+              ],
+              "targets": {
+                "W": [
+                  -15.880294765926799,
+                  -10.607851835016117,
+                  -8.839769081366073,
+                  -2.9977454476974636,
+                  -0.05136608306234602
+                ],
+                "E": [
+                  -6.729210920849416,
+                  -5.434547434818775,
+                  -3.7160697020117723,
+                  -3.903010756905347,
+                  -0.051366083062346135
+                ],
+                "Wshape_low": [
+                  -21.28452146747856,
+                  -16.012078536567877,
+                  -14.243995782917834,
+                  -8.401972149249225,
+                  -0.00022521289758339446
+                ],
+                "hard_low": [
+                  -21.274080295462227,
+                  -14.968245369400442,
+                  -9.42515786738964,
+                  -8.844293206616339,
+                  -0.0002252128975833941
+                ]
+              }
+            },
+            {
+              "row": 1516,
+              "origin": [
+                -2.6592600369327783,
+                -2.4769384801388235,
+                -1.870802676568508,
+                -3.170085660698769,
+                -0.4307829160924542
+              ],
+              "targets": {
+                "W": [
+                  -15.880294765926799,
+                  -10.607851835016117,
+                  -8.839769081366073,
+                  -2.9977454476974636,
+                  -0.05136608306234602
+                ],
+                "E": [
+                  -6.729210920849416,
+                  -5.434547434818775,
+                  -3.7160697020117723,
+                  -3.903010756905347,
+                  -0.051366083062346135
+                ],
+                "Wshape_low": [
+                  -21.28452146747856,
+                  -16.012078536567877,
+                  -14.243995782917834,
+                  -8.401972149249225,
+                  -0.00022521289758339446
+                ],
+                "hard_low": [
+                  -21.274080295462227,
+                  -14.968245369400442,
+                  -9.42515786738964,
+                  -8.844293206616339,
+                  -0.0002252128975833941
+                ]
+              }
+            },
+            {
+              "row": 3991,
+              "origin": [
+                -2.6592600369327783,
+                -2.4769384801388235,
+                -1.870802676568508,
+                -3.170085660698769,
+                -0.4307829160924542
+              ],
+              "targets": {
+                "W": [
+                  -15.880294765926799,
+                  -10.607851835016117,
+                  -8.839769081366073,
+                  -2.9977454476974636,
+                  -0.05136608306234602
+                ],
+                "E": [
+                  -6.729210920849416,
+                  -5.434547434818775,
+                  -3.7160697020117723,
+                  -3.903010756905347,
+                  -0.051366083062346135
+                ],
+                "Wshape_low": [
+                  -21.28452146747856,
+                  -16.012078536567877,
+                  -14.243995782917834,
+                  -8.401972149249225,
+                  -0.00022521289758339446
+                ],
+                "hard_low": [
+                  -21.274080295462227,
+                  -14.968245369400442,
+                  -9.42515786738964,
+                  -8.844293206616339,
+                  -0.0002252128975833941
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "first_passages": {
+        "W": 12,
+        "E": 12,
+        "Wshape_low": 12,
+        "hard_low": 12
+      },
+      "endpoint_median_mass": {
+        "W": 0.0032636462876636336,
+        "E": 0.031531312082752956,
+        "Wshape_low": 5.439117520497941e-10,
+        "hard_low": 1.3876096019750858e-09
+      },
+      "pairs": {
+        "high_pair": {
+          "all": {
+            "count": 12,
+            "median_fisher": 1.1469825328547656,
+            "median_euclidean": 1.2016773036852313,
+            "weighted_fisher": 0.941759564206618,
+            "positive_count": 12,
+            "median_relative_residual": 0.12730540863231382
+          },
+          "equivalent": {
+            "count": 0,
+            "median_fisher": null,
+            "weighted_fisher": null,
+            "median_relative_residual": null
+          },
+          "median_absolute_log_mass_ratio": 2.221670320440389,
+          "matched_fisher_interval": {
+            "paired_reset_block_resamples": 5000,
+            "defined": 0,
+            "seed": 20261206,
+            "95_percent_interval": null
+          },
+          "leave_one_block_out": {
+            "H1": {
+              "count": 0,
+              "median_fisher": null,
+              "weighted_fisher": null,
+              "median_relative_residual": null
+            },
+            "H2": {
+              "count": 0,
+              "median_fisher": null,
+              "weighted_fisher": null,
+              "median_relative_residual": null
+            }
+          }
+        },
+        "low_pair": {
+          "all": {
+            "count": 12,
+            "median_fisher": 0.04092238752892645,
+            "median_euclidean": 0.022930469222910175,
+            "weighted_fisher": 0.1664280812822844,
+            "positive_count": 9,
+            "median_relative_residual": 0.8917133073160348
+          },
+          "equivalent": {
+            "count": 0,
+            "median_fisher": null,
+            "weighted_fisher": null,
+            "median_relative_residual": null
+          },
+          "median_absolute_log_mass_ratio": 1.048398452900308,
+          "matched_fisher_interval": {
+            "paired_reset_block_resamples": 5000,
+            "defined": 0,
+            "seed": 20261206,
+            "95_percent_interval": null
+          },
+          "leave_one_block_out": {
+            "H1": {
+              "count": 0,
+              "median_fisher": null,
+              "weighted_fisher": null,
+              "median_relative_residual": null
+            },
+            "H2": {
+              "count": 0,
+              "median_fisher": null,
+              "weighted_fisher": null,
+              "median_relative_residual": null
+            }
+          }
+        }
+      }
+    }
+  },
+  "paired_optimizer_results": {
+    "W": {
+      "paired_questions": 12,
+      "paired_reset_blocks": [
+        "H1",
+        "H2"
+      ],
+      "adamw_minus_sgd_first_passage_rate": 0,
+      "adamw_over_sgd_log_tail_mass_ratio_median": -2.6550720350756865,
+      "first_passage_rate_difference_interval": {
+        "paired_reset_block_resamples": 5000,
+        "defined": 5000,
+        "seed": 20261206,
+        "95_percent_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "log_tail_mass_ratio_interval": {
+        "paired_reset_block_resamples": 5000,
+        "defined": 5000,
+        "seed": 20261206,
+        "95_percent_interval": [
+          -2.7070061316094876,
+          -2.316548834209058
+        ]
+      }
+    },
+    "E": {
+      "paired_questions": 12,
+      "paired_reset_blocks": [
+        "H1",
+        "H2"
+      ],
+      "adamw_minus_sgd_first_passage_rate": 0,
+      "adamw_over_sgd_log_tail_mass_ratio_median": -0.5435207933540034,
+      "first_passage_rate_difference_interval": {
+        "paired_reset_block_resamples": 5000,
+        "defined": 5000,
+        "seed": 20261206,
+        "95_percent_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "log_tail_mass_ratio_interval": {
+        "paired_reset_block_resamples": 5000,
+        "defined": 5000,
+        "seed": 20261206,
+        "95_percent_interval": [
+          -0.9291783176654163,
+          -0.13479418622993022
+        ]
+      }
+    },
+    "Wshape_low": {
+      "paired_questions": 12,
+      "paired_reset_blocks": [
+        "H1",
+        "H2"
+      ],
+      "adamw_minus_sgd_first_passage_rate": 1,
+      "adamw_over_sgd_log_tail_mass_ratio_median": -17.59399451120464,
+      "first_passage_rate_difference_interval": {
+        "paired_reset_block_resamples": 5000,
+        "defined": 5000,
+        "seed": 20261206,
+        "95_percent_interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "log_tail_mass_ratio_interval": {
+        "paired_reset_block_resamples": 5000,
+        "defined": 5000,
+        "seed": 20261206,
+        "95_percent_interval": [
+          -19.642675974533223,
+          -16.739045505091877
+        ]
+      }
+    },
+    "hard_low": {
+      "paired_questions": 12,
+      "paired_reset_blocks": [
+        "H1",
+        "H2"
+      ],
+      "adamw_minus_sgd_first_passage_rate": 1,
+      "adamw_over_sgd_log_tail_mass_ratio_median": -16.969776649563478,
+      "first_passage_rate_difference_interval": {
+        "paired_reset_block_resamples": 5000,
+        "defined": 5000,
+        "seed": 20261206,
+        "95_percent_interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "log_tail_mass_ratio_interval": {
+        "paired_reset_block_resamples": 5000,
+        "defined": 5000,
+        "seed": 20261206,
+        "95_percent_interval": [
+          -17.936252758110037,
+          -16.088213018617676
+        ]
+      }
+    }
+  },
+  "common_bank_comparison": {
+    "sgd": {
+      "high_pair": {
+        "assigned_per_model": 12,
+        "actual_matched_rows": 12,
+        "first_displacement_rms_ratio_mistral_to_qwen": {
+          "H1": {
+            "W": 1.3067977945106768,
+            "E": 0.6820720242953633
+          },
+          "H2": {
+            "W": 0.8308332631312918,
+            "E": 0.9167059125165306
+          }
+        },
+        "all_observed": {
+          "count": 12,
+          "qwen": {
+            "count": 12,
+            "median_fisher": 0.42879556224344195,
+            "median_euclidean": 0.44180698847346966,
+            "weighted_fisher": 0.4197530330864387,
+            "positive_count": 12,
+            "median_relative_residual": 0.07945521654998147
+          },
+          "mistral": {
+            "count": 12,
+            "median_fisher": 0.10568352573667292,
+            "median_euclidean": 0.14628802758254011,
+            "weighted_fisher": 0.0970080650662362,
+            "positive_count": 9,
+            "median_relative_residual": 0.6882477179465984
+          },
+          "weighted_fisher_change": -0.32274496802020247
+        },
+        "both_endpoint_equivalent": {
+          "count": 0,
+          "qwen": {
+            "count": 0,
+            "median_fisher": null,
+            "weighted_fisher": null,
+            "median_relative_residual": null
+          },
+          "mistral": {
+            "count": 0,
+            "median_fisher": null,
+            "weighted_fisher": null,
+            "median_relative_residual": null
+          },
+          "weighted_fisher_change": null
+        },
+        "both_equivalent_difference_interval": {
+          "paired_reset_block_resamples": 5000,
+          "defined": 0,
+          "seed": 20261206,
+          "95_percent_interval": null
+        }
+      },
+      "low_pair": {
+        "assigned_per_model": 12,
+        "actual_matched_rows": 12,
+        "first_displacement_rms_ratio_mistral_to_qwen": {
+          "H1": {
+            "Wshape_low": 0.723435574685965,
+            "hard_low": 0.7462073968158597
+          },
+          "H2": {
+            "Wshape_low": 0.6116323916761564,
+            "hard_low": 0.6548923270936124
+          }
+        },
+        "all_observed": {
+          "count": 12,
+          "qwen": {
+            "count": 12,
+            "median_fisher": 0.0017283446692001278,
+            "median_euclidean": 0.002005121691949252,
+            "weighted_fisher": 0.0017774876796156217,
+            "positive_count": 12,
+            "median_relative_residual": 0.2578152493639078
+          },
+          "mistral": {
+            "count": 12,
+            "median_fisher": 0.024167282560835883,
+            "median_euclidean": 0.028804555703957745,
+            "weighted_fisher": 0.03402858298153253,
+            "positive_count": 7,
+            "median_relative_residual": 1.320270185213699
+          },
+          "weighted_fisher_change": 0.03225109530191691
+        },
+        "both_endpoint_equivalent": {
+          "count": 0,
+          "qwen": {
+            "count": 0,
+            "median_fisher": null,
+            "weighted_fisher": null,
+            "median_relative_residual": null
+          },
+          "mistral": {
+            "count": 0,
+            "median_fisher": null,
+            "weighted_fisher": null,
+            "median_relative_residual": null
+          },
+          "weighted_fisher_change": null
+        },
+        "both_equivalent_difference_interval": {
+          "paired_reset_block_resamples": 5000,
+          "defined": 0,
+          "seed": 20261206,
+          "95_percent_interval": null
+        }
+      }
+    },
+    "adamw": {
+      "high_pair": {
+        "assigned_per_model": 12,
+        "actual_matched_rows": 12,
+        "first_displacement_rms_ratio_mistral_to_qwen": {
+          "H1": {
+            "W": 1.1330462420107696,
+            "E": 0.900265631310071
+          },
+          "H2": {
+            "W": 1.092374982432855,
+            "E": 1.2056917845931798
+          }
+        },
+        "all_observed": {
+          "count": 12,
+          "qwen": {
+            "count": 12,
+            "median_fisher": 0.7812587906110856,
+            "median_euclidean": 0.8061574385964352,
+            "weighted_fisher": 0.7032448019104348,
+            "positive_count": 12,
+            "median_relative_residual": 0.09668921152659146
+          },
+          "mistral": {
+            "count": 12,
+            "median_fisher": 1.1469825328547656,
+            "median_euclidean": 1.2016773036852313,
+            "weighted_fisher": 0.941759564206618,
+            "positive_count": 12,
+            "median_relative_residual": 0.12730540863231382
+          },
+          "weighted_fisher_change": 0.23851476229618318
+        },
+        "both_endpoint_equivalent": {
+          "count": 0,
+          "qwen": {
+            "count": 0,
+            "median_fisher": null,
+            "weighted_fisher": null,
+            "median_relative_residual": null
+          },
+          "mistral": {
+            "count": 0,
+            "median_fisher": null,
+            "weighted_fisher": null,
+            "median_relative_residual": null
+          },
+          "weighted_fisher_change": null
+        },
+        "both_equivalent_difference_interval": {
+          "paired_reset_block_resamples": 5000,
+          "defined": 0,
+          "seed": 20261206,
+          "95_percent_interval": null
+        }
+      },
+      "low_pair": {
+        "assigned_per_model": 12,
+        "actual_matched_rows": 12,
+        "first_displacement_rms_ratio_mistral_to_qwen": {
+          "H1": {
+            "Wshape_low": 1.0327932204984622,
+            "hard_low": 1.1073926776329601
+          },
+          "H2": {
+            "Wshape_low": 1.185099976739435,
+            "hard_low": 1.0433387229411388
+          }
+        },
+        "all_observed": {
+          "count": 12,
+          "qwen": {
+            "count": 12,
+            "median_fisher": 0.00604977705275418,
+            "median_euclidean": 0.006174674176944269,
+            "weighted_fisher": 0.010854757322677076,
+            "positive_count": 12,
+            "median_relative_residual": 0.19861461144894194
+          },
+          "mistral": {
+            "count": 12,
+            "median_fisher": 0.04092238752892645,
+            "median_euclidean": 0.022930469222910175,
+            "weighted_fisher": 0.1664280812822844,
+            "positive_count": 9,
+            "median_relative_residual": 0.8917133073160348
+          },
+          "weighted_fisher_change": 0.15557332395960732
+        },
+        "both_endpoint_equivalent": {
+          "count": 0,
+          "qwen": {
+            "count": 0,
+            "median_fisher": null,
+            "weighted_fisher": null,
+            "median_relative_residual": null
+          },
+          "mistral": {
+            "count": 0,
+            "median_fisher": null,
+            "weighted_fisher": null,
+            "median_relative_residual": null
+          },
+          "weighted_fisher_change": null
+        },
+        "both_equivalent_difference_interval": {
+          "paired_reset_block_resamples": 5000,
+          "defined": 0,
+          "seed": 20261206,
+          "95_percent_interval": null
+        }
+      }
+    }
+  },
+  "qwen_reference_sha256": "f18125fd1bedfc1eedf4d0bf23b55f92e6b87d0aba077e7ec1671c5e1f7216c0"
+}

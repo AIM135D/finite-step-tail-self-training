@@ -1,0 +1,2548 @@
+{
+  "scope": "Post hoc aggregation sensitivity using unchanged GPU model and process scores.",
+  "prm_scores_sha256": "fc9298700e55d57c5d0b85dc63c727c74343b45c67988e348a53486ba69a2a20",
+  "allocated_banks": 1227,
+  "four_pool_sizes": [
+    4,
+    8,
+    16,
+    32
+  ],
+  "models": {
+    "Qwen2.5-Math-1.5B-Instruct": {
+      "policy_scores_sha256": "5af38355e6490ff597b75b960fdbda28f813f5320f5db2ea9f5491948fe20cfa",
+      "domains": {
+        "gsm8k": {
+          "assigned": 903,
+          "common_scored": 903,
+          "rank_auc": {
+            "minimum": 0.8268733850129198,
+            "last": 0.8086009597637506,
+            "product": 0.8281653746770025,
+            "geometric_mean": 0.8242894056847544
+          },
+          "rules": {
+            "minimum": {
+              "4": {
+                "feasible": 882,
+                "certified": 152,
+                "visible": 87,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.0,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": -0.036544850498338874,
+                  "lower": -0.06312292358803986,
+                  "upper": -0.009966777408637873,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "8": {
+                "feasible": 882,
+                "certified": 184,
+                "visible": 96,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.0,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.09413067552602436,
+                  "lower": 0.07308970099667775,
+                  "upper": 0.11517165005537099,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "16": {
+                "feasible": 882,
+                "certified": 107,
+                "visible": 69,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.0,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.07641196013289037,
+                  "lower": 0.059800664451827246,
+                  "upper": 0.09413067552602436,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "32": {
+                "feasible": 882,
+                "certified": 60,
+                "visible": 44,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.0,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.048726467331118496,
+                  "lower": 0.035437430786267994,
+                  "upper": 0.06312292358803986,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              }
+            },
+            "last": {
+              "4": {
+                "feasible": 869,
+                "certified": 136,
+                "visible": 70,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.018826135105204873,
+                  "lower": -0.04097452934662237,
+                  "upper": 0.0033222591362126247,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": -0.05537098560354374,
+                  "lower": -0.08084163898117387,
+                  "upper": -0.028792912513842746,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "8": {
+                "feasible": 869,
+                "certified": 173,
+                "visible": 73,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.02547065337763012,
+                  "lower": -0.048726467331118496,
+                  "upper": 0.0,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.06866002214839424,
+                  "lower": 0.04983388704318937,
+                  "upper": 0.08748615725359911,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "16": {
+                "feasible": 869,
+                "certified": 84,
+                "visible": 32,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.04097452934662237,
+                  "lower": -0.06201550387596899,
+                  "upper": -0.019933554817275746,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.035437430786267994,
+                  "lower": 0.023255813953488372,
+                  "upper": 0.048726467331118496,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "32": {
+                "feasible": 869,
+                "certified": 35,
+                "visible": 18,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.028792912513842746,
+                  "lower": -0.04540420819490587,
+                  "upper": -0.012181616832779624,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.019933554817275746,
+                  "lower": 0.01107419712070875,
+                  "upper": 0.029900332225913623,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              }
+            },
+            "product": {
+              "4": {
+                "feasible": 890,
+                "certified": 177,
+                "visible": 106,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.021040974529346623,
+                  "lower": 0.004429678848283499,
+                  "upper": 0.03875968992248062,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": -0.015503875968992248,
+                  "lower": -0.042081949058693245,
+                  "upper": 0.012181616832779624,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "8": {
+                "feasible": 890,
+                "certified": 186,
+                "visible": 97,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.0011074197120708748,
+                  "lower": -0.014396456256921373,
+                  "upper": 0.017718715393133997,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.09523809523809523,
+                  "lower": 0.07419712070874862,
+                  "upper": 0.11738648947951273,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "16": {
+                "feasible": 890,
+                "certified": 109,
+                "visible": 75,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.006644518272425249,
+                  "lower": -0.006644518272425249,
+                  "upper": 0.019933554817275746,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.08305647840531562,
+                  "lower": 0.06533776301218161,
+                  "upper": 0.10188261351052048,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "32": {
+                "feasible": 890,
+                "certified": 63,
+                "visible": 48,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.004429678848283499,
+                  "lower": -0.007751937984496124,
+                  "upper": 0.016611295681063124,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.053156146179401995,
+                  "lower": 0.03875968992248062,
+                  "upper": 0.06866002214839424,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              }
+            },
+            "geometric_mean": {
+              "4": {
+                "feasible": 885,
+                "certified": 153,
+                "visible": 97,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.01107419712070875,
+                  "lower": -0.006644518272425249,
+                  "upper": 0.028792912513842746,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": -0.02547065337763012,
+                  "lower": -0.05094130675526024,
+                  "upper": 0.0011074197120708748,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "8": {
+                "feasible": 885,
+                "certified": 173,
+                "visible": 82,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.015503875968992248,
+                  "lower": -0.03322259136212625,
+                  "upper": 0.0022148394241417496,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.07862679955703211,
+                  "lower": 0.058693244739756366,
+                  "upper": 0.09856035437430787,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "16": {
+                "feasible": 885,
+                "certified": 100,
+                "visible": 58,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.012181616832779624,
+                  "lower": -0.026578073089700997,
+                  "upper": 0.0022148394241417496,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.06423034330011074,
+                  "lower": 0.048726467331118496,
+                  "upper": 0.08084163898117387,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "32": {
+                "feasible": 885,
+                "certified": 52,
+                "visible": 38,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.006644518272425249,
+                  "lower": -0.018853820598006634,
+                  "upper": 0.005537098560354375,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.042081949058693245,
+                  "lower": 0.029900332225913623,
+                  "upper": 0.05537098560354374,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              }
+            }
+          }
+        },
+        "math500": {
+          "assigned": 324,
+          "common_scored": 316,
+          "rank_auc": {
+            "minimum": 0.8623417721518988,
+            "last": 0.8515295358649788,
+            "product": 0.8834388185654007,
+            "geometric_mean": 0.8718354430379747
+          },
+          "rules": {
+            "minimum": {
+              "4": {
+                "feasible": 312,
+                "certified": 36,
+                "visible": 15,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.0,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": -0.015432098765432098,
+                  "lower": -0.040123456790123455,
+                  "upper": 0.009259259259259259,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "8": {
+                "feasible": 312,
+                "certified": 126,
+                "visible": 55,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.0,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.06790123456790123,
+                  "lower": 0.021604938271604937,
+                  "upper": 0.11728395061728394,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "16": {
+                "feasible": 312,
+                "certified": 10,
+                "visible": 5,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.0,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.015432098765432098,
+                  "lower": 0.0030864197530864196,
+                  "upper": 0.030864197530864196,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "32": {
+                "feasible": 312,
+                "certified": 2,
+                "visible": 2,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.0,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.006172839506172839,
+                  "lower": 0.0,
+                  "upper": 0.015432098765432098,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              }
+            },
+            "last": {
+              "4": {
+                "feasible": 301,
+                "certified": 25,
+                "visible": 11,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.012345679012345678,
+                  "lower": -0.030864197530864196,
+                  "upper": 0.006172839506172839,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": -0.027777777777777776,
+                  "lower": -0.05246913580246913,
+                  "upper": -0.0030864197530864196,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "8": {
+                "feasible": 301,
+                "certified": 122,
+                "visible": 44,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.033950617283950615,
+                  "lower": -0.08641975308641975,
+                  "upper": 0.018518518518518517,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.033950617283950615,
+                  "lower": -0.012345679012345678,
+                  "upper": 0.08024691358024691,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "16": {
+                "feasible": 301,
+                "certified": 8,
+                "visible": 2,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.009259259259259259,
+                  "lower": -0.024691358024691357,
+                  "upper": 0.006172839506172839,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.006172839506172839,
+                  "lower": 0.0,
+                  "upper": 0.015432098765432098,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "32": {
+                "feasible": 301,
+                "certified": 1,
+                "visible": 1,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.0030864197530864196,
+                  "lower": -0.012345679012345678,
+                  "upper": 0.006172839506172839,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.0030864197530864196,
+                  "lower": 0.0,
+                  "upper": 0.009259259259259259,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              }
+            },
+            "product": {
+              "4": {
+                "feasible": 316,
+                "certified": 37,
+                "visible": 17,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.006172839506172839,
+                  "lower": -0.009259259259259259,
+                  "upper": 0.021604938271604937,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": -0.009259259259259259,
+                  "lower": -0.030864197530864196,
+                  "upper": 0.012345679012345678,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "8": {
+                "feasible": 316,
+                "certified": 134,
+                "visible": 60,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.015432098765432098,
+                  "lower": -0.015432098765432098,
+                  "upper": 0.046296296296296294,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.08333333333333333,
+                  "lower": 0.037037037037037035,
+                  "upper": 0.13271604938271606,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "16": {
+                "feasible": 316,
+                "certified": 7,
+                "visible": 5,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.0,
+                  "lower": -0.012345679012345678,
+                  "upper": 0.012345679012345678,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.015432098765432098,
+                  "lower": 0.0030864197530864196,
+                  "upper": 0.030864197530864196,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "32": {
+                "feasible": 316,
+                "certified": 1,
+                "visible": 1,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.0030864197530864196,
+                  "lower": -0.009259259259259259,
+                  "upper": 0.0,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.0030864197530864196,
+                  "lower": 0.0,
+                  "upper": 0.009259259259259259,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              }
+            },
+            "geometric_mean": {
+              "4": {
+                "feasible": 316,
+                "certified": 36,
+                "visible": 18,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.009259259259259259,
+                  "lower": -0.006172839506172839,
+                  "upper": 0.024768518518517395,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": -0.006172839506172839,
+                  "lower": -0.027777777777777776,
+                  "upper": 0.015432098765432098,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "8": {
+                "feasible": 316,
+                "certified": 130,
+                "visible": 43,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.037037037037037035,
+                  "lower": -0.07716049382716049,
+                  "upper": 0.0030864197530864196,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.030864197530864196,
+                  "lower": -0.015432098765432098,
+                  "upper": 0.07407407407407407,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "16": {
+                "feasible": 316,
+                "certified": 9,
+                "visible": 6,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.0030864197530864196,
+                  "lower": -0.009259259259259259,
+                  "upper": 0.015432098765432098,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.018518518518518517,
+                  "lower": 0.006172839506172839,
+                  "upper": 0.033950617283950615,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "32": {
+                "feasible": 316,
+                "certified": 1,
+                "visible": 1,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.0030864197530864196,
+                  "lower": -0.009259259259259259,
+                  "upper": 0.0,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.0030864197530864196,
+                  "lower": 0.0,
+                  "upper": 0.009259259259259259,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Qwen2.5-7B-Instruct": {
+      "policy_scores_sha256": "9784e587489dc3c0abe6badb0eade6c15f7705fba60033718b11b3949982f43d",
+      "domains": {
+        "gsm8k": {
+          "assigned": 903,
+          "common_scored": 903,
+          "rank_auc": {
+            "minimum": 0.8268733850129198,
+            "last": 0.8086009597637506,
+            "product": 0.8281653746770025,
+            "geometric_mean": 0.8242894056847544
+          },
+          "rules": {
+            "minimum": {
+              "4": {
+                "feasible": 868,
+                "certified": 166,
+                "visible": 89,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.0,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": -0.0022148394241417496,
+                  "lower": -0.028792912513842746,
+                  "upper": 0.023255813953488372,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "8": {
+                "feasible": 868,
+                "certified": 153,
+                "visible": 83,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.0,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.08748615725359911,
+                  "lower": 0.06866002214839424,
+                  "upper": 0.10741971207087486,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "16": {
+                "feasible": 868,
+                "certified": 93,
+                "visible": 63,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.0,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.06976744186046512,
+                  "lower": 0.05426356589147287,
+                  "upper": 0.08748615725359911,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "32": {
+                "feasible": 868,
+                "certified": 72,
+                "visible": 56,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.0,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.06201550387596899,
+                  "lower": 0.046511627906976744,
+                  "upper": 0.07862679955703211,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              }
+            },
+            "last": {
+              "4": {
+                "feasible": 842,
+                "certified": 144,
+                "visible": 69,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.0221483942414175,
+                  "lower": -0.04540420819490587,
+                  "upper": 0.0011074197120708748,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": -0.024363233665559248,
+                  "lower": -0.048726467331118496,
+                  "upper": -0.0011074197120708748,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "8": {
+                "feasible": 842,
+                "certified": 126,
+                "visible": 51,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.035437430786267994,
+                  "lower": -0.05758582502768549,
+                  "upper": -0.012181616832779624,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.05204872646733112,
+                  "lower": 0.036544850498338874,
+                  "upper": 0.06866002214839424,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "16": {
+                "feasible": 842,
+                "certified": 66,
+                "visible": 23,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.044296788482835,
+                  "lower": -0.06423034330011074,
+                  "upper": -0.02547065337763012,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.02547065337763012,
+                  "lower": 0.015503875968992248,
+                  "upper": 0.036544850498338874,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "32": {
+                "feasible": 842,
+                "certified": 36,
+                "visible": 17,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.04318936877076412,
+                  "lower": -0.06201550387596899,
+                  "upper": -0.02547065337763012,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.018826135105204873,
+                  "lower": 0.01107419712070875,
+                  "upper": 0.028792912513842746,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              }
+            },
+            "product": {
+              "4": {
+                "feasible": 882,
+                "certified": 197,
+                "visible": 111,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.024363233665559248,
+                  "lower": 0.01107419712070875,
+                  "upper": 0.03875968992248062,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.0221483942414175,
+                  "lower": -0.005537098560354375,
+                  "upper": 0.048726467331118496,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "8": {
+                "feasible": 882,
+                "certified": 157,
+                "visible": 89,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.006644518272425249,
+                  "lower": -0.009966777408637873,
+                  "upper": 0.024363233665559248,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.09413067552602436,
+                  "lower": 0.07419712070874862,
+                  "upper": 0.11406423034330011,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "16": {
+                "feasible": 882,
+                "certified": 97,
+                "visible": 71,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.008859357696566999,
+                  "lower": -0.006644518272425249,
+                  "upper": 0.024363233665559248,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.07862679955703211,
+                  "lower": 0.06198781838316723,
+                  "upper": 0.09634551495016612,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "32": {
+                "feasible": 882,
+                "certified": 70,
+                "visible": 60,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.004429678848283499,
+                  "lower": -0.01107419712070875,
+                  "upper": 0.019933554817275746,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.0664451827242525,
+                  "lower": 0.05094130675526024,
+                  "upper": 0.08305647840531562,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              }
+            },
+            "geometric_mean": {
+              "4": {
+                "feasible": 875,
+                "certified": 167,
+                "visible": 89,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.0,
+                  "lower": -0.016611295681063124,
+                  "upper": 0.016611295681063124,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": -0.0022148394241417496,
+                  "lower": -0.02768549280177187,
+                  "upper": 0.023255813953488372,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "8": {
+                "feasible": 875,
+                "certified": 149,
+                "visible": 77,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.006644518272425249,
+                  "lower": -0.023255813953488372,
+                  "upper": 0.009966777408637873,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.08084163898117387,
+                  "lower": 0.06201550387596899,
+                  "upper": 0.09966777408637874,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "16": {
+                "feasible": 875,
+                "certified": 89,
+                "visible": 62,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.0011074197120708748,
+                  "lower": -0.017718715393133997,
+                  "upper": 0.015503875968992248,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.06866002214839424,
+                  "lower": 0.05204872646733112,
+                  "upper": 0.08637873754152824,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "32": {
+                "feasible": 875,
+                "certified": 65,
+                "visible": 48,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.008859357696566999,
+                  "lower": -0.024363233665559248,
+                  "upper": 0.006644518272425249,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.053156146179401995,
+                  "lower": 0.03875968992248062,
+                  "upper": 0.06755260243632337,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              }
+            }
+          }
+        },
+        "math500": {
+          "assigned": 324,
+          "common_scored": 316,
+          "rank_auc": {
+            "minimum": 0.8623417721518988,
+            "last": 0.8515295358649788,
+            "product": 0.8834388185654007,
+            "geometric_mean": 0.8718354430379747
+          },
+          "rules": {
+            "minimum": {
+              "4": {
+                "feasible": 311,
+                "certified": 73,
+                "visible": 31,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.0,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": -0.021604938271604937,
+                  "lower": -0.06172839506172839,
+                  "upper": 0.018518518518518517,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "8": {
+                "feasible": 311,
+                "certified": 75,
+                "visible": 37,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.0,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.08641975308641975,
+                  "lower": 0.05555555555555555,
+                  "upper": 0.12037037037037036,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "16": {
+                "feasible": 311,
+                "certified": 7,
+                "visible": 6,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.0,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.018518518518518517,
+                  "lower": 0.006172839506172839,
+                  "upper": 0.033950617283950615,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "32": {
+                "feasible": 311,
+                "certified": 4,
+                "visible": 4,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.0,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.012345679012345678,
+                  "lower": 0.0030864197530864196,
+                  "upper": 0.024691358024691357,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              }
+            },
+            "last": {
+              "4": {
+                "feasible": 299,
+                "certified": 62,
+                "visible": 25,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.018518518518518517,
+                  "lower": -0.05246913580246913,
+                  "upper": 0.015432098765432098,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": -0.040123456790123455,
+                  "lower": -0.07716049382716049,
+                  "upper": -0.006172839506172839,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "8": {
+                "feasible": 299,
+                "certified": 65,
+                "visible": 16,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.06481481481481481,
+                  "lower": -0.10493827160493827,
+                  "upper": -0.027777777777777776,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.021604938271604937,
+                  "lower": -0.0030864197530864196,
+                  "upper": 0.04938271604938271,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "16": {
+                "feasible": 299,
+                "certified": 12,
+                "visible": 4,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.006172839506172839,
+                  "lower": -0.024691358024691357,
+                  "upper": 0.009259259259259259,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.012345679012345678,
+                  "lower": 0.0030864197530864196,
+                  "upper": 0.024691358024691357,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "32": {
+                "feasible": 299,
+                "certified": 2,
+                "visible": 0,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.012345679012345678,
+                  "lower": -0.024691358024691357,
+                  "upper": -0.0030864197530864196,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.0,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              }
+            },
+            "product": {
+              "4": {
+                "feasible": 315,
+                "certified": 74,
+                "visible": 30,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.0030864197530864196,
+                  "lower": -0.021604938271604937,
+                  "upper": 0.018518518518518517,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": -0.024691358024691357,
+                  "lower": -0.06172839506172839,
+                  "upper": 0.012345679012345678,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "8": {
+                "feasible": 315,
+                "certified": 72,
+                "visible": 41,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.012345679012345678,
+                  "lower": -0.015432098765432098,
+                  "upper": 0.040123456790123455,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.09876543209876543,
+                  "lower": 0.06481481481481481,
+                  "upper": 0.13580246913580246,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "16": {
+                "feasible": 315,
+                "certified": 9,
+                "visible": 7,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.0030864197530864196,
+                  "lower": -0.006172839506172839,
+                  "upper": 0.015432098765432098,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.021604938271604937,
+                  "lower": 0.006172839506172839,
+                  "upper": 0.040123456790123455,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "32": {
+                "feasible": 315,
+                "certified": 6,
+                "visible": 6,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.006172839506172839,
+                  "lower": 0.0,
+                  "upper": 0.015432098765432098,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.018518518518518517,
+                  "lower": 0.006172839506172839,
+                  "upper": 0.033950617283950615,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              }
+            },
+            "geometric_mean": {
+              "4": {
+                "feasible": 315,
+                "certified": 72,
+                "visible": 27,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.012345679012345678,
+                  "lower": -0.043209876543209874,
+                  "upper": 0.018518518518518517,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": -0.033950617283950615,
+                  "lower": -0.07098765432098765,
+                  "upper": 0.0030864197530864196,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "8": {
+                "feasible": 315,
+                "certified": 72,
+                "visible": 34,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.009259259259259259,
+                  "lower": -0.043209876543209874,
+                  "upper": 0.024691358024691357,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.07716049382716049,
+                  "lower": 0.043209876543209874,
+                  "upper": 0.11419753086419752,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "16": {
+                "feasible": 315,
+                "certified": 10,
+                "visible": 3,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.009259259259259259,
+                  "lower": -0.027777777777777776,
+                  "upper": 0.009259259259259259,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.009259259259259259,
+                  "lower": 0.0,
+                  "upper": 0.021604938271604937,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "32": {
+                "feasible": 315,
+                "certified": 5,
+                "visible": 3,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.0030864197530864196,
+                  "lower": -0.015432098765432098,
+                  "upper": 0.009259259259259259,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.009259259259259259,
+                  "lower": 0.0,
+                  "upper": 0.021604938271604937,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Mistral-7B-Instruct-v0.3": {
+      "policy_scores_sha256": "3aabde30290075988b49d983d9e3be685fd4dcf7c18b2bdfa45107584f0e5099",
+      "domains": {
+        "gsm8k": {
+          "assigned": 903,
+          "common_scored": 902,
+          "rank_auc": {
+            "minimum": 0.8266814486326681,
+            "last": 0.808388765705839,
+            "product": 0.8279748706577975,
+            "geometric_mean": 0.8240946045824094
+          },
+          "rules": {
+            "minimum": {
+              "4": {
+                "feasible": 869,
+                "certified": 137,
+                "visible": 84,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.0,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": -0.026578073089700997,
+                  "lower": -0.053156146179401995,
+                  "upper": 0.0,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "8": {
+                "feasible": 869,
+                "certified": 139,
+                "visible": 75,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.0,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.07862679955703211,
+                  "lower": 0.059800664451827246,
+                  "upper": 0.09856035437430787,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "16": {
+                "feasible": 869,
+                "certified": 126,
+                "visible": 77,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.0,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.08527131782945736,
+                  "lower": 0.06755260243632337,
+                  "upper": 0.10409745293466224,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "32": {
+                "feasible": 869,
+                "certified": 70,
+                "visible": 57,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.0,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.06312292358803986,
+                  "lower": 0.047619047619047616,
+                  "upper": 0.07973421926910298,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              }
+            },
+            "last": {
+              "4": {
+                "feasible": 848,
+                "certified": 130,
+                "visible": 70,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.015503875968992248,
+                  "lower": -0.03765227021040975,
+                  "upper": 0.006644518272425249,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": -0.042081949058693245,
+                  "lower": -0.06866002214839424,
+                  "upper": -0.015503875968992248,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "8": {
+                "feasible": 848,
+                "certified": 123,
+                "visible": 52,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.02547065337763012,
+                  "lower": -0.047619047619047616,
+                  "upper": -0.0033222591362126247,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.053156146179401995,
+                  "lower": 0.03765227021040975,
+                  "upper": 0.06866002214839424,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "16": {
+                "feasible": 848,
+                "certified": 83,
+                "visible": 31,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.05094130675526024,
+                  "lower": -0.07308970099667775,
+                  "upper": -0.029900332225913623,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.03433001107419712,
+                  "lower": 0.023255813953488372,
+                  "upper": 0.046511627906976744,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "32": {
+                "feasible": 848,
+                "certified": 33,
+                "visible": 14,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.047619047619047616,
+                  "lower": -0.06533776301218161,
+                  "upper": -0.031007751937984496,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.015503875968992248,
+                  "lower": 0.007751937984496124,
+                  "upper": 0.024363233665559248,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              }
+            },
+            "product": {
+              "4": {
+                "feasible": 883,
+                "certified": 160,
+                "visible": 101,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.018826135105204873,
+                  "lower": 0.004429678848283499,
+                  "upper": 0.03433001107419712,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": -0.007751937984496124,
+                  "lower": -0.035437430786267994,
+                  "upper": 0.018853820598006242,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "8": {
+                "feasible": 883,
+                "certified": 146,
+                "visible": 85,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.01107419712070875,
+                  "lower": -0.004429678848283499,
+                  "upper": 0.026578073089700997,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.08970099667774087,
+                  "lower": 0.07087486157253599,
+                  "upper": 0.11074197120708748,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "16": {
+                "feasible": 883,
+                "certified": 125,
+                "visible": 82,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.005537098560354375,
+                  "lower": -0.008859357696566999,
+                  "upper": 0.019933554817275746,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.09080841638981174,
+                  "lower": 0.07308970099667775,
+                  "upper": 0.11074197120708748,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "32": {
+                "feasible": 883,
+                "certified": 68,
+                "visible": 54,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.0033222591362126247,
+                  "lower": -0.016611295681063124,
+                  "upper": 0.009966777408637873,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.059800664451827246,
+                  "lower": 0.044296788482835,
+                  "upper": 0.07641196013289037,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              }
+            },
+            "geometric_mean": {
+              "4": {
+                "feasible": 878,
+                "certified": 136,
+                "visible": 83,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.0011074197120708748,
+                  "lower": -0.017718715393133997,
+                  "upper": 0.015503875968992248,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": -0.02768549280177187,
+                  "lower": -0.05537098560354374,
+                  "upper": -0.0021871539313403805,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "8": {
+                "feasible": 878,
+                "certified": 125,
+                "visible": 57,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.019933554817275746,
+                  "lower": -0.03765227021040975,
+                  "upper": -0.0022148394241417496,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.058693244739756366,
+                  "lower": 0.042081949058693245,
+                  "upper": 0.07641196013289037,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "16": {
+                "feasible": 878,
+                "certified": 121,
+                "visible": 64,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.014396456256921373,
+                  "lower": -0.031007751937984496,
+                  "upper": 0.0022148394241417496,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.07087486157253599,
+                  "lower": 0.05426356589147287,
+                  "upper": 0.08748615725359911,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "32": {
+                "feasible": 878,
+                "certified": 57,
+                "visible": 43,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.015503875968992248,
+                  "lower": -0.029900332225913623,
+                  "upper": -0.0011074197120708748,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.047619047619047616,
+                  "lower": 0.03433001107419712,
+                  "upper": 0.06201550387596899,
+                  "questions": 903,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              }
+            }
+          }
+        },
+        "math500": {
+          "assigned": 324,
+          "common_scored": 309,
+          "rank_auc": {
+            "minimum": 0.8656957928802589,
+            "last": 0.8535598705501618,
+            "product": 0.8845738942826321,
+            "geometric_mean": 0.8737864077669902
+          },
+          "rules": {
+            "minimum": {
+              "4": {
+                "feasible": 293,
+                "certified": 42,
+                "visible": 26,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.0,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": -0.046296296296296294,
+                  "lower": -0.08641975308641975,
+                  "upper": -0.009259259259259259,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "8": {
+                "feasible": 293,
+                "certified": 60,
+                "visible": 35,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.0,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.09567901234567901,
+                  "lower": 0.06172839506172839,
+                  "upper": 0.12962962962962962,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "16": {
+                "feasible": 293,
+                "certified": 36,
+                "visible": 28,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.0,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.08641975308641975,
+                  "lower": 0.05864197530864197,
+                  "upper": 0.11728395061728394,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "32": {
+                "feasible": 293,
+                "certified": 25,
+                "visible": 25,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.0,
+                  "lower": 0.0,
+                  "upper": 0.0,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.07716049382716049,
+                  "lower": 0.04938271604938271,
+                  "upper": 0.10802469135802469,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              }
+            },
+            "last": {
+              "4": {
+                "feasible": 278,
+                "certified": 37,
+                "visible": 17,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.027777777777777776,
+                  "lower": -0.05555555555555555,
+                  "upper": 0.0,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": -0.07407407407407407,
+                  "lower": -0.11419753086419752,
+                  "upper": -0.037037037037037035,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "8": {
+                "feasible": 278,
+                "certified": 52,
+                "visible": 23,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.037037037037037035,
+                  "lower": -0.07098765432098765,
+                  "upper": -0.0030864197530864196,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.05864197530864197,
+                  "lower": 0.030864197530864196,
+                  "upper": 0.08950617283950617,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "16": {
+                "feasible": 278,
+                "certified": 18,
+                "visible": 14,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.043209876543209874,
+                  "lower": -0.07407407407407407,
+                  "upper": -0.012345679012345678,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.043209876543209874,
+                  "lower": 0.021604938271604937,
+                  "upper": 0.06481481481481481,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "32": {
+                "feasible": 278,
+                "certified": 10,
+                "visible": 5,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.06172839506172839,
+                  "lower": -0.09259259259259259,
+                  "upper": -0.033950617283950615,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.015432098765432098,
+                  "lower": 0.0030864197530864196,
+                  "upper": 0.030864197530864196,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              }
+            },
+            "product": {
+              "4": {
+                "feasible": 300,
+                "certified": 47,
+                "visible": 28,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.006172839506172839,
+                  "lower": -0.018518518518518517,
+                  "upper": 0.027777777777777776,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": -0.040123456790123455,
+                  "lower": -0.08024691358024691,
+                  "upper": -0.0030864197530864196,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "8": {
+                "feasible": 300,
+                "certified": 61,
+                "visible": 36,
+                "visible_difference_vs_minimum": {
+                  "estimate": 0.0030864197530864196,
+                  "lower": -0.021604938271604937,
+                  "upper": 0.027777777777777776,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.09876543209876543,
+                  "lower": 0.06481481481481481,
+                  "upper": 0.13580246913580246,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "16": {
+                "feasible": 300,
+                "certified": 28,
+                "visible": 19,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.027777777777777776,
+                  "lower": -0.04938271604938271,
+                  "upper": -0.006172839506172839,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.05864197530864197,
+                  "lower": 0.033950617283950615,
+                  "upper": 0.08341049382715937,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "32": {
+                "feasible": 300,
+                "certified": 19,
+                "visible": 18,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.021604938271604937,
+                  "lower": -0.043209876543209874,
+                  "upper": -0.0030864197530864196,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.05555555555555555,
+                  "lower": 0.030864197530864196,
+                  "upper": 0.08024691358024691,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              }
+            },
+            "geometric_mean": {
+              "4": {
+                "feasible": 295,
+                "certified": 41,
+                "visible": 21,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.015432098765432098,
+                  "lower": -0.037037037037037035,
+                  "upper": 0.006172839506172839,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": -0.06172839506172839,
+                  "lower": -0.10185185185185185,
+                  "upper": -0.024691358024691357,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "8": {
+                "feasible": 295,
+                "certified": 53,
+                "visible": 27,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.024691358024691357,
+                  "lower": -0.04938271604938271,
+                  "upper": 0.0,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.07098765432098765,
+                  "lower": 0.040123456790123455,
+                  "upper": 0.10185185185185185,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "16": {
+                "feasible": 295,
+                "certified": 28,
+                "visible": 17,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.033950617283950615,
+                  "lower": -0.05864197530864197,
+                  "upper": -0.012345679012345678,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.05246913580246913,
+                  "lower": 0.030864197530864196,
+                  "upper": 0.07716049382716049,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              },
+              "32": {
+                "feasible": 295,
+                "certified": 12,
+                "visible": 10,
+                "visible_difference_vs_minimum": {
+                  "estimate": -0.046296296296296294,
+                  "lower": -0.07098765432098765,
+                  "upper": -0.024691358024691357,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                },
+                "visible_difference_vs_same_temperature_likelihood": {
+                  "estimate": 0.030864197530864196,
+                  "lower": 0.015354938271604964,
+                  "upper": 0.04938271604938271,
+                  "questions": 324,
+                  "paired_training_seeds": 1,
+                  "resamples": 5000,
+                  "rng_seed": 20261205,
+                  "bootstrap": "paired_question_given_seeds"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
