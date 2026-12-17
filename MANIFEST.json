@@ -86,9 +86,19 @@
       "size": 14707
     },
     {
+      "path": "code/census/evaluate_open_matrix.py",
+      "sha256": "656a21dbcb8b64a567ea56199cbf5509cda817de0e3dd0b12e5a9c4dc2524ac4",
+      "size": 15289
+    },
+    {
       "path": "code/census/fit_open_round.py",
       "sha256": "c92a76981bb84ef6dff1a68ab980b00aa62a07cf4e2bc50f55a5c00983962099",
       "size": 19086
+    },
+    {
+      "path": "code/census/grade_open_rollouts.py",
+      "sha256": "51258a7b4049b85caf0f52b45405f86d1c3182ceaf3d4206b527749a8e12e7cc",
+      "size": 4271
     },
     {
       "path": "code/census/open_rollouts.py",
